@@ -616,6 +616,9 @@ html, body {
 .sig-scan { margin-top: 12px; }
 .sig-scan img { width: 100%; height: auto; display: block; border-radius: 6px; border: 1px solid var(--border); }
 .sig-scan figcaption { max-width: none; }
+.sig-hand { margin: 0 0 12px; }
+.sig-hand img { max-width: min(100%, 340px); height: auto; display: block; border-radius: 6px; border: 1px solid var(--border); }
+.sig-hand figcaption { font-size: 0.75rem; color: var(--ink-muted); margin-top: 4px; }
 .modal-sources { padding-left: 18px; margin: 8px 0 0; font-size: 0.9rem; }
 .modal-sources a { color: var(--gold); }
 

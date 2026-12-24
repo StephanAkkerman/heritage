@@ -180,7 +180,8 @@
       "badges": [
         "🎨 Kunstschilder",
         "📰 Krant",
-        "🎂 77 jaar"
+        "🎂 77 jaar",
+        "✍️ Handtekening"
       ],
       "news": [
         {
@@ -217,6 +218,12 @@
         "Werkte niet alleen als huisschilder, maar exposeerde ook als Groninger kunstschilder ('Ru Wijngaard') in o.a. Lich Guldenstraat (1974) en Motel Terminus-Noord (1976).",
         "Maakte opvallend veelzijdige werken: olie- en waterverfschilderijen én cementschilderijen.",
         "Woonde in zijn latere jaren aan de Korreweg 72 in Groningen en werd 77 jaar oud (1979)."
+      ],
+      "signatures": [
+        {
+          "image": "img/handtekening-ruurt_wijngaard-1926.jpg",
+          "caption": "Onder de huwelijksakte Groningen 1926 · AlleGroningers"
+        }
       ]
     },
     {
@@ -251,7 +258,8 @@
       ],
       "badges": [
         "🎂 84 jaar",
-        "📰 Krant"
+        "📰 Krant",
+        "✍️ Handtekening"
       ],
       "news": [
         {
@@ -266,7 +274,14 @@
         "Geboren in Leeuwarden terwijl haar vader in een kartonfabriek werkte; was pas vier jaar oud toen hij in 1907 op 32-jarige leeftijd overleed.",
         "Trouwde op 23-jarige leeftijd (26 april 1926) in Groningen met Ruurt Wijngaard.",
         "Vierde in april 1976 in Motel Terminus-Noord te Groningen haar gouden (50-jarige) huwelijk, gecombineerd met een expositie van haar man.",
-        "Bereikte volgens secundaire bronnen de leeftijd van 84 jaar (overleden 22 november 1987 in Lelystad)."
+        "Bereikte volgens secundaire bronnen de leeftijd van 84 jaar (overleden 22 november 1987 in Lelystad).",
+        "Was bij haar huwelijk in 1926 onderwijzeres en woonde in Usquert."
+      ],
+      "signatures": [
+        {
+          "image": "img/handtekening-geesje_jannette_zierts-1926.jpg",
+          "caption": "Onder de huwelijksakte Groningen 1926 · AlleGroningers"
+        }
       ]
     },
     {
@@ -293,13 +308,31 @@
         {
           "label": "BS Overlijden Groningen 1932",
           "url": "https://www.openarchieven.nl/gra:251cf360-3a0b-0663-b798-ec9f755bfe1d"
+        },
+        {
+          "label": "AlleGroningers — huwelijksakte Groningen 1926",
+          "url": "https://www.openarchieven.nl/gra:50d8e815-938d-3622-6b95-55577ffe7d7d"
         }
       ],
       "facts": [
         "Maakte rond de eeuwwisseling de overstap van fabrieksarbeider (bij zijn huwelijk in 1899 en de geboorte van zoon Ruurt in 1902) naar zelfstandig slager.",
         "Trouwde op ongeveer 20-jarige leeftijd met Jantje Susanna Bult, zelf dochter van een slager — mogelijk leerde hij het vak via zijn schoonfamilie.",
         "Verhuisde met zijn gezin van de Veenkoloniën (Veendam / Nieuwe Pekela) naar de stad Groningen.",
-        "Overleed op 13 juni 1932 in Groningen."
+        "Overleed op 13 juni 1932 in Groningen.",
+        "Was bij zijn huwelijk in 1899 in militaire dienst en had schriftelijke toestemming van zijn commandant nodig om te trouwen."
+      ],
+      "signatures": [
+        {
+          "image": "img/handtekening-jurjen_wijngaard-1899.jpg",
+          "caption": "Onder de huwelijksakte Nieuwe Pekela 1899 · AlleGroningers"
+        },
+        {
+          "image": "img/handtekening-jurjen_wijngaard-1926.jpg",
+          "caption": "Onder de huwelijksakte Groningen 1926 · AlleGroningers"
+        }
+      ],
+      "badges": [
+        "✍️ Handtekening"
       ]
     },
     {
@@ -332,6 +365,15 @@
         "Geboren in Termunten aan de Groningse Dollardkust als dochter van slager Menso Bult en Elsien Borst.",
         "Bracht het slagersvak via haar vaders familie in het huwelijk met Jurjen Wijngaard.",
         "Trouwde op 17 juni 1899 in Nieuwe Pekela."
+      ],
+      "signatures": [
+        {
+          "image": "img/handtekening-jantje_susanna_bult-1899.jpg",
+          "caption": "Onder de huwelijksakte Nieuwe Pekela 1899 · AlleGroningers"
+        }
+      ],
+      "badges": [
+        "✍️ Handtekening"
       ]
     },
     {
@@ -358,12 +400,25 @@
         {
           "label": "AlleGroningers — BS Huwelijk Noordbroek 1862, akte 12",
           "url": "https://www.openarchieven.nl/gra:2f03bb93-dd62-cef4-c3ee-993527ea340e"
+        },
+        {
+          "label": "AlleGroningers — huwelijksakte Nieuwe Pekela 1899",
+          "url": "https://www.openarchieven.nl/gra:1dd9ec89-eaae-61d6-8a4e-cd25bb3e073b"
         }
       ],
       "facts": [
         "Geboren in het gehucht Galgenklap onder Muntendam, in het hart van de Groningse Veenkoloniën.",
         "Zette het ambacht van zijn vader voort als timmerman.",
         "Trouwde op 22-jarige leeftijd (30 oktober 1862) in Noordbroek met timmermansdochter Heiltje Robers."
+      ],
+      "signatures": [
+        {
+          "image": "img/handtekening-ruurt_wijngaard_1840-1899.jpg",
+          "caption": "Onder de huwelijksakte Nieuwe Pekela 1899 · AlleGroningers"
+        }
+      ],
+      "badges": [
+        "✍️ Handtekening"
       ]
     },
     {
@@ -394,6 +449,10 @@
         {
           "label": "AlleGroningers — BS Overlijden Nieuwe Pekela 1923, akte 5",
           "url": "https://www.openarchieven.nl/gra:112df3c5-75dd-86cd-6143-8c1b7af535b9"
+        },
+        {
+          "label": "AlleGroningers — huwelijksakte Nieuwe Pekela 1899",
+          "url": "https://www.openarchieven.nl/gra:1dd9ec89-eaae-61d6-8a4e-cd25bb3e073b"
         }
       ],
       "facts": [
@@ -403,7 +462,14 @@
         "Bereikte de leeftijd van 80 jaar en opende via haar moeder (Antje Ubbes Boekholt) onze diepste bewezen stamboomlijn — helemaal terug naar 1681!"
       ],
       "badges": [
-        "🎂 80 jaar"
+        "🎂 80 jaar",
+        "✍️ Handtekening"
+      ],
+      "signatures": [
+        {
+          "image": "img/handtekening-heiltje_robers-1899.jpg",
+          "caption": "Onder de huwelijksakte Nieuwe Pekela 1899 · AlleGroningers"
+        }
       ]
     },
     {
@@ -661,6 +727,15 @@
         "Geboren in Kloosterveen bij Assen, maar trok voor het werk naar Leeuwarden als kartonfabrieksarbeider (strokarton was toen een groei-industrie in Noord-Nederland).",
         "Trouwde op 21-jarige leeftijd (1896) in Noorddijk met Berendina Fennechina Nieborg.",
         "Overleed tragisch jong op 32-jarige leeftijd in Leeuwarden — dochter Geesje was toen pas vier jaar oud."
+      ],
+      "signatures": [
+        {
+          "image": "img/handtekening-johannes_hermannus_zierts-1896.jpg",
+          "caption": "Onder de huwelijksakte Noorddijk 1896 · AlleGroningers"
+        }
+      ],
+      "badges": [
+        "✍️ Handtekening"
       ]
     },
     {
@@ -688,7 +763,17 @@
       "facts": [
         "Geboren in Kropswolde (gemeente Hoogezand) als dochter van Tie Nieborg en Fennegien Meelker.",
         "Trouwde op 19-jarige leeftijd in Noorddijk (Groningen) en verloor op haar 30e haar man in Leeuwarden.",
-        "Haar tweede voornaam werd in aktes wisselend geschreven als 'Fennechina' en 'Fennegina'."
+        "Haar tweede voornaam werd in aktes wisselend geschreven als 'Fennechina' en 'Fennegina'.",
+        "Was in 1926 hotelhoudster in Wijhe."
+      ],
+      "signatures": [
+        {
+          "image": "img/handtekening-berendina_nieborg-1896.jpg",
+          "caption": "Onder de huwelijksakte Noorddijk 1896 · AlleGroningers"
+        }
+      ],
+      "badges": [
+        "✍️ Handtekening"
       ]
     },
     {
@@ -725,6 +810,15 @@
         "Werkte eerst als schipper op de Noord-Nederlandse vaarwegen (zoals het Drentsch en Gronings kanalennet) en later als tapper.",
         "De achternaam 'Zierts' is bijzonder zeldzaam in Nederland en ontstond in Drenthe rond 1811 waarschijnlijk uit het patroniem 'Ziert'.",
         "In 1878 vermeldt een Assense krant een jubilerend schippersechtpaar Johannes Hermannus Zierts & Jantje Klaucke (mogelijke ouders/familie, nog niet primair gekoppeld)."
+      ],
+      "signatures": [
+        {
+          "image": "img/handtekening-katrinis_hilbertus_zierts-1896.jpg",
+          "caption": "Onder de huwelijksakte Noorddijk 1896 · AlleGroningers"
+        }
+      ],
+      "badges": [
+        "✍️ Handtekening"
       ]
     },
     {
@@ -762,6 +856,15 @@
         "De achternaam Homan komt van oudsher veel voor in Drenthe en Groningen.",
         "Haar eigen geboorte- en overlijdensakte zijn nog open onderzoekssporen in Drenthe.",
         "Overleed op 1 oktober 1905 in Groningen."
+      ],
+      "signatures": [
+        {
+          "image": "img/handtekening-engelina_dorothea_homan-1896.jpg",
+          "caption": "Onder de huwelijksakte Noorddijk 1896 · AlleGroningers"
+        }
+      ],
+      "badges": [
+        "✍️ Handtekening"
       ]
     },
     {
@@ -916,6 +1019,15 @@
         "Groeide in het Groningse Westerwolde door van arbeider tot zelfstandig landbouwer.",
         "Zijn zoon Nanne (geb. 1896) zette de familietraditie van hard grondwerk voort, maar dan in de grote waterbouw.",
         "Overleed op 10 september 1943 in Vlagtwedde."
+      ],
+      "signatures": [
+        {
+          "image": "img/handtekening-jan_wams-1890.jpg",
+          "caption": "Onder de huwelijksakte Vlagtwedde 1890 · AlleGroningers"
+        }
+      ],
+      "badges": [
+        "✍️ Handtekening"
       ]
     },
     {
@@ -949,6 +1061,15 @@
         "Trouwde rond haar 23e levensjaar in Vlagtwedde met Jan Wams.",
         "Verbond de veenkoloniale transportfamilie Van der Laan met de landbouwers van Westerwolde.",
         "Overleed op 27 juni 1942 in Groningen."
+      ],
+      "signatures": [
+        {
+          "image": "img/handtekening-antje_van_der_laan-1890.jpg",
+          "caption": "Onder de huwelijksakte Vlagtwedde 1890 · AlleGroningers"
+        }
+      ],
+      "badges": [
+        "✍️ Handtekening"
       ]
     },
     {
@@ -975,12 +1096,25 @@
         {
           "label": "AlleGroningers — BS Overlijden Vlagtwedde 1899, akte 50",
           "url": "https://www.openarchieven.nl/gra:140bcae1-8aa2-ebc5-bbb9-29f6d8698c72"
+        },
+        {
+          "label": "AlleGroningers — huwelijksakte Vlagtwedde 1890",
+          "url": "https://www.openarchieven.nl/gra:87c279b9-5635-d70b-e441-7434ad95b445"
         }
       ],
       "facts": [
         "Geboren in Onstwedde en later verhuisd naar Ter Apelkanaal (gemeente Vlagtwedde), een jong kanaaldorp in de Groningse ontginningen.",
         "Werkte eerst als arbeider en later als landbouwer; trouwde op 34-jarige leeftijd met Mina Veldhuis.",
         "Overleed op 67-jarige leeftijd in Ter Apelkanaal (mei 1899)."
+      ],
+      "signatures": [
+        {
+          "image": "img/handtekening-nanne_wams_1832-1890.jpg",
+          "caption": "Onder de huwelijksakte Vlagtwedde 1890 · AlleGroningers"
+        }
+      ],
+      "badges": [
+        "✍️ Handtekening"
       ]
     },
     {
@@ -1014,7 +1148,8 @@
         "Dochter van arbeider Jan Alvrigs Veldhuis en Margaretha Frederika Batteram.",
         "Was ongeveer 22 jaar oud bij haar huwelijk met de twaalf jaar oudere Nanne Wams (1866).",
         "Via haar moeder Margaretha Friderika Batteram (geboren in Bunde, Ostfriesland) heeft ook deze Groningse tak Duitse wortels.",
-        "Overleed op 20 mei 1931 in Ter Apelkanaal gem. Vlagtwedde."
+        "Overleed op 20 mei 1931 in Ter Apelkanaal gem. Vlagtwedde.",
+        "Verklaarde bij het huwelijk van 1890 niet te kunnen tekenen, omdat dat nooit geleerd was."
       ]
     },
     {
@@ -6058,11 +6193,24 @@
         {
           "label": "BS Overlijden Wagenborgen gem. Termunten 1927",
           "url": "https://www.openarchieven.nl/gra:979fb271-6273-0ccb-645f-92e055a866d9"
+        },
+        {
+          "label": "AlleGroningers — huwelijksakte Nieuwe Pekela 1899",
+          "url": "https://www.openarchieven.nl/gra:1dd9ec89-eaae-61d6-8a4e-cd25bb3e073b"
         }
       ],
       "facts": [
         "Genoemd in de geboorteakte van 1878 als ouder van Jantje Susanna Bult.",
         "Overleed op 26 maart 1927 in Wagenborgen gem. Termunten."
+      ],
+      "signatures": [
+        {
+          "image": "img/handtekening-menso_bult-1899.jpg",
+          "caption": "Onder de huwelijksakte Nieuwe Pekela 1899 · AlleGroningers"
+        }
+      ],
+      "badges": [
+        "✍️ Handtekening"
       ]
     },
     {
@@ -6194,7 +6342,8 @@
       ],
       "facts": [
         "Genoemd in de huwelijksakte van 1890 als ouder van Antje van der Laan.",
-        "Beroep in die akte: voerman."
+        "Beroep in die akte: voerman.",
+        "Verklaarde bij het huwelijk van 1890 niet te kunnen tekenen, omdat dat nooit geleerd was."
       ]
     },
     {
@@ -6230,6 +6379,15 @@
       "facts": [
         "Genoemd in de huwelijksakte van 1890 als ouder van Antje van der Laan.",
         "Overleed op 31 maart 1924 in Oude Pekela."
+      ],
+      "signatures": [
+        {
+          "image": "img/handtekening-zwaantje_smilde-1890.jpg",
+          "caption": "Onder de huwelijksakte Vlagtwedde 1890 · AlleGroningers"
+        }
+      ],
+      "badges": [
+        "✍️ Handtekening"
       ]
     },
     {
@@ -8072,6 +8230,12 @@
       "era": "1886–1887",
       "title": "Hoe zagen ze eruit?",
       "body": "Foto’s hebben we niet, maar de militiekeuring schreef het op. Wijnand Johannes Akkerman (20) uit Haarlem was 1,69 m, met blond haar, blauwe ogen, een ovaal gezicht en een ronde kin. Cornelis Gijsbertus Post (19), al matroos bij de Marine in Den Helder, was 1,65 m, blond, met grijze ogen en een litteken op zijn linkerhand. Open hun persoonskaart voor de originele regel uit het register."
+    },
+    {
+      "branch": "wijngaard-zierts",
+      "era": "1890–1926",
+      "title": "In hun eigen handschrift",
+      "body": "Onder de huwelijksakten staan de handtekeningen van vijftien voorouders, van Wijngaard, Zierts, Nieborg, Bult en Homan tot Wams, Van der Laan en Smilde. Open hun persoonskaart om ze te zien. Niet iedereen kon tekenen: in 1890 verklaarden Mina Veldhuis en Berend van der Laan in Vlagtwedde dat ze dat nooit hadden geleerd."
     }
   ],
   "timeline": [

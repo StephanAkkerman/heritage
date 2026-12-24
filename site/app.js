@@ -1937,6 +1937,14 @@
 
     if (p.signalement) appendSignalement(box, p.signalement);
 
+    if (p.signatures && p.signatures.length) {
+      box.appendChild(el("h3", { text: "Handtekening" }));
+      p.signatures.forEach((s) => box.appendChild(el("figure", { class: "sig-hand" }, [
+        el("img", { src: s.image, alt: "Handtekening van " + p.name, loading: "lazy" }),
+        el("figcaption", { text: s.caption })
+      ])));
+    }
+
     if (p.facts && p.facts.length) {
       box.appendChild(el("h3", { text: "Weetjes & levensfeiten" }));
       const fl = el("ul", { class: "modal-facts" });
