@@ -15,8 +15,8 @@
       "color": "#2E6F6B",
       "confirmed": true,
       "status_label": "Bevestigd",
-      "origin_summary": "Groningen (Muntendam, Veendam, Noordbroek, Kropswolde), Friesland (Leeuwarden) & Drenthe (Assen)",
-      "earliest_year": "1762"
+      "origin_summary": "Groningen (Muntendam, Veendam, Noordbroek, Kropswolde), Friesland (Leeuwarden) & Drenthe (Assen) & Brandenburg (Drohn, Duitsland)",
+      "earliest_year": "ca. 1655"
     },
     {
       "id": "wams-post",
@@ -25,7 +25,7 @@
       "color": "#8A5A2B",
       "confirmed": true,
       "status_label": "Bevestigd",
-      "origin_summary": "Groningen (Onstwedde, Vlagtwedde, Delfzijl), Friesland (Haskerland), Noord-Holland (Wieringen, Den Helder) & Zuid-Holland (Schiedam)",
+      "origin_summary": "Groningen (Onstwedde, Vlagtwedde, Delfzijl), Friesland (Haskerland), Noord-Holland (Wieringen, Den Helder) & Zuid-Holland (Schiedam) & Ostfriesland (Bunde, Duitsland)",
       "earliest_year": "~1743"
     },
     {
@@ -360,23 +360,38 @@
       "branch": "wijngaard-zierts",
       "generation": 6,
       "confirmed": true,
-      "born": "ca. 1843",
+      "born": "18 november 1842",
       "birthplace": "Noordbroek",
-      "died": null,
-      "deathplace": null,
+      "died": "24 januari 1923",
+      "deathplace": "Oude Pekela",
       "occupation": null,
       "bio": "Dochter van timmerman Hindrik Koerts Robers en Antje Ubbes Boekholt.",
-      "parents": [],
+      "parents": [
+        "hindrik_koerts_robers",
+        "antje_ubbes_boekholt"
+      ],
       "sources": [
         {
           "label": "AlleGroningers — BS Huwelijk Noordbroek 1862, akte 12",
           "url": "https://www.openarchieven.nl/gra:2f03bb93-dd62-cef4-c3ee-993527ea340e"
+        },
+        {
+          "label": "AlleGroningers — BS Geboorte Noordbroek 1842, akte 43",
+          "url": "https://www.openarchieven.nl/gra:130edf30-464b-82c0-5ae0-783ed9212e5d"
+        },
+        {
+          "label": "AlleGroningers — BS Overlijden Nieuwe Pekela 1923, akte 5",
+          "url": "https://www.openarchieven.nl/gra:112df3c5-75dd-86cd-6143-8c1b7af535b9"
         }
       ],
       "facts": [
         "Geboren in Noordbroek (Groningen) als dochter van timmerman Hindrik Koerts Robers en Antje Ubbes Boekholt.",
         "Zowel haar eigen vader als haar echtgenoot waren timmerman — een typisch 19e-eeuws ambachtsverbond.",
-        "Trouwde rond haar 19e jaar met Ruurt Wijngaard."
+        "Trouwde rond haar 19e jaar met Ruurt Wijngaard.",
+        "Bereikte de leeftijd van 80 jaar en opende via haar moeder (Antje Ubbes Boekholt) onze diepste bewezen stamboomlijn — helemaal terug naar 1681!"
+      ],
+      "badges": [
+        "🎂 80 jaar"
       ]
     },
     {
@@ -521,16 +536,20 @@
       "branch": "wijngaard-zierts",
       "generation": 9,
       "confirmed": true,
-      "born": null,
-      "birthplace": "Noorddijk (Oosterhogebrug)",
+      "born": "ged. 1 april 1736",
+      "birthplace": "Scharmer",
       "died": null,
       "deathplace": null,
       "occupation": "Arbeider",
       "badges": [
-        "📜 18e eeuw"
+        "📜 18e eeuw",
+        "📜 1736"
       ],
       "bio": "Vader van Ida Wiltes Heidema (96 jaar) en Catharina Wiltes Heidema (83 jaar); leefde begin tot midden 18e eeuw bij Oosterhogebrug (Noorddijk).",
-      "parents": [],
+      "parents": [
+        "jan_wiltes_heijdema",
+        "ida_thomas"
+      ],
       "sources": [
         {
           "label": "AlleGroningers — BS Overlijden Groningen 1857, akte 235 (dochter Catharina)",
@@ -539,12 +558,21 @@
         {
           "label": "AlleGroningers — DTB Dopen Noorddijk 1762-09-19 (dochter Ida)",
           "url": "https://www.openarchieven.nl/gra:0676cf18-c050-113a-fddb-7c9096310a31"
+        },
+        {
+          "label": "AlleGroningers — DTB Dopen Scharmer 1736-04-01",
+          "url": "https://www.openarchieven.nl/gra:385ca2c1-888d-8c0f-7d34-1f6dbd271b6e"
+        },
+        {
+          "label": "AlleGroningers — DTB Trouwen Noorddijk 1761-05-03",
+          "url": "https://www.openarchieven.nl/gra:62cff032-7d1b-72e1-0a2d-d10f634912bc"
         }
       ],
       "facts": [
         "Leefde begin tot midden 18e eeuw als arbeider bij Oosterhogebrug (gemeente Noorddijk), net ten noordoosten van de stad Groningen.",
         "Had in ieder geval twee dochters die beiden uitzonderlijk oud werden: Ida (96 jaar) en Catharina (83 jaar).",
-        "Zijn exacte doop- en overlijdensdata liggen nog vóór de huidige digitale Burgerlijke Stand."
+        "Zijn exacte doop- en overlijdensdata liggen nog vóór de huidige digitale Burgerlijke Stand.",
+        "Gedoopt op 1 april 1736 in Scharmer als zoon van Jan Wiltes Heijdema en Ida Thomas; trouwde op 3 mei 1761 in Noorddijk met Eltje Gerrits."
       ]
     },
     {
@@ -571,12 +599,17 @@
         {
           "label": "AlleGroningers — DTB Dopen Noorddijk 1762-09-19 (dochter Ida)",
           "url": "https://www.openarchieven.nl/gra:0676cf18-c050-113a-fddb-7c9096310a31"
+        },
+        {
+          "label": "AlleGroningers — DTB Trouwen Noorddijk 1761-05-03",
+          "url": "https://www.openarchieven.nl/gra:62cff032-7d1b-72e1-0a2d-d10f634912bc"
         }
       ],
       "facts": [
         "Haar volledige meisjesnaam 'Vaster' kwam pas aan het licht via de overlijdensakte van haar jongere dochter Catharina in Groningen (1857).",
         "Draagt een klassiek Gronings patroniem ('Gerrits' = dochter van Gerrit) naast een vroege vaste familienaam.",
-        "Woonde vermoedelijk met haar gezin rond Noorddijk / Oosterhogebrug in de eerste helft van de 18e eeuw."
+        "Woonde vermoedelijk met haar gezin rond Noorddijk / Oosterhogebrug in de eerste helft van de 18e eeuw.",
+        "Trouwde op 3 mei 1761 in Noorddijk met Wilte Jans Heijdema."
       ]
     },
     {
@@ -912,7 +945,10 @@
       "deathplace": null,
       "occupation": null,
       "bio": "Dochter van Jan Alvrigs Veldhuis (arbeider) en Margaretha Frederika Batteram.",
-      "parents": [],
+      "parents": [
+        "jan_alvrigs_veldhuis",
+        "margaretha_friderika_batteram"
+      ],
       "sources": [
         {
           "label": "AlleGroningers — BS Huwelijk Vlagtwedde 1866, akte 17",
@@ -922,7 +958,8 @@
       "facts": [
         "Geboren in het eeuwenoude Westerwoldse dorp Sellingen (Vlagtwedde).",
         "Dochter van arbeider Jan Alvrigs Veldhuis en Margaretha Frederika Batteram.",
-        "Was ongeveer 22 jaar oud bij haar huwelijk met de twaalf jaar oudere Nanne Wams (1866)."
+        "Was ongeveer 22 jaar oud bij haar huwelijk met de twaalf jaar oudere Nanne Wams (1866).",
+        "Via haar moeder Margaretha Friderika Batteram (geboren in Bunde, Ostfriesland) heeft ook deze Groningse tak Duitse wortels."
       ]
     },
     {
@@ -1422,12 +1459,17 @@
         {
           "label": "AlleFriezen — BS Overlijden Haskerland 1825 (zoon)",
           "url": "https://www.openarchieven.nl/frl:49c4ff32-0e3c-268e-491f-705b116a06be"
+        },
+        {
+          "label": "AlleFriezen — Memories van Successie Heerenveen 1827 (arch. 42, reg. 8008, doc. 558)",
+          "url": "https://www.openarchieven.nl/frl:0ed4d9b0-2dee-43f1-afce-bd213d425cdc"
         }
       ],
       "facts": [
         "Oudst gedateerde directe voorouder in de hele stamboom (geboren rond 1743).",
         "Staat aan het begin van een bewezen keten van drie generaties Friese schippers (Eise → Lammert → kleinzoon Jan Kuijt).",
-        "Overleed op 84-jarige leeftijd in Haskerland — minder dan twee jaar na de dood van zijn zoon Lammert op de Zuiderzee."
+        "Overleed op 84-jarige leeftijd in Haskerland — minder dan twee jaar na de dood van zijn zoon Lammert op de Zuiderzee.",
+        "Na zijn overlijden in maart 1827 werd in Heerenveen een Memorie van Successie opgemaakt — hij liet dus belastbaar bezit of scheepsvermogen na."
       ]
     },
     {
@@ -3007,6 +3049,926 @@
         "Bereikte de voor die tijd uitzonderlijke leeftijd van 86 jaar (overleden 9 februari 1841 in Stad Ommen).",
         "Haar voornaam 'Rebecca' is opmerkelijk zeldzaam voor 18e-eeuws Overijssel."
       ]
+    },
+    {
+      "id": "hindrik_koerts_robers",
+      "name": "Hindrik Koerts Robers",
+      "branch": "wijngaard-zierts",
+      "generation": 7,
+      "confirmed": true,
+      "born": "26 november 1819",
+      "birthplace": "Noordbroek",
+      "died": "29 augustus 1885",
+      "deathplace": "Noordbroek",
+      "occupation": "Timmerman",
+      "bio": "Timmerman in Noordbroek; zoon van de uit Brandenburg (Duitsland) afkomstige Koert Klaassens Robers en Aaltje Hindriks Roodborstje. Overleed op 65-jarige leeftijd.",
+      "facts": [
+        "Was bij de geboorte van dochter Heiltje (1842) 22 jaar oud en al zelfstandig timmerman.",
+        "Zette het familievak voort — ook zijn zoon Geuko en schoonzoon Ruurt Wijngaard werden timmerman."
+      ],
+      "parents": [
+        "koert_klaassens_robers",
+        "aaltje_hindriks_roodborstje"
+      ],
+      "sources": [
+        {
+          "label": "AlleGroningers — BS Geboorte Noordbroek 1819, akte 53",
+          "url": "https://www.openarchieven.nl/gra:457e7a43-2a00-7900-b6fa-a908d30326b6"
+        },
+        {
+          "label": "AlleGroningers — BS Overlijden Noordbroek 1885, akte 19",
+          "url": "https://www.openarchieven.nl/gra:5c04c960-cb7d-bb38-f641-3d228b0be85a"
+        }
+      ]
+    },
+    {
+      "id": "antje_ubbes_boekholt",
+      "name": "Antje Ubbes Boekholt",
+      "branch": "wijngaard-zierts",
+      "generation": 7,
+      "confirmed": true,
+      "born": "ca. 1817",
+      "birthplace": "Beerta",
+      "died": "17 oktober 1886",
+      "deathplace": "Noordbroek",
+      "occupation": null,
+      "bio": "Geboren in Beerta als dochter van koopman/broodbakker Ubbo Jacobs Boekholt en Heilke Daniëls van Barenborg. Overleed op 69-jarige leeftijd in Noordbroek.",
+      "facts": [
+        "Haar achternaam wordt in aktes afwisselend 'Boekholt', 'Boekhout' en 'Boekhoud' geschreven.",
+        "Zij vormt de schakel naar onze oudste bewezen Groningse familielijn: de brouwers- en burgerfamilie Meijer & Kist (1681)."
+      ],
+      "parents": [
+        "ubbo_jacobs_boekholt",
+        "heilke_daniels_barenborg"
+      ],
+      "sources": [
+        {
+          "label": "AlleGroningers — BS Overlijden Noordbroek 1886, akte 42",
+          "url": "https://www.openarchieven.nl/gra:205e429e-605d-6709-96a5-b89cc4d9b6ba"
+        }
+      ]
+    },
+    {
+      "id": "koert_klaassens_robers",
+      "name": "Koert Klaassens Robers",
+      "branch": "wijngaard-zierts",
+      "generation": 8,
+      "confirmed": true,
+      "born": "ca. 1768",
+      "birthplace": "Drohn, Brandenburg (Duitsland)",
+      "died": "6 november 1835",
+      "deathplace": "Noordbroek",
+      "occupation": "Dagloner / arbeider",
+      "badges": [
+        "🇩🇪 Brandenburg"
+      ],
+      "bio": "Volgens zijn overlijdensakte geboren in 'Drohn, Brandenburg, Duitsland' als zoon van Klaas Robers en Grietje. Werkte als dagloner en arbeider in Noordbroek en werd 67 jaar oud.",
+      "facts": [
+        "Een tweede, geheel onafhankelijke Duitse tak in onze stamboom — naast de Emslanders (Rolwes/Albers) in Overijssel!",
+        "Was bij de geboorte van zoon Hindrik (1819) ongeveer 49 jaar oud."
+      ],
+      "parents": [
+        "klaas_robers",
+        "grietje_robers"
+      ],
+      "sources": [
+        {
+          "label": "AlleGroningers — BS Overlijden Noordbroek 1835, akte 23",
+          "url": "https://www.openarchieven.nl/gra:3f5749f0-0445-7eb7-1e74-c6ae9de7d12e"
+        }
+      ]
+    },
+    {
+      "id": "aaltje_hindriks_roodborstje",
+      "name": "Aaltje Hindriks Roodborstje",
+      "branch": "wijngaard-zierts",
+      "generation": 8,
+      "confirmed": true,
+      "born": "ca. 1784 (secundaire bron)",
+      "birthplace": "Groningen (regio)",
+      "died": null,
+      "deathplace": null,
+      "occupation": "Dagloonster",
+      "bio": "Echtgenote van Koert Klaassens Robers; draagt een van de mooiste achternamen in onze hele stamboom: Roodborstje.",
+      "facts": [
+        "Staat bij de geboorte van haar zoon Hindrik (1819, Noordbroek) met beroep vermeld als dagloonster.",
+        "Haar opmerkelijke familienaam 'Roodborstje' is waarschijnlijk ontstaan uit een vroege 19e-eeuwse bijnaam of huisnaam."
+      ],
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleGroningers — BS Geboorte Noordbroek 1819, akte 53",
+          "url": "https://www.openarchieven.nl/gra:457e7a43-2a00-7900-b6fa-a908d30326b6"
+        }
+      ]
+    },
+    {
+      "id": "klaas_robers",
+      "name": "Klaas Robers",
+      "branch": "wijngaard-zierts",
+      "generation": 9,
+      "confirmed": true,
+      "born": null,
+      "birthplace": "Brandenburg (Duitsland)",
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "badges": [
+        "🇩🇪 Brandenburg",
+        "📜 18e eeuw"
+      ],
+      "bio": "Vader van Koert Klaassens Robers (ca. 1768–1835); leefde midden 18e eeuw in Brandenburg (Duitsland).",
+      "facts": [
+        "Vermeld op de overlijdensakte van zoon Koert in Noordbroek (1835).",
+        "De exacte plaatsnaam 'Drohn' op de Groningse akte kan een fonetische schrijfwijze zijn van een Brandenburgse plaats."
+      ],
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleGroningers — BS Overlijden Noordbroek 1835, akte 23 (zoon)",
+          "url": "https://www.openarchieven.nl/gra:3f5749f0-0445-7eb7-1e74-c6ae9de7d12e"
+        }
+      ]
+    },
+    {
+      "id": "grietje_robers",
+      "name": "Grietje (echtg. Klaas Robers)",
+      "branch": "wijngaard-zierts",
+      "generation": 9,
+      "confirmed": true,
+      "born": null,
+      "birthplace": "Brandenburg (Duitsland)",
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "badges": [
+        "🇩🇪 Brandenburg",
+        "📜 18e eeuw"
+      ],
+      "bio": "Moeder van Koert Klaassens Robers (ca. 1768–1835); haar meisjesnaam is niet op de Groningse overlijdensakte van 1835 vermeld.",
+      "facts": [
+        "Leefde midden 18e eeuw in Brandenburg (Duitsland).",
+        "Een goed aanknopingspunt voor toekomstig Duits kerkboekonderzoek."
+      ],
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleGroningers — BS Overlijden Noordbroek 1835, akte 23 (zoon)",
+          "url": "https://www.openarchieven.nl/gra:3f5749f0-0445-7eb7-1e74-c6ae9de7d12e"
+        }
+      ]
+    },
+    {
+      "id": "ubbo_jacobs_boekholt",
+      "name": "Ubbo Jacobs Boekholt (Boekhout)",
+      "branch": "wijngaard-zierts",
+      "generation": 8,
+      "confirmed": true,
+      "born": "27 februari 1779",
+      "birthplace": "Oostwold",
+      "died": "26 mei 1868",
+      "deathplace": "Winschoten",
+      "occupation": "Koopman (1813–1814), later broodbakker (1823–1827)",
+      "badges": [
+        "🎂 89 jaar",
+        "🎖️ Militie 1813"
+      ],
+      "bio": "Koopman en later broodbakker in Oostwold en Beerta; overleed op 89-jarige leeftijd in Winschoten. Zoon van bakker Jakob Ubbes Boekholt en Trijntje Daniëls van Barenborg.",
+      "facts": [
+        "Staat in de Franse tijd (1813) ingeschreven op de lijst van mannen van 20 tot 40 jaar in het arrondissement Winschoten — met exacte geboortedatum 27 februari 1779.",
+        "Wisselde in zijn loopbaan van koopman in Oostwold naar broodbakker in Beerta."
+      ],
+      "parents": [
+        "jakob_ubbes_boekholt",
+        "trijntje_daniels_barenborg"
+      ],
+      "sources": [
+        {
+          "label": "Groninger Archieven — Militielijst Winschoten 1813 (arch. 3, inv. 1898)",
+          "url": "https://www.openarchieven.nl/gra:6F90AC39-1345-4A2E-9F80-B1D06F22C092"
+        },
+        {
+          "label": "AlleGroningers — BS Overlijden Winschoten 1868, akte 49",
+          "url": "https://www.openarchieven.nl/gra:84220b2a-fc22-1cb6-94ae-975e94c20afd"
+        },
+        {
+          "label": "AlleGroningers — BS Geboorte Beerta 1823, akte 50",
+          "url": "https://www.openarchieven.nl/gra:0db5dd2a-c1e4-2841-b8c5-e9b8c7ea907b"
+        }
+      ]
+    },
+    {
+      "id": "heilke_daniels_barenborg",
+      "name": "Heilke Daniëls van Barenborg",
+      "branch": "wijngaard-zierts",
+      "generation": 8,
+      "confirmed": true,
+      "born": null,
+      "birthplace": "Oostwold (regio)",
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "bio": "Echtgenote van koopman/broodbakker Ubbo Jacobs Boekholt; vermeld in een huwelijkscontract van Oostwold (1796) en bij de geboorten van hun kinderen in Oostwold en Beerta.",
+      "facts": [
+        "Net als haar schoonmoeder Trijntje draagt zij het patroniem 'Daniëls' en de naam 'van Barenborg' — een oud Oost-Gronings boerengeslacht.",
+        "Zette haar handtekening onder de familiestukken van het Oldambt."
+      ],
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleGroningers — BS Geboorte Midwolda/Oostwold 1814, akte 57",
+          "url": "https://www.openarchieven.nl/gra:064db778-0572-7dcb-9170-e21ba7a00159"
+        },
+        {
+          "label": "AlleGroningers — Huwelijkscontract Oostwold 1796-11-23",
+          "url": "https://www.openarchieven.nl/gra:209f508b-d748-be0a-aa44-cc631ef4476c"
+        }
+      ]
+    },
+    {
+      "id": "jakob_ubbes_boekholt",
+      "name": "Jakob Ubbes Boekholt",
+      "branch": "wijngaard-zierts",
+      "generation": 9,
+      "confirmed": true,
+      "born": "ged. 1747 (secundaire bron)",
+      "birthplace": "Winschoten",
+      "died": "29 augustus 1822 (secundaire bron)",
+      "deathplace": "Oostwold",
+      "occupation": "Bakker",
+      "badges": [
+        "🥐 Bakker",
+        "📜 1747"
+      ],
+      "bio": "Bakker in Oostwold (gemeente Midwolda); zoon van Ubbo Jacobs Boekholt en Pietertjen Jans Dikema. Vermeld op het huwelijkscontract van Finsterwolde (1796).",
+      "facts": [
+        "Zijn dochter Anje Jakobs Boekholt (overl. 1858) werd eveneens aangeduid als 'bakkersvrouw'.",
+        "Zijn broodbakkersambacht vormt samen met de Zwolse familie Hollak een tweede bakkerslijn in onze stamboom!"
+      ],
+      "parents": [
+        "ubbo_jacobs_boekholt_1722",
+        "pietertjen_jans_dikema"
+      ],
+      "sources": [
+        {
+          "label": "AlleGroningers — Huwelijkscontract Finsterwolde 1796-06-02",
+          "url": "https://www.openarchieven.nl/gra:0205f23c-c254-5db6-98d0-ddc141e60450"
+        },
+        {
+          "label": "AlleGroningers — BS Overlijden Midwolda 1858, akte 117 (dochter)",
+          "url": "https://www.openarchieven.nl/gra:3a026d94-1c9e-f819-5b5c-51a5f702b443"
+        }
+      ]
+    },
+    {
+      "id": "trijntje_daniels_barenborg",
+      "name": "Trijntje Daniëls van Barenborg",
+      "branch": "wijngaard-zierts",
+      "generation": 9,
+      "confirmed": true,
+      "born": "1 oktober 1750",
+      "birthplace": "Finsterwolde",
+      "died": "31 december 1825",
+      "deathplace": "Oostwold",
+      "occupation": "Bakkersche",
+      "badges": [
+        "📜 1750",
+        "🎂 75 jaar"
+      ],
+      "bio": "Dochter van landgebruiker Daniël Daniëls van Barenborg en Antje Jans Wegmans. Overleed op oudejaarsdag 1825 in Oostwold op 75-jarige leeftijd.",
+      "facts": [
+        "Staat op haar overlijdensakte uitdrukkelijk met eigen beroep vermeld als 'bakkersche'.",
+        "Haar exacte geboortedatum (1 oktober 1750, Finsterwolde) staat volledig op de overlijdensakte van 1825."
+      ],
+      "parents": [
+        "daniel_daniels_barenborg",
+        "antje_jans_wegmans"
+      ],
+      "sources": [
+        {
+          "label": "AlleGroningers — BS Overlijden Midwolda 1825, akte 37",
+          "url": "https://www.openarchieven.nl/gra:fcc733dc-0af2-e616-7b52-9d955794a84e"
+        }
+      ]
+    },
+    {
+      "id": "daniel_daniels_barenborg",
+      "name": "Daniël Daniëls van Barenborg",
+      "branch": "wijngaard-zierts",
+      "generation": 10,
+      "confirmed": true,
+      "born": null,
+      "birthplace": "Finsterwolde (regio)",
+      "died": null,
+      "deathplace": null,
+      "occupation": "Landgebruiker",
+      "badges": [
+        "📜 Gen 10"
+      ],
+      "bio": "Landgebruiker (boer) in het Oldambt, vermeld als vader van Trijntje Daniëls van Barenborg (geb. 1750, Finsterwolde).",
+      "facts": [
+        "Leefde begin tot midden 18e eeuw in het rijke akkerbouwgebied rond Finsterwolde.",
+        "Draagt een klassieke dubbele familienaam met patroniem: Daniël Daniëls van Barenborg."
+      ],
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleGroningers — BS Overlijden Midwolda 1825, akte 37 (dochter)",
+          "url": "https://www.openarchieven.nl/gra:fcc733dc-0af2-e616-7b52-9d955794a84e"
+        }
+      ]
+    },
+    {
+      "id": "antje_jans_wegmans",
+      "name": "Antje Jans Wegmans",
+      "branch": "wijngaard-zierts",
+      "generation": 10,
+      "confirmed": true,
+      "born": null,
+      "birthplace": "Finsterwolde (regio)",
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "badges": [
+        "📜 Gen 10"
+      ],
+      "bio": "Echtgenote van landgebruiker Daniël Daniëls van Barenborg; moeder van Trijntje (geb. 1750).",
+      "facts": [
+        "Vermeld op de overlijdensakte van dochter Trijntje in Oostwold (1825).",
+        "De naam 'Wegmans' duikt in het 18e-eeuwse Oldambt op onder boeren- en handelsfamilies."
+      ],
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleGroningers — BS Overlijden Midwolda 1825, akte 37 (dochter)",
+          "url": "https://www.openarchieven.nl/gra:fcc733dc-0af2-e616-7b52-9d955794a84e"
+        }
+      ]
+    },
+    {
+      "id": "ubbo_jacobs_boekholt_1722",
+      "name": "Ubbo Jacobs Boekholt",
+      "branch": "wijngaard-zierts",
+      "generation": 10,
+      "confirmed": true,
+      "born": "ged. 6 november 1722 (secundaire bron)",
+      "birthplace": "Winschoten",
+      "died": "9 juli 1776 (secundaire bron)",
+      "deathplace": "Winschoten",
+      "occupation": "Schuitevaarder (secundaire bron)",
+      "badges": [
+        "⛵ Schuitevaarder",
+        "📜 1747"
+      ],
+      "bio": "Zoon van Jacob Meints Boekholt en Frouke Ubbes. Sloot op 27 januari 1747 te Winschoten een officieel huwelijkscontract met Petertjen Jans Dikema.",
+      "facts": [
+        "Op het zeldzame huwelijkscontract van 1747 staan aan beide zijden beroemde getuigen: zijn moeder Frouke Ubbes én haar ooms Jacobus en Jannes Meijer en vader Jan Goses!",
+        "Zette met Petertjen meerdere kinderen op de wereld in Winschoten (o.a. Gosen in 1757)."
+      ],
+      "parents": [
+        "jacob_meints_boekholt",
+        "frouke_ubbes"
+      ],
+      "sources": [
+        {
+          "label": "AlleGroningers — Huwelijkscontract Winschoten 1747-01-27 (arch. 731, reg. 7396)",
+          "url": "https://www.openarchieven.nl/gra:b96fead2-4c04-0d8d-47ed-90343aa3ed33"
+        },
+        {
+          "label": "AlleGroningers — DTB Dopen Winschoten 1757-09-16 (zoon Gosen)",
+          "url": "https://www.openarchieven.nl/gra:26fd61e2-3c68-63c8-8f50-f0fc452250e0"
+        }
+      ]
+    },
+    {
+      "id": "pietertjen_jans_dikema",
+      "name": "Petertjen Jans Dikema (Meijer)",
+      "branch": "wijngaard-zierts",
+      "generation": 10,
+      "confirmed": true,
+      "born": "ged. 30 oktober 1726 (secundaire bron)",
+      "birthplace": "Midwolda / Scheemda",
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "badges": [
+        "📜 1747"
+      ],
+      "bio": "Dochter van Jan Gosens en Sara Meijer. Haar huwelijkscontract uit 1747 met Ubbo Jacobs Boekholt vormt de gouden brug terug naar de 17e-eeuwse families Meijer en Kist!",
+      "facts": [
+        "Vernoemde haar zoon Gosen (ged. 1757, Winschoten) rechtstreeks naar haar eigen vader Jan Gosens.",
+        "Dankzij de ooms Jacobus en Jannes Meijer op het huwelijkscontract van 1747 kon deze tak onomstotelijk tot 1681 worden doorgetrokken."
+      ],
+      "parents": [
+        "jan_gosens",
+        "sara_meijer"
+      ],
+      "sources": [
+        {
+          "label": "AlleGroningers — Huwelijkscontract Winschoten 1747-01-27",
+          "url": "https://www.openarchieven.nl/gra:b96fead2-4c04-0d8d-47ed-90343aa3ed33"
+        }
+      ]
+    },
+    {
+      "id": "jacob_meints_boekholt",
+      "name": "Jacob Meints Boekholt",
+      "branch": "wijngaard-zierts",
+      "generation": 11,
+      "confirmed": true,
+      "born": "1 juli 1694 (secundaire bron)",
+      "birthplace": "Scheemda",
+      "died": "1730–1731",
+      "deathplace": "Winschoten",
+      "occupation": null,
+      "badges": [
+        "📜 1600s",
+        "📜 Gen 11"
+      ],
+      "bio": "Stamvader van de 18e-eeuwse Boekholt-lijn in Winschoten; in 1730 wordt een begraafpost voor hem vermeld in het kerkboek van Winschoten.",
+      "facts": [
+        "Geboren tijdens de Gouden Eeuw (eind 17e eeuw) in het Oldambt.",
+        "Echtgenoot van Frouke Ubbes, die in 1747 nog als getuige optrad op het huwelijkscontract van hun zoon Ubbo."
+      ],
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleGroningers — DTB Begraven Winschoten 1730",
+          "url": "https://www.openarchieven.nl/gra:334caf4f-dd5b-c850-b1ba-d42432488adb"
+        },
+        {
+          "label": "AlleGroningers — Huwelijkscontract Winschoten 1747-01-27 (zoon)",
+          "url": "https://www.openarchieven.nl/gra:b96fead2-4c04-0d8d-47ed-90343aa3ed33"
+        }
+      ]
+    },
+    {
+      "id": "frouke_ubbes",
+      "name": "Frouke Ubbes",
+      "branch": "wijngaard-zierts",
+      "generation": 11,
+      "confirmed": true,
+      "born": "ca. 1700 (secundaire bron)",
+      "birthplace": "Winschoter Hogebrug",
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "badges": [
+        "📜 1600s",
+        "📜 Gen 11"
+      ],
+      "bio": "Echtgenote van Jacob Meints Boekholt; als getuige vermeld op het Winschoter huwelijkscontract van haar zoon Ubbo in januari 1747.",
+      "facts": [
+        "Bracht de karakteristieke Groningse voornaam 'Ubbo' in de familie Boekholt.",
+        "Woonde aan het einde van haar leven in Winschoten."
+      ],
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleGroningers — Huwelijkscontract Winschoten 1747-01-27",
+          "url": "https://www.openarchieven.nl/gra:b96fead2-4c04-0d8d-47ed-90343aa3ed33"
+        }
+      ]
+    },
+    {
+      "id": "jan_gosens",
+      "name": "Jan Gosens",
+      "branch": "wijngaard-zierts",
+      "generation": 11,
+      "confirmed": true,
+      "born": "vóór 1694 (secundaire bron)",
+      "birthplace": "Wagenborgen",
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "badges": [
+        "📜 1600s",
+        "📜 Gen 11"
+      ],
+      "bio": "Trouwde op 9 december 1725 in Scheemda met Sara Meijer; wordt op 27 januari 1747 in Winschoten genoemd op het huwelijkscontract van dochter Petertjen Jans Dikema.",
+      "facts": [
+        "Geboren vóór 1700 — direct verbonden met de 17e-eeuwse predikanten- en brouwerskring rond Scheemda en Eexta.",
+        "Op de akte van 1747 wordt hij samen met zijn zwagers Jacobus en Jannes Meijer vermeld."
+      ],
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleGroningers — DTB Trouwen Scheemda 1725-12-09",
+          "url": "https://www.openarchieven.nl/gra:2ada7d25-5b7c-2c63-2edb-70f0aba630bb"
+        },
+        {
+          "label": "AlleGroningers — Huwelijkscontract Winschoten 1747-01-27",
+          "url": "https://www.openarchieven.nl/gra:b96fead2-4c04-0d8d-47ed-90343aa3ed33"
+        }
+      ]
+    },
+    {
+      "id": "sara_meijer",
+      "name": "Sara Meijer",
+      "branch": "wijngaard-zierts",
+      "generation": 11,
+      "confirmed": true,
+      "born": "21 juli 1693",
+      "birthplace": "Eexta",
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "badges": [
+        "📜 1693",
+        "📜 Gen 11"
+      ],
+      "bio": "Gedoopt op 23 juli 1693 in Eexta als dochter van Everhardus (Evert) Meijer en Petronella Kist. Trouwde op 9 december 1725 in Scheemda met Jan Gosens.",
+      "facts": [
+        "Haar broer Hermannus (ged. 1696, Eexta) werd predikant te Leerort (Ostfriesland)!",
+        "Haar zeldzame dubbele doop/huwelijksvermelding vormt de harde archiefbrug naar het 17e-eeuwse Groningen (1681)."
+      ],
+      "parents": [
+        "everhardus_meijer",
+        "petronella_kist"
+      ],
+      "sources": [
+        {
+          "label": "AlleGroningers — DTB Dopen Eexta 1693-07-23",
+          "url": "https://www.openarchieven.nl/gra:7b62242e-3c2e-807b-f800-a1474358e9de"
+        },
+        {
+          "label": "AlleGroningers — DTB Trouwen Scheemda 1725-12-09",
+          "url": "https://www.openarchieven.nl/gra:2ada7d25-5b7c-2c63-2edb-70f0aba630bb"
+        }
+      ]
+    },
+    {
+      "id": "everhardus_meijer",
+      "name": "Everhardus (Evert) Meijer",
+      "branch": "wijngaard-zierts",
+      "generation": 12,
+      "confirmed": true,
+      "born": "ca. 1655–1660 (secundaire bron)",
+      "birthplace": "Groningen (regio)",
+      "died": "vóór 1726 (secundaire bron)",
+      "deathplace": "Scheemda / Eexta",
+      "occupation": "Brouwer & ouderling (secundaire bron)",
+      "badges": [
+        "📜 1681",
+        "⛪ Ouderling",
+        "📜 Gen 12"
+      ],
+      "bio": "Oudst primair gedateerd huwelijk in onze hele stamboom! Trouwde op 21 december 1681 in de stad Groningen met Petronella Kist en doopte kinderen in Eexta (1690–1696).",
+      "facts": [
+        "Gedoopt/gehuwd in de volle Gouden Eeuw — nog tijdens het stadhouderschap van Willem III!",
+        "In Groningse kerkelijke bronnen vermeld als ouderling te Scheemda en betrokken bij een brouwerij nabij Eexta/Zuidbroek."
+      ],
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleGroningers — DTB Trouwen Groningen 1681-12-21",
+          "url": "https://www.openarchieven.nl/gra:78786e5c-d44c-565e-96d0-ac501ea669c4"
+        },
+        {
+          "label": "AlleGroningers — DTB Dopen Eexta 1690, 1693 & 1696",
+          "url": "https://www.openarchieven.nl/gra:7b62242e-3c2e-807b-f800-a1474358e9de"
+        }
+      ]
+    },
+    {
+      "id": "petronella_kist",
+      "name": "Petronella ('Snelscke') Kist",
+      "branch": "wijngaard-zierts",
+      "generation": 12,
+      "confirmed": true,
+      "born": "ca. 1660 (secundaire bron)",
+      "birthplace": "Groningen",
+      "died": "vóór 1708 (secundaire bron)",
+      "deathplace": "Eexta / Scheemda",
+      "occupation": null,
+      "badges": [
+        "📜 1681",
+        "📜 Gen 12"
+      ],
+      "bio": "Groningse burgerdochter; trouwde op 21 december 1681 in Groningen met Everhardus Meijer. Werd volgens historisch bronnenonderzoek gedoopt als 'Snelscke' naar haar grootmoeder Snellichien Johans Abbringe.",
+      "facts": [
+        "Kreeg al op 19-jarige leeftijd 'venia aetatis' (vervroegde meerderjarigheid) omdat haar vader vroeg was overleden.",
+        "Ondertekende documenten zelf met 'Petronella' — een teken van geletterdheid in de 17e eeuw."
+      ],
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleGroningers — DTB Trouwen Groningen 1681-12-21",
+          "url": "https://www.openarchieven.nl/gra:78786e5c-d44c-565e-96d0-ac501ea669c4"
+        },
+        {
+          "label": "AlleGroningers — DTB Dopen Eexta 1696-01-12 (zoon Hermannus)",
+          "url": "https://www.openarchieven.nl/gra:6f52cb59-bd97-9508-549d-73ef3ee5575f"
+        }
+      ]
+    },
+    {
+      "id": "jan_wiltes_heijdema",
+      "name": "Jan Wiltes Heijdema",
+      "branch": "wijngaard-zierts",
+      "generation": 10,
+      "confirmed": true,
+      "born": "ca. 1700–1709 (secundaire bron)",
+      "birthplace": "Scharmer",
+      "died": "vóór december 1750 (secundaire bron)",
+      "deathplace": "Scharmer",
+      "occupation": null,
+      "badges": [
+        "📜 1736",
+        "📜 Gen 10"
+      ],
+      "bio": "Vader van Wilte Jans Heijdema (ged. 1736, Scharmer) en minstens drie andere kinderen (1738–1742) uit zijn huwelijk met Ida Thomas.",
+      "facts": [
+        "Volgens het Groninger geslachtenoverzicht van Redmer Alma was zijn vader Wilte Pieters schoolmeester in Scharmer (nog niet primair gedoopt/gekoppeld in OpenArchieven).",
+        "De schrijfwijze 'Heijdema' (met lange ij) werd in de 19e eeuw vereenvoudigd tot 'Heidema'."
+      ],
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleGroningers — DTB Dopen Scharmer 1736-04-01",
+          "url": "https://www.openarchieven.nl/gra:385ca2c1-888d-8c0f-7d34-1f6dbd271b6e"
+        },
+        {
+          "label": "AlleGroningers — DTB Dopen Scharmer 1738-07-01 (dochter Geertjen)",
+          "url": "https://www.openarchieven.nl/gra:3e2c174e-6601-00bb-6506-5b8c33167bea"
+        }
+      ]
+    },
+    {
+      "id": "ida_thomas",
+      "name": "Ida Thomas",
+      "branch": "wijngaard-zierts",
+      "generation": 10,
+      "confirmed": true,
+      "born": "ged. 18 augustus 1707 (secundaire bron)",
+      "birthplace": "Kropswolde",
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "badges": [
+        "📜 1707",
+        "📜 Gen 10"
+      ],
+      "bio": "Dochter van Tomas Ebels en Geertjen Tiaerts (gehuwd 1706). Gaf haar zeldzame voornaam 'Ida' door aan haar kleindochter Ida Wiltes Heidema (96 jaar!).",
+      "facts": [
+        "Liet tussen 1736 en 1742 minstens vier kinderen dopen in de kerk van Scharmer.",
+        "Na haar naam werd de voornaam Ida in de familie Heidema/Wijngaard eeuwenlang bewaard."
+      ],
+      "parents": [
+        "tomas_ebels",
+        "geertjen_tiaerts"
+      ],
+      "sources": [
+        {
+          "label": "AlleGroningers — DTB Dopen Scharmer 1736-04-01",
+          "url": "https://www.openarchieven.nl/gra:385ca2c1-888d-8c0f-7d34-1f6dbd271b6e"
+        },
+        {
+          "label": "AlleGroningers — DTB Trouwen Hoogezand 1706-04-25 (ouders)",
+          "url": "https://www.openarchieven.nl/gra:5ae0b7c3-78c9-5e74-3e88-fe7cd54171fd"
+        }
+      ]
+    },
+    {
+      "id": "tomas_ebels",
+      "name": "Tomas (Thomas) Ebels",
+      "branch": "wijngaard-zierts",
+      "generation": 11,
+      "confirmed": true,
+      "born": "ca. 1680",
+      "birthplace": "Hoogezand / Westerbroek (regio)",
+      "died": "begr. 4 november 1718",
+      "deathplace": "Foxhol",
+      "occupation": null,
+      "badges": [
+        "📜 1706",
+        "📜 Gen 11"
+      ],
+      "bio": "Trouwde op 25 april 1706 in Hoogezand (en 1 mei 1706 in Westerbroek) met Geertjen Tiaerts. Werd op 4 november 1718 begraven in Foxhol.",
+      "facts": [
+        "Tijdens zijn leven was de regio Hoogezand-Sappemeer-Foxhol een bruisend nieuw veenkoloniaal ontginningsgebied.",
+        "Zijn begraafpost in Foxhol (1718) is een van de vroegste begraafakten in onze stamboom."
+      ],
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleGroningers — DTB Trouwen Hoogezand 1706-04-25",
+          "url": "https://www.openarchieven.nl/gra:5ae0b7c3-78c9-5e74-3e88-fe7cd54171fd"
+        },
+        {
+          "label": "AlleGroningers — DTB Trouwen Westerbroek 1706-05-01",
+          "url": "https://www.openarchieven.nl/gra:a5eda1f2-3b36-6e62-1395-d789f1c6f21d"
+        },
+        {
+          "label": "AlleGroningers — DTB Begraven Foxhol 1718-11-04",
+          "url": "https://www.openarchieven.nl/gra:9122ae2d-c7df-6e49-1f1d-86765ed57718"
+        }
+      ]
+    },
+    {
+      "id": "geertjen_tiaerts",
+      "name": "Geertjen Tiaerts (Tjaarts)",
+      "branch": "wijngaard-zierts",
+      "generation": 11,
+      "confirmed": true,
+      "born": "ca. 1680",
+      "birthplace": "Westerbroek / Hoogezand (regio)",
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "badges": [
+        "📜 1706",
+        "📜 Gen 11"
+      ],
+      "bio": "Echtgenote van Tomas Ebels (gehuwd 1706 te Hoogezand/Westerbroek). Moeder van Ida Thomas (1707).",
+      "facts": [
+        "Haar patroniem 'Tiaerts/Tjaarts' is typisch voor de oude Groningse Ommelanden (dochter van Tjaart).",
+        "Dezelfde kerkboeken registreren zowel de ondertrouw/bevestiging in Hoogezand als in Westerbroek."
+      ],
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleGroningers — DTB Trouwen Hoogezand 1706-04-25",
+          "url": "https://www.openarchieven.nl/gra:5ae0b7c3-78c9-5e74-3e88-fe7cd54171fd"
+        },
+        {
+          "label": "AlleGroningers — DTB Trouwen Westerbroek 1706-05-01",
+          "url": "https://www.openarchieven.nl/gra:a5eda1f2-3b36-6e62-1395-d789f1c6f21d"
+        }
+      ]
+    },
+    {
+      "id": "jan_alvrigs_veldhuis",
+      "name": "Jan Alvrigs Veldhuis",
+      "branch": "wams-post",
+      "generation": 7,
+      "confirmed": true,
+      "born": "ca. 1815",
+      "birthplace": "Sellingen (Vlagtwedde)",
+      "died": null,
+      "deathplace": null,
+      "occupation": "Arbeider",
+      "bio": "Zoon van Alverig Jans Veldhuis en Dedde/Derkien Harms Tools. Trouwde op 1 juni 1843 in Vlagtwedde met de uit Bunde (Duitsland) afkomstige Margaretha Friderika Batteram.",
+      "facts": [
+        "Was bij zijn huwelijk in 1843 28 jaar oud en werkte als arbeider in Sellingen.",
+        "Zijn familienaam 'Veldhuis' verwijst naar de oude boerderij-/gehuchtnaam Vlagtwedder-Veldhuis (al bekend uit de hoenderbelastinglijst van 1568)."
+      ],
+      "parents": [
+        "alverig_jans_veldhuis",
+        "dedde_harms_tools"
+      ],
+      "sources": [
+        {
+          "label": "AlleGroningers — BS Huwelijk Vlagtwedde 1843, akte 11",
+          "url": "https://www.openarchieven.nl/gra:9fcf750a-427c-880f-92c5-fd516f8286f8"
+        }
+      ]
+    },
+    {
+      "id": "margaretha_friderika_batteram",
+      "name": "Margaretha Friderika Batteram",
+      "branch": "wams-post",
+      "generation": 7,
+      "confirmed": true,
+      "born": "ca. 1815",
+      "birthplace": "Bunde, Ostfriesland (Duitsland)",
+      "died": null,
+      "deathplace": null,
+      "occupation": "Dienstmeid",
+      "badges": [
+        "🇩🇪 Ostfriesland"
+      ],
+      "bio": "Geboren net over de grens in Bunde (Ostfriesland, Duitsland) als dochter van bakker Evert Jans Batteram en Wilhelmina Katharina van Uffelen. Trouwde in 1843 in Vlagtwedde.",
+      "facts": [
+        "De derde zelfstandige Duitse herkomstlijn in onze kwartierstaat (na Hannover/Emsland en Brandenburg)!",
+        "Bunde ligt vlak over de grens bij Nieuweschans — veel Ostfriese gezinnen trouwden in Oost-Groningen."
+      ],
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleGroningers — BS Huwelijk Vlagtwedde 1843, akte 11",
+          "url": "https://www.openarchieven.nl/gra:9fcf750a-427c-880f-92c5-fd516f8286f8"
+        }
+      ]
+    },
+    {
+      "id": "alverig_jans_veldhuis",
+      "name": "Alverig Jans Veldhuis",
+      "branch": "wams-post",
+      "generation": 8,
+      "confirmed": true,
+      "born": "ca. 1769 (secundaire bron)",
+      "birthplace": "Sellingen (Vlagtwedde)",
+      "died": null,
+      "deathplace": null,
+      "occupation": "Arbeider",
+      "badges": [
+        "📜 18e eeuw"
+      ],
+      "bio": "Arbeider in Sellingen (Vlagtwedde), echtgenoot van Dedde/Derkien Harms Tools. Samen doopten zij op 25 september 1808 dochter Trientje in de kerk van Sellingen.",
+      "facts": [
+        "De zeldzame voornaam 'Alverig' (ook Alvrig/Alverich) is kenmerkend voor het historische Westerwolde.",
+        "Zijn stamboom wordt in regionale Westerwoldse studies verbonden met het eeuwenoude erve Ten Velthuis."
+      ],
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleGroningers — DTB Dopen Sellingen 1808-09-25",
+          "url": "https://www.openarchieven.nl/gra:3f5fcee5-defe-7a25-e530-d63ffe187f0d"
+        },
+        {
+          "label": "AlleGroningers — BS Huwelijk Vlagtwedde 1843, akte 11 (zoon)",
+          "url": "https://www.openarchieven.nl/gra:9fcf750a-427c-880f-92c5-fd516f8286f8"
+        }
+      ]
+    },
+    {
+      "id": "dedde_harms_tools",
+      "name": "Dedde (Derkien) Harms Tools",
+      "branch": "wams-post",
+      "generation": 8,
+      "confirmed": true,
+      "born": "ca. 1771",
+      "birthplace": "Sellingen (Vlagtwedde)",
+      "died": "12 februari 1848",
+      "deathplace": "Vlagtwedde",
+      "occupation": null,
+      "badges": [
+        "🎂 77 jaar"
+      ],
+      "bio": "Dochter van arbeider Harm Derks en Haike Bastiaans (blijkens haar primaire overlijdensakte van 1848 — hiermee corrigeerden we een veelvoorkomende blogfout!).",
+      "facts": [
+        "Online stambomen koppelden haar vaak ten onrechte aan een ander echtpaar, maar haar originele overlijdensakte (Vlagtwedde 1848, akte 10) noemt eenduidig Harm Derks en Haike Bastiaans.",
+        "Overleed op 77-jarige leeftijd in Vlagtwedde."
+      ],
+      "parents": [
+        "harm_derks",
+        "haike_bastiaans"
+      ],
+      "sources": [
+        {
+          "label": "AlleGroningers — BS Overlijden Vlagtwedde 1848, akte 10",
+          "url": "https://www.openarchieven.nl/gra:72e76f1f-0135-e3ab-2a67-66587501f0cf"
+        },
+        {
+          "label": "AlleGroningers — DTB Dopen Sellingen 1808-09-25",
+          "url": "https://www.openarchieven.nl/gra:3f5fcee5-defe-7a25-e530-d63ffe187f0d"
+        }
+      ]
+    },
+    {
+      "id": "harm_derks",
+      "name": "Harm Derks",
+      "branch": "wams-post",
+      "generation": 9,
+      "confirmed": true,
+      "born": null,
+      "birthplace": "Sellingen (regio)",
+      "died": null,
+      "deathplace": null,
+      "occupation": "Arbeider",
+      "badges": [
+        "📜 18e eeuw"
+      ],
+      "bio": "Arbeider in Westerwolde; vader van Dedde (Derkien) Harms Tools (ca. 1771–1848).",
+      "facts": [
+        "Vermeld op de overlijdensakte van dochter Dedde in Vlagtwedde (1848).",
+        "Leefde midden 18e eeuw in het grensgebied rond Sellingen."
+      ],
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleGroningers — BS Overlijden Vlagtwedde 1848, akte 10 (dochter)",
+          "url": "https://www.openarchieven.nl/gra:72e76f1f-0135-e3ab-2a67-66587501f0cf"
+        }
+      ]
+    },
+    {
+      "id": "haike_bastiaans",
+      "name": "Haike Bastiaans",
+      "branch": "wams-post",
+      "generation": 9,
+      "confirmed": true,
+      "born": null,
+      "birthplace": "Sellingen (regio)",
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "badges": [
+        "📜 18e eeuw"
+      ],
+      "bio": "Echtgenote van arbeider Harm Derks; moeder van Dedde (Derkien) Harms Tools (ca. 1771–1848).",
+      "facts": [
+        "De voornaam 'Haike' is kenmerkend voor Oost-Groningen en het aangrenzende Ostfriesland.",
+        "Vermeld op de overlijdensakte van dochter Dedde in 1848."
+      ],
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleGroningers — BS Overlijden Vlagtwedde 1848, akte 10 (dochter)",
+          "url": "https://www.openarchieven.nl/gra:72e76f1f-0135-e3ab-2a67-66587501f0cf"
+        }
+      ]
     }
   ],
   "stories": [
@@ -3075,9 +4037,63 @@
       "era": "1893 – 2003",
       "title": "Zwolsche Vingers aan de Oude Vischmarkt & een professor in de familie",
       "body": "Generaties lang was bakkerij Hollak aan de Oude Vischmarkt 16 een begrip in Zwolle. Al in 1893 had Johannes Josephus Hollak 'Telephoon No. 50' om zijn Sinterklaas-etalage aan te kondigen, en in 1913 adverteerde de zaak trots met 'HOLLAK's Wettig Gedep. Zwolsche Vingers' — naast echte Deventer Koek en een filiaal aan de Assendorperstraat. In datzelfde gezin boven de bakkerij groeide Elisabeth Cecilia Maria Hollak (1913–1993) op naast haar jongere broer Jan (1915–2003): die promoveerde summa cum laude in Leuven op Hegel en werd gewoon hoogleraar filosofie in zowel Nijmegen als Amsterdam."
+    },
+    {
+      "branch": "wijngaard-zierts",
+      "era": "1681 – 1750",
+      "title": "Terug naar de Gouden Eeuw: het huwelijk van Everhardus Meijer & Petronella Kist (1681)",
+      "body": "Via een lang bewaard gebleven huwelijkscontract uit 1747 in Winschoten sprong onze stamboom ineens terug naar het jaar 1681! Op dat contract van bakker/schuitevaarder Ubbo Jacobs Boekholt en Petertjen Jans Dikema stonden haar ooms Jacobus en Jannes Meijer als getuigen. Dat bracht ons bij hun zus Sara Meijer (gedoopt 1693, Eexta) en hun ouders: Everhardus Meijer en de Groningse burgerdochter Petronella ('Snelscke') Kist, die op 21 december 1681 in Groningen trouwden — midden in de Gouden Eeuw!"
+    },
+    {
+      "branch": "wijngaard-zierts",
+      "era": "1768 – 1843",
+      "title": "Niet één, maar drie Duitse lijnen — én een voormoeder genaamd Roodborstje",
+      "body": "Eerst vonden we de Duitse wortels van de familie Rolwes en Albers in Hannover/Emsland (Meppen en Twist). Nu blijkt onze stamboom nóg internationaler: aan de Groningse Wijngaard-kant kwam voorvader Koert Klaassens Robers (ca. 1768–1835) uit Drohn in Brandenburg, en hij trouwde met dagloonster Aaltje Hindriks Roodborstje. Aan de Wams-kant kwam Margaretha Friderika Batteram (geb. ca. 1815) uit het Ostfriese Bunde — vlak over de grens bij Nieuweschans."
     }
   ],
   "timeline": [
+    {
+      "date": "21 dec 1681",
+      "branch": "wijngaard-zierts",
+      "event": "Huwelijk (DTB)",
+      "text": "Everhardus Meijer & Petronella Kist trouwen in de stad Groningen (vroegst primair gedateerd huwelijk!).",
+      "url": "https://www.openarchieven.nl/gra:78786e5c-d44c-565e-96d0-ac501ea669c4"
+    },
+    {
+      "date": "23 jul 1693",
+      "branch": "wijngaard-zierts",
+      "event": "Doop (DTB)",
+      "text": "Sara Meijer gedoopt in Eexta (dochter van Evert Meijer & Petronella Kist).",
+      "url": "https://www.openarchieven.nl/gra:7b62242e-3c2e-807b-f800-a1474358e9de"
+    },
+    {
+      "date": "25 apr 1706",
+      "branch": "wijngaard-zierts",
+      "event": "Huwelijk (DTB)",
+      "text": "Tomas Ebels & Geertjen Tiaerts trouwen in Hoogezand (en Westerbroek).",
+      "url": "https://www.openarchieven.nl/gra:5ae0b7c3-78c9-5e74-3e88-fe7cd54171fd"
+    },
+    {
+      "date": "4 nov 1718",
+      "branch": "wijngaard-zierts",
+      "event": "Begraven (DTB)",
+      "text": "Tomas Ebels begraven in Foxhol.",
+      "url": "https://www.openarchieven.nl/gra:9122ae2d-c7df-6e49-1f1d-86765ed57718"
+    },
+    {
+      "date": "9 dec 1725",
+      "branch": "wijngaard-zierts",
+      "event": "Huwelijk (DTB)",
+      "text": "Jan Gosens & Sara Meijers trouwen in Scheemda.",
+      "url": "https://www.openarchieven.nl/gra:2ada7d25-5b7c-2c63-2edb-70f0aba630bb"
+    },
+    {
+      "date": "1 apr 1736",
+      "branch": "wijngaard-zierts",
+      "event": "Doop (DTB)",
+      "text": "Wilte Jans Heijdema gedoopt in Scharmer (zoon van Jan Wiltes Heijdema & Ida Thomas).",
+      "url": "https://www.openarchieven.nl/gra:385ca2c1-888d-8c0f-7d34-1f6dbd271b6e"
+    },
     {
       "date": "ca. 1743",
       "branch": "wams-post",
@@ -3093,11 +4109,25 @@
       "url": "https://www.openarchieven.nl/frl:12af0067-2648-bc89-2748-41e4e5b6788d"
     },
     {
+      "date": "27 jan 1747",
+      "branch": "wijngaard-zierts",
+      "event": "Huwelijkscontract",
+      "text": "Ubbo Jacobs Boekholt & Petertjen Jans Dikema te Winschoten (met ooms Meijer & Frouke Ubbes als getuigen!).",
+      "url": "https://www.openarchieven.nl/gra:b96fead2-4c04-0d8d-47ed-90343aa3ed33"
+    },
+    {
       "date": "ca. 1755",
       "branch": "akkerman-hollak",
       "event": "Geboorte",
       "text": "Rebecca Overmars geboren in Ambt Ommen (86 jaar geworden).",
       "url": "https://www.openarchieven.nl/hco:8188B943-F43A-4BD0-BB54-9FD1112E7F49"
+    },
+    {
+      "date": "3 mei 1761",
+      "branch": "wijngaard-zierts",
+      "event": "Huwelijk (DTB)",
+      "text": "Wilte Jans Heijdema & Eltje Gerrits (Vaster) trouwen in Noorddijk.",
+      "url": "https://www.openarchieven.nl/gra:62cff032-7d1b-72e1-0a2d-d10f634912bc"
     },
     {
       "date": "19 sep 1762",
@@ -3112,6 +4142,13 @@
       "event": "Geboorte",
       "text": "Ida Wiltes Heidema geboren in Noorddijk (overleed in 1859 op 96-jarige leeftijd).",
       "url": "https://www.openarchieven.nl/gra:fda14a7d-b0c6-039c-c4f5-e8535ba786c6"
+    },
+    {
+      "date": "27 feb 1779",
+      "branch": "wijngaard-zierts",
+      "event": "Geboorte",
+      "text": "Ubbo Jacobs Boekholt geboren in Oostwold (later koopman en broodbakker).",
+      "url": "https://www.openarchieven.nl/gra:6F90AC39-1345-4A2E-9F80-B1D06F22C092"
     },
     {
       "date": "23 mei 1786",
@@ -3161,6 +4198,13 @@
       "event": "Overlijden",
       "text": "Schipper Nanne Hindriks Wambs (45) overlijdt in Delfzijl.",
       "url": "https://www.openarchieven.nl/gra:526514f5-df16-8931-d79b-7447ae5ae373"
+    },
+    {
+      "date": "26 nov 1819",
+      "branch": "wijngaard-zierts",
+      "event": "Geboorte",
+      "text": "Hindrik Koerts Robers geboren in Noordbroek (zoon van Koert uit Brandenburg & Aaltje Roodborstje).",
+      "url": "https://www.openarchieven.nl/gra:457e7a43-2a00-7900-b6fa-a908d30326b6"
     },
     {
       "date": "6 aug 1821",
@@ -3282,6 +4326,13 @@
       "url": "https://www.openarchieven.nl/nha:41404C11-CCA6-487F-B65E-F41F0873176B"
     },
     {
+      "date": "1 jun 1843",
+      "branch": "wams-post",
+      "event": "Huwelijk",
+      "text": "Jan Alvrigs Veldhuis (Sellingen) & Margaretha Friderika Batteram (Bunde, Ostfriesland DE) trouwen in Vlagtwedde.",
+      "url": "https://www.openarchieven.nl/gra:9fcf750a-427c-880f-92c5-fd516f8286f8"
+    },
+    {
       "date": "9 aug 1849",
       "branch": "kutterik-rolwes",
       "event": "Overlijden",
@@ -3343,6 +4394,13 @@
       "event": "Geboorte",
       "text": "Cornelis Gijsbertus Post (als Lamping) geboren in Schiedam.",
       "url": "https://www.openarchieven.nl/rzh:204a6141-e5e9-496c-9631-ac69e2628ec5"
+    },
+    {
+      "date": "26 mei 1868",
+      "branch": "wijngaard-zierts",
+      "event": "Overlijden",
+      "text": "Ubbo Jacobs Boekhout (89) overlijdt in Winschoten.",
+      "url": "https://www.openarchieven.nl/gra:84220b2a-fc22-1cb6-94ae-975e94c20afd"
     },
     {
       "date": "16 nov 1870",
@@ -3691,9 +4749,9 @@
   "regions": [
     {
       "region": "Groningen",
-      "places": "Groningen, Veendam, Muntendam, Noordbroek, Nieuwe Pekela, Kropswolde, Onstwedde, Vlagtwedde, Delfzijl, Noorddijk",
-      "families": "Wijngaard, Heidema, Robers, Bult, Nieborg, Wams/Wambs, Veldhuis, van der Laan",
-      "period": "1730s – 1979"
+      "places": "Groningen, Veendam, Muntendam, Noordbroek, Nieuwe Pekela, Kropswolde, Onstwedde, Vlagtwedde, Delfzijl, Noorddijk, Scharmer, Hoogezand, Westerbroek, Foxhol, Beerta, Oostwold, Winschoten, Scheemda, Eexta, Finsterwolde",
+      "families": "Wijngaard, Heidema, Robers, Bult, Nieborg, Wams/Wambs, Veldhuis, van der Laan, Boekholt, van Barenborg, Dikema, Meijer, Kist, Ebels, Tiaerts, Roodborstje, Tools",
+      "period": "ca. 1655 – 1979"
     },
     {
       "region": "Overijssel",
@@ -3742,6 +4800,12 @@
       "places": "Utrecht",
       "families": "Hollak, Huinck, Schuurmans",
       "period": "1820s – 1870s"
+    },
+    {
+      "region": "Brandenburg & Ostfriesland (DE)",
+      "places": "Drohn (Brandenburg), Bunde (Ostfriesland)",
+      "families": "Robers, Batteram",
+      "period": "midden 1700s – 1843"
     }
   ],
   "relatives": [
@@ -3964,8 +5028,8 @@
     {
       "source": "DTB-kerkboeken (vóór 1811)",
       "status": "Gedeeltelijk gecheckt",
-      "result": "Doorbraken in Noorddijk (1762), Groningen (1786), Haarlem (1791), Nieuwe Pekela (1796) en Muntendam (1807).",
-      "next": "Oude Friese doopboeken (Haskerland/Swarts) en Ommen (Hollak/Overmars)."
+      "result": "Doorbraken terug tot 1681 (Gen 12!): Groningen 1681 (Meijer/Kist), Eexta 1693, Hoogezand 1706, Scharmer 1736, Winschoten 1747, Noorddijk 1761/1762, Haarlem 1791 en Nieuwe Pekela 1796.",
+      "next": "Om richting 1500 te gaan: pre-DTB Groninger Huwelijkscontracten, Protokollen van Westerwolde, Friese Stemcohieren en Duitse Matricula (Meppen/Twist)."
     },
     {
       "source": "Bevolkingsregisters (1850–1939)",
@@ -4034,7 +5098,7 @@
       "branches": [
         "wijngaard-zierts"
       ],
-      "min_year": 1762,
+      "min_year": 1655,
       "max_year": 2022,
       "entries": [
         {
@@ -4108,6 +5172,34 @@
           "roles": [
             "Overleden (zijtak)"
           ]
+        },
+        {
+          "person_id": "everhardus_meijer",
+          "is_relative": false,
+          "name": "Everhardus (Evert) Meijer",
+          "branch": "wijngaard-zierts",
+          "generation": 12,
+          "roles": [
+            "DTB-huwelijk (1681)"
+          ],
+          "years": "1655–1726",
+          "min_year": 1655,
+          "max_year": 1726,
+          "occupation": "Brouwer & ouderling (secundaire bron)"
+        },
+        {
+          "person_id": "petronella_kist",
+          "is_relative": false,
+          "name": "Petronella ('Snelscke') Kist",
+          "branch": "wijngaard-zierts",
+          "generation": 12,
+          "roles": [
+            "DTB-huwelijk (1681)"
+          ],
+          "years": "1660–1708",
+          "min_year": 1660,
+          "max_year": 1708,
+          "occupation": null
         }
       ]
     },
@@ -4340,8 +5432,8 @@
       "branches": [
         "wijngaard-zierts"
       ],
-      "min_year": 1843,
-      "max_year": 1843,
+      "min_year": 1768,
+      "max_year": 1886,
       "entries": [
         {
           "person_id": "heiltje_robers",
@@ -4356,6 +5448,62 @@
           "roles": [
             "Geboren"
           ]
+        },
+        {
+          "person_id": "hindrik_koerts_robers",
+          "is_relative": false,
+          "name": "Hindrik Koerts Robers",
+          "branch": "wijngaard-zierts",
+          "generation": 7,
+          "roles": [
+            "Geboren & overleden"
+          ],
+          "years": "1819–1885",
+          "min_year": 1819,
+          "max_year": 1885,
+          "occupation": "Timmerman"
+        },
+        {
+          "person_id": "antje_ubbes_boekholt",
+          "is_relative": false,
+          "name": "Antje Ubbes Boekholt",
+          "branch": "wijngaard-zierts",
+          "generation": 7,
+          "roles": [
+            "Overleden"
+          ],
+          "years": "1817–1886",
+          "min_year": 1817,
+          "max_year": 1886,
+          "occupation": null
+        },
+        {
+          "person_id": "koert_klaassens_robers",
+          "is_relative": false,
+          "name": "Koert Klaassens Robers",
+          "branch": "wijngaard-zierts",
+          "generation": 8,
+          "roles": [
+            "Overleden"
+          ],
+          "years": "1768–1835",
+          "min_year": 1768,
+          "max_year": 1835,
+          "occupation": "Dagloner / arbeider"
+        },
+        {
+          "person_id": "aaltje_hindriks_roodborstje",
+          "is_relative": false,
+          "name": "Aaltje Hindriks Roodborstje",
+          "branch": "wijngaard-zierts",
+          "generation": 8,
+          "roles": [
+            "Woonde (1819)"
+          ],
+          "years": "1784",
+          "min_year": 1784,
+          "max_year": 1784,
+          "occupation": "Dagloonster"
         }
       ]
     },
@@ -4370,7 +5518,7 @@
       "branches": [
         "wijngaard-zierts"
       ],
-      "min_year": 1762,
+      "min_year": 1707,
       "max_year": 1876,
       "entries": [
         {
@@ -4414,6 +5562,20 @@
           "roles": [
             "Woonde (1797)"
           ]
+        },
+        {
+          "person_id": "ida_thomas",
+          "is_relative": false,
+          "name": "Ida Thomas",
+          "branch": "wijngaard-zierts",
+          "generation": 10,
+          "roles": [
+            "Geboren (1707)"
+          ],
+          "years": "1707",
+          "min_year": 1707,
+          "max_year": 1707,
+          "occupation": null
         }
       ]
     },
@@ -4634,7 +5796,7 @@
       "branches": [
         "wams-post"
       ],
-      "min_year": 1868,
+      "min_year": 1771,
       "max_year": 1868,
       "entries": [
         {
@@ -4650,6 +5812,34 @@
           "roles": [
             "Geboren"
           ]
+        },
+        {
+          "person_id": "margaretha_friderika_batteram",
+          "is_relative": false,
+          "name": "Margaretha Friderika Batteram",
+          "branch": "wams-post",
+          "generation": 7,
+          "roles": [
+            "Huwelijk (1843)"
+          ],
+          "years": "1815",
+          "min_year": 1815,
+          "max_year": 1815,
+          "occupation": "Dienstmeid"
+        },
+        {
+          "person_id": "dedde_harms_tools",
+          "is_relative": false,
+          "name": "Dedde (Derkien) Harms Tools",
+          "branch": "wams-post",
+          "generation": 8,
+          "roles": [
+            "Overleden (77 jaar)"
+          ],
+          "years": "1771–1848",
+          "min_year": 1771,
+          "max_year": 1848,
+          "occupation": null
         }
       ]
     },
@@ -4664,8 +5854,8 @@
       "branches": [
         "wams-post"
       ],
-      "min_year": 1844,
-      "max_year": 1844,
+      "min_year": 1769,
+      "max_year": 1848,
       "entries": [
         {
           "person_id": "mina_veldhuis",
@@ -4680,6 +5870,76 @@
           "roles": [
             "Geboren"
           ]
+        },
+        {
+          "person_id": "jan_alvrigs_veldhuis",
+          "is_relative": false,
+          "name": "Jan Alvrigs Veldhuis",
+          "branch": "wams-post",
+          "generation": 7,
+          "roles": [
+            "Geboren & arbeider"
+          ],
+          "years": "1815",
+          "min_year": 1815,
+          "max_year": 1815,
+          "occupation": "Arbeider"
+        },
+        {
+          "person_id": "alverig_jans_veldhuis",
+          "is_relative": false,
+          "name": "Alverig Jans Veldhuis",
+          "branch": "wams-post",
+          "generation": 8,
+          "roles": [
+            "DTB-doop (1808)"
+          ],
+          "years": "1769",
+          "min_year": 1769,
+          "max_year": 1769,
+          "occupation": "Arbeider"
+        },
+        {
+          "person_id": "dedde_harms_tools",
+          "is_relative": false,
+          "name": "Dedde (Derkien) Harms Tools",
+          "branch": "wams-post",
+          "generation": 8,
+          "roles": [
+            "Geboren (ca. 1771)"
+          ],
+          "years": "1771–1848",
+          "min_year": 1771,
+          "max_year": 1848,
+          "occupation": null
+        },
+        {
+          "person_id": "harm_derks",
+          "is_relative": false,
+          "name": "Harm Derks",
+          "branch": "wams-post",
+          "generation": 9,
+          "roles": [
+            "Arbeider"
+          ],
+          "years": "Gen 9",
+          "min_year": null,
+          "max_year": null,
+          "occupation": "Arbeider"
+        },
+        {
+          "person_id": "haike_bastiaans",
+          "is_relative": false,
+          "name": "Haike Bastiaans",
+          "branch": "wams-post",
+          "generation": 9,
+          "roles": [
+            "Woonde"
+          ],
+          "years": "Gen 9",
+          "min_year": null,
+          "max_year": null,
+          "occupation": null
         }
       ]
     },
@@ -6561,6 +7821,588 @@
           ]
         }
       ]
+    },
+    {
+      "name": "Scharmer",
+      "region": "Groningen",
+      "lat": 53.195,
+      "lon": 6.706,
+      "kind": "nl",
+      "id": "scharmer",
+      "major": false,
+      "branches": [
+        "wijngaard-zierts"
+      ],
+      "min_year": 1700,
+      "max_year": 1750,
+      "entries": [
+        {
+          "person_id": "jan_wiltes_heijdema",
+          "is_relative": false,
+          "name": "Jan Wiltes Heijdema",
+          "branch": "wijngaard-zierts",
+          "generation": 10,
+          "roles": [
+            "Doop kinderen (1736–1742)"
+          ],
+          "years": "1700–1750",
+          "min_year": 1700,
+          "max_year": 1750,
+          "occupation": null
+        },
+        {
+          "person_id": "ida_thomas",
+          "is_relative": false,
+          "name": "Ida Thomas",
+          "branch": "wijngaard-zierts",
+          "generation": 10,
+          "roles": [
+            "Doop kinderen (1736–1742)"
+          ],
+          "years": "1707",
+          "min_year": 1707,
+          "max_year": 1707,
+          "occupation": null
+        },
+        {
+          "person_id": "wilte_jans_heidema",
+          "is_relative": false,
+          "name": "Wilte Jans Heidema",
+          "branch": "wijngaard-zierts",
+          "generation": 9,
+          "roles": [
+            "Gedoopt (1736)"
+          ],
+          "years": "1736",
+          "min_year": 1736,
+          "max_year": 1736,
+          "occupation": "Arbeider"
+        }
+      ]
+    },
+    {
+      "name": "Hoogezand",
+      "region": "Groningen",
+      "lat": 53.162,
+      "lon": 6.762,
+      "kind": "nl",
+      "id": "hoogezand",
+      "major": false,
+      "branches": [
+        "wijngaard-zierts"
+      ],
+      "min_year": 1680,
+      "max_year": 1718,
+      "entries": [
+        {
+          "person_id": "tomas_ebels",
+          "is_relative": false,
+          "name": "Tomas (Thomas) Ebels",
+          "branch": "wijngaard-zierts",
+          "generation": 11,
+          "roles": [
+            "DTB-huwelijk (1706)"
+          ],
+          "years": "1680–1718",
+          "min_year": 1680,
+          "max_year": 1718,
+          "occupation": null
+        },
+        {
+          "person_id": "geertjen_tiaerts",
+          "is_relative": false,
+          "name": "Geertjen Tiaerts (Tjaarts)",
+          "branch": "wijngaard-zierts",
+          "generation": 11,
+          "roles": [
+            "DTB-huwelijk (1706)"
+          ],
+          "years": "1680",
+          "min_year": 1680,
+          "max_year": 1680,
+          "occupation": null
+        }
+      ]
+    },
+    {
+      "name": "Westerbroek",
+      "region": "Groningen",
+      "lat": 53.184,
+      "lon": 6.685,
+      "kind": "nl",
+      "id": "westerbroek",
+      "major": false,
+      "branches": [
+        "wijngaard-zierts"
+      ],
+      "min_year": 1680,
+      "max_year": 1718,
+      "entries": [
+        {
+          "person_id": "tomas_ebels",
+          "is_relative": false,
+          "name": "Tomas (Thomas) Ebels",
+          "branch": "wijngaard-zierts",
+          "generation": 11,
+          "roles": [
+            "DTB-huwelijk (1706)"
+          ],
+          "years": "1680–1718",
+          "min_year": 1680,
+          "max_year": 1718,
+          "occupation": null
+        }
+      ]
+    },
+    {
+      "name": "Foxhol",
+      "region": "Groningen",
+      "lat": 53.168,
+      "lon": 6.734,
+      "kind": "nl",
+      "id": "foxhol",
+      "major": false,
+      "branches": [
+        "wijngaard-zierts"
+      ],
+      "min_year": 1680,
+      "max_year": 1718,
+      "entries": [
+        {
+          "person_id": "tomas_ebels",
+          "is_relative": false,
+          "name": "Tomas (Thomas) Ebels",
+          "branch": "wijngaard-zierts",
+          "generation": 11,
+          "roles": [
+            "Begraven (1718)"
+          ],
+          "years": "1680–1718",
+          "min_year": 1680,
+          "max_year": 1718,
+          "occupation": null
+        }
+      ]
+    },
+    {
+      "name": "Beerta",
+      "region": "Groningen",
+      "lat": 53.18,
+      "lon": 7.09,
+      "kind": "nl",
+      "id": "beerta",
+      "major": false,
+      "branches": [
+        "wijngaard-zierts"
+      ],
+      "min_year": 1779,
+      "max_year": 1886,
+      "entries": [
+        {
+          "person_id": "antje_ubbes_boekholt",
+          "is_relative": false,
+          "name": "Antje Ubbes Boekholt",
+          "branch": "wijngaard-zierts",
+          "generation": 7,
+          "roles": [
+            "Geboren"
+          ],
+          "years": "1817–1886",
+          "min_year": 1817,
+          "max_year": 1886,
+          "occupation": null
+        },
+        {
+          "person_id": "ubbo_jacobs_boekholt",
+          "is_relative": false,
+          "name": "Ubbo Jacobs Boekholt (Boekhout)",
+          "branch": "wijngaard-zierts",
+          "generation": 8,
+          "roles": [
+            "Broodbakker"
+          ],
+          "years": "1779–1868",
+          "min_year": 1779,
+          "max_year": 1868,
+          "occupation": "Koopman (1813–1814), later broodbakker (1823–1827)"
+        }
+      ]
+    },
+    {
+      "name": "Oostwold (Oldambt)",
+      "region": "Groningen",
+      "lat": 53.204,
+      "lon": 7.043,
+      "kind": "nl",
+      "id": "oostwold",
+      "major": false,
+      "branches": [
+        "wijngaard-zierts"
+      ],
+      "min_year": 1747,
+      "max_year": 1868,
+      "entries": [
+        {
+          "person_id": "ubbo_jacobs_boekholt",
+          "is_relative": false,
+          "name": "Ubbo Jacobs Boekholt (Boekhout)",
+          "branch": "wijngaard-zierts",
+          "generation": 8,
+          "roles": [
+            "Geboren"
+          ],
+          "years": "1779–1868",
+          "min_year": 1779,
+          "max_year": 1868,
+          "occupation": "Koopman (1813–1814), later broodbakker (1823–1827)"
+        },
+        {
+          "person_id": "heilke_daniels_barenborg",
+          "is_relative": false,
+          "name": "Heilke Daniëls van Barenborg",
+          "branch": "wijngaard-zierts",
+          "generation": 8,
+          "roles": [
+            "Woonde (1796–1814)"
+          ],
+          "years": "Gen 8",
+          "min_year": null,
+          "max_year": null,
+          "occupation": null
+        },
+        {
+          "person_id": "jakob_ubbes_boekholt",
+          "is_relative": false,
+          "name": "Jakob Ubbes Boekholt",
+          "branch": "wijngaard-zierts",
+          "generation": 9,
+          "roles": [
+            "Bakker"
+          ],
+          "years": "1747–1822",
+          "min_year": 1747,
+          "max_year": 1822,
+          "occupation": "Bakker"
+        },
+        {
+          "person_id": "trijntje_daniels_barenborg",
+          "is_relative": false,
+          "name": "Trijntje Daniëls van Barenborg",
+          "branch": "wijngaard-zierts",
+          "generation": 9,
+          "roles": [
+            "Bakkersche; overleden"
+          ],
+          "years": "1750–1825",
+          "min_year": 1750,
+          "max_year": 1825,
+          "occupation": "Bakkersche"
+        }
+      ]
+    },
+    {
+      "name": "Winschoten",
+      "region": "Groningen",
+      "lat": 53.144,
+      "lon": 7.035,
+      "kind": "nl",
+      "id": "winschoten",
+      "major": false,
+      "branches": [
+        "wijngaard-zierts"
+      ],
+      "min_year": 1694,
+      "max_year": 1868,
+      "entries": [
+        {
+          "person_id": "ubbo_jacobs_boekholt",
+          "is_relative": false,
+          "name": "Ubbo Jacobs Boekholt (Boekhout)",
+          "branch": "wijngaard-zierts",
+          "generation": 8,
+          "roles": [
+            "Overleden (89 jaar)"
+          ],
+          "years": "1779–1868",
+          "min_year": 1779,
+          "max_year": 1868,
+          "occupation": "Koopman (1813–1814), later broodbakker (1823–1827)"
+        },
+        {
+          "person_id": "jakob_ubbes_boekholt",
+          "is_relative": false,
+          "name": "Jakob Ubbes Boekholt",
+          "branch": "wijngaard-zierts",
+          "generation": 9,
+          "roles": [
+            "Gedoopt (1747)"
+          ],
+          "years": "1747–1822",
+          "min_year": 1747,
+          "max_year": 1822,
+          "occupation": "Bakker"
+        },
+        {
+          "person_id": "ubbo_jacobs_boekholt_1722",
+          "is_relative": false,
+          "name": "Ubbo Jacobs Boekholt",
+          "branch": "wijngaard-zierts",
+          "generation": 10,
+          "roles": [
+            "Huwelijkscontract (1747)"
+          ],
+          "years": "1722–1776",
+          "min_year": 1722,
+          "max_year": 1776,
+          "occupation": "Schuitevaarder (secundaire bron)"
+        },
+        {
+          "person_id": "pietertjen_jans_dikema",
+          "is_relative": false,
+          "name": "Petertjen Jans Dikema (Meijer)",
+          "branch": "wijngaard-zierts",
+          "generation": 10,
+          "roles": [
+            "Huwelijkscontract (1747)"
+          ],
+          "years": "1726",
+          "min_year": 1726,
+          "max_year": 1726,
+          "occupation": null
+        },
+        {
+          "person_id": "jacob_meints_boekholt",
+          "is_relative": false,
+          "name": "Jacob Meints Boekholt",
+          "branch": "wijngaard-zierts",
+          "generation": 11,
+          "roles": [
+            "Begraven (1730)"
+          ],
+          "years": "1694–1730",
+          "min_year": 1694,
+          "max_year": 1731,
+          "occupation": null
+        },
+        {
+          "person_id": "frouke_ubbes",
+          "is_relative": false,
+          "name": "Frouke Ubbes",
+          "branch": "wijngaard-zierts",
+          "generation": 11,
+          "roles": [
+            "Getuige (1747)"
+          ],
+          "years": "1700",
+          "min_year": 1700,
+          "max_year": 1700,
+          "occupation": null
+        }
+      ]
+    },
+    {
+      "name": "Finsterwolde",
+      "region": "Groningen",
+      "lat": 53.197,
+      "lon": 7.09,
+      "kind": "nl",
+      "id": "finsterwolde",
+      "major": false,
+      "branches": [
+        "wijngaard-zierts"
+      ],
+      "min_year": 1750,
+      "max_year": 1825,
+      "entries": [
+        {
+          "person_id": "trijntje_daniels_barenborg",
+          "is_relative": false,
+          "name": "Trijntje Daniëls van Barenborg",
+          "branch": "wijngaard-zierts",
+          "generation": 9,
+          "roles": [
+            "Geboren (1750)"
+          ],
+          "years": "1750–1825",
+          "min_year": 1750,
+          "max_year": 1825,
+          "occupation": "Bakkersche"
+        },
+        {
+          "person_id": "daniel_daniels_barenborg",
+          "is_relative": false,
+          "name": "Daniël Daniëls van Barenborg",
+          "branch": "wijngaard-zierts",
+          "generation": 10,
+          "roles": [
+            "Landgebruiker"
+          ],
+          "years": "Gen 10",
+          "min_year": null,
+          "max_year": null,
+          "occupation": "Landgebruiker"
+        },
+        {
+          "person_id": "antje_jans_wegmans",
+          "is_relative": false,
+          "name": "Antje Jans Wegmans",
+          "branch": "wijngaard-zierts",
+          "generation": 10,
+          "roles": [
+            "Woonde"
+          ],
+          "years": "Gen 10",
+          "min_year": null,
+          "max_year": null,
+          "occupation": null
+        }
+      ]
+    },
+    {
+      "name": "Scheemda",
+      "region": "Groningen",
+      "lat": 53.172,
+      "lon": 6.968,
+      "kind": "nl",
+      "id": "scheemda",
+      "major": false,
+      "branches": [
+        "wijngaard-zierts"
+      ],
+      "min_year": 1693,
+      "max_year": 1731,
+      "entries": [
+        {
+          "person_id": "jacob_meints_boekholt",
+          "is_relative": false,
+          "name": "Jacob Meints Boekholt",
+          "branch": "wijngaard-zierts",
+          "generation": 11,
+          "roles": [
+            "Geboren (1694)"
+          ],
+          "years": "1694–1730",
+          "min_year": 1694,
+          "max_year": 1731,
+          "occupation": null
+        },
+        {
+          "person_id": "jan_gosens",
+          "is_relative": false,
+          "name": "Jan Gosens",
+          "branch": "wijngaard-zierts",
+          "generation": 11,
+          "roles": [
+            "DTB-huwelijk (1725)"
+          ],
+          "years": "1694",
+          "min_year": 1694,
+          "max_year": 1694,
+          "occupation": null
+        },
+        {
+          "person_id": "sara_meijer",
+          "is_relative": false,
+          "name": "Sara Meijer",
+          "branch": "wijngaard-zierts",
+          "generation": 11,
+          "roles": [
+            "DTB-huwelijk (1725)"
+          ],
+          "years": "1693",
+          "min_year": 1693,
+          "max_year": 1693,
+          "occupation": null
+        }
+      ]
+    },
+    {
+      "name": "Eexta",
+      "region": "Groningen",
+      "lat": 53.164,
+      "lon": 6.955,
+      "kind": "nl",
+      "id": "eexta",
+      "major": false,
+      "branches": [
+        "wijngaard-zierts"
+      ],
+      "min_year": 1655,
+      "max_year": 1726,
+      "entries": [
+        {
+          "person_id": "sara_meijer",
+          "is_relative": false,
+          "name": "Sara Meijer",
+          "branch": "wijngaard-zierts",
+          "generation": 11,
+          "roles": [
+            "Gedoopt (1693)"
+          ],
+          "years": "1693",
+          "min_year": 1693,
+          "max_year": 1693,
+          "occupation": null
+        },
+        {
+          "person_id": "everhardus_meijer",
+          "is_relative": false,
+          "name": "Everhardus (Evert) Meijer",
+          "branch": "wijngaard-zierts",
+          "generation": 12,
+          "roles": [
+            "Doop kinderen (1690–1696)"
+          ],
+          "years": "1655–1726",
+          "min_year": 1655,
+          "max_year": 1726,
+          "occupation": "Brouwer & ouderling (secundaire bron)"
+        },
+        {
+          "person_id": "petronella_kist",
+          "is_relative": false,
+          "name": "Petronella ('Snelscke') Kist",
+          "branch": "wijngaard-zierts",
+          "generation": 12,
+          "roles": [
+            "Doop kinderen (1690–1696)"
+          ],
+          "years": "1660–1708",
+          "min_year": 1660,
+          "max_year": 1708,
+          "occupation": null
+        }
+      ]
+    },
+    {
+      "name": "Bunde (Ostfriesland, DE)",
+      "region": "Brandenburg & Ostfriesland (DE)",
+      "lat": 53.186,
+      "lon": 7.269,
+      "kind": "de",
+      "id": "bunde",
+      "major": false,
+      "branches": [
+        "wams-post"
+      ],
+      "min_year": 1815,
+      "max_year": 1815,
+      "entries": [
+        {
+          "person_id": "margaretha_friderika_batteram",
+          "is_relative": false,
+          "name": "Margaretha Friderika Batteram",
+          "branch": "wams-post",
+          "generation": 7,
+          "roles": [
+            "Geboren (Ostfriesland, DE)"
+          ],
+          "years": "1815",
+          "min_year": 1815,
+          "max_year": 1815,
+          "occupation": "Dienstmeid"
+        }
+      ]
     }
   ],
   "migrations": [
@@ -7988,6 +9830,136 @@
           "place_id": "amsterdam",
           "year": "1965–2003",
           "label": "Hoogleraar Nijmegen & UvA; overleden in Amsterdam (88 jaar)"
+        }
+      ]
+    },
+    {
+      "key": "p:everhardus_meijer",
+      "person_id": "everhardus_meijer",
+      "is_relative": false,
+      "relative_id": null,
+      "name": "Everhardus (Evert) Meijer",
+      "branch": "wijngaard-zierts",
+      "generation": 12,
+      "years": "1681–1696+",
+      "min_year": 1681,
+      "max_year": 1696,
+      "role": "Brouwer & ouderling (secundaire bron)",
+      "stops": [
+        {
+          "place_id": "groningen",
+          "year": "1681",
+          "label": "DTB-huwelijk met Petronella Kist"
+        },
+        {
+          "place_id": "eexta",
+          "year": "1690–1696",
+          "label": "Doop kinderen (o.a. Sara 1693 & predikant Hermannus 1696)"
+        }
+      ]
+    },
+    {
+      "key": "p:petronella_kist",
+      "person_id": "petronella_kist",
+      "is_relative": false,
+      "relative_id": null,
+      "name": "Petronella ('Snelscke') Kist",
+      "branch": "wijngaard-zierts",
+      "generation": 12,
+      "years": "1681–1696+",
+      "min_year": 1681,
+      "max_year": 1696,
+      "role": null,
+      "stops": [
+        {
+          "place_id": "groningen",
+          "year": "1681",
+          "label": "Burgerdochter; DTB-huwelijk"
+        },
+        {
+          "place_id": "eexta",
+          "year": "1690–1696",
+          "label": "Moeder; doop kinderen in Eexta"
+        }
+      ]
+    },
+    {
+      "key": "p:sara_meijer",
+      "person_id": "sara_meijer",
+      "is_relative": false,
+      "relative_id": null,
+      "name": "Sara Meijer",
+      "branch": "wijngaard-zierts",
+      "generation": 11,
+      "years": "1693–1725+",
+      "min_year": 1693,
+      "max_year": 1725,
+      "role": null,
+      "stops": [
+        {
+          "place_id": "eexta",
+          "year": "1693",
+          "label": "Gedoopt op 23 juli 1693"
+        },
+        {
+          "place_id": "scheemda",
+          "year": "1725",
+          "label": "DTB-huwelijk met Jan Gosens"
+        }
+      ]
+    },
+    {
+      "key": "p:ubbo_jacobs_boekholt",
+      "person_id": "ubbo_jacobs_boekholt",
+      "is_relative": false,
+      "relative_id": null,
+      "name": "Ubbo Jacobs Boekholt (Boekhout)",
+      "branch": "wijngaard-zierts",
+      "generation": 8,
+      "years": "1779–1868",
+      "min_year": 1779,
+      "max_year": 1868,
+      "role": "Koopman (1813–1814), later broodbakker (1823–1827)",
+      "stops": [
+        {
+          "place_id": "oostwold",
+          "year": "1779–1814",
+          "label": "Geboren & koopman (militie 1813)"
+        },
+        {
+          "place_id": "beerta",
+          "year": "1823–1827",
+          "label": "Broodbakker in Beerta"
+        },
+        {
+          "place_id": "winschoten",
+          "year": "1868",
+          "label": "Overleden op 89-jarige leeftijd"
+        }
+      ]
+    },
+    {
+      "key": "p:margaretha_friderika_batteram",
+      "person_id": "margaretha_friderika_batteram",
+      "is_relative": false,
+      "relative_id": null,
+      "name": "Margaretha Friderika Batteram",
+      "branch": "wams-post",
+      "generation": 7,
+      "years": "ca. 1815–1843+",
+      "min_year": 1815,
+      "max_year": 1843,
+      "role": "Dienstmeid",
+      "stops": [
+        {
+          "place_id": "bunde",
+          "year": "ca. 1815",
+          "label": "Geboren in Bunde (Ostfriesland, DE)"
+        },
+        {
+          "place_id": "vlagtwedde",
+          "year": "1843",
+          "label": "Dienstmeid; huwelijk met Jan Alvrigs Veldhuis"
         }
       ]
     }

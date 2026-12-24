@@ -12,7 +12,13 @@
     7: "Oudgrootouders",
     8: "Oudovergrootouders",
     9: "Stamouders",
-    10: "Stamgrootouders"
+    10: "Stamgrootouders",
+    11: "Stamovergrootouders",
+    12: "Stambetovergrootouders",
+    13: "Stamoudouders",
+    14: "Stamoudgrootouders",
+    15: "Stamoudovergrootouders",
+    16: "Stamoudbetovergrootouders"
   };
 
   let DATA = null;
@@ -468,8 +474,10 @@
       "font-size": 12.5,
       "font-style": "italic"
     }, focusBranch === "all"
-      ? "Volledige kwartierstaat-waaier — klik op een takkaart hierboven om tot generatie 10 in te zoomen"
-      : "Takfocus: " + (branchMap[focusBranch] ? branchMap[focusBranch].name : "") + " — beweeg over elk vak voor details"));
+      ? "Volledige kwartierstaat-waaier — klik op een takkaart hierboven of kies Boomdiagram voor generaties 11–12"
+      : (maxTreeDepth(root) > depth
+        ? "Takfocus: " + (branchMap[focusBranch] ? branchMap[focusBranch].name : "") + " — eerste 8 ringen getoond; schakel naar Boomdiagram voor alle generaties t/m Gen 12"
+        : "Takfocus: " + (branchMap[focusBranch] ? branchMap[focusBranch].name : "") + " — beweeg over elk vak voor details")));
   }
 
   function attachWedgeEvents(g, node, lineage, wedges) {
@@ -789,7 +797,8 @@
     const lo = entry.min_year;
     const hi = entry.max_year || lo;
     if (!lo) return false;
-    if (era === "1700") return lo < 1800;
+    if (era === "1600") return lo < 1700;
+    if (era === "1700") return (hi >= 1700 && lo < 1800);
     if (era === "1800") return (hi >= 1800 && lo < 1900);
     if (era === "1900") return hi >= 1900;
     return true;
@@ -862,9 +871,13 @@
       renderMap();
     });
 
+    const mapNote = document.getElementById("map-note");
+    if (mapNote) {
+      mapNote.textContent = "Bekijk alle " + DATA.places.length + " woon-, geboorte- en overlijdensplaatsen — én volg via Levensreizen precies hoe individuele voorouders tijdens hun leven verhuisden (1 → 2 → 3).";
+    }
     const eraWrap = document.getElementById("map-era-filters");
     eraWrap.innerHTML = "";
-    [["all", "Alle eeuwen"], ["1700", "18e eeuw"], ["1800", "19e eeuw"], ["1900", "20e eeuw"]].forEach(([val, lbl]) => {
+    [["all", "Alle eeuwen"], ["1600", "17e eeuw"], ["1700", "18e eeuw"], ["1800", "19e eeuw"], ["1900", "20e eeuw"]].forEach(([val, lbl]) => {
       eraWrap.appendChild(el("button", {
         type: "button",
         class: "chip" + (activeMapEra === val ? " active" : ""),
@@ -1356,7 +1369,7 @@
   function renderStories() {
     const note = document.getElementById("stories-note");
     if (note) {
-      note.textContent = DATA.stories.length + " waargebeurde familieverhalen rechtstreeks uit geboorte-, doop-, huwelijks-, overlijdensaktes en historische kranten (1743–2003).";
+      note.textContent = DATA.stories.length + " waargebeurde familieverhalen rechtstreeks uit geboorte-, doop-, huwelijks-, overlijdensaktes en historische kranten (1681–2003).";
     }
     const grid = document.getElementById("stories-grid");
     grid.innerHTML = "";
