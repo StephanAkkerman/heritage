@@ -39,6 +39,8 @@
   let selectedPlaceId = null;
   let selectedJourneyKey = null;
   let activeMapRegion = "all";
+  let mapView = null; // current viewBox { x, y, w, h }; null = follow the region preset
+  let mapDragged = false;
   let searchQuery = "";
   let treeZoom = 1;
   let treeExpanded = false;
@@ -886,6 +888,7 @@
     activeMapBranch = "all";
     activeMapEra = "all";
     activeMapRegion = "all";
+    mapView = null;
     document.querySelectorAll(".map-zoom-btn").forEach((b) => b.classList.toggle("active", b.getAttribute("data-region") === "all"));
     openMapTab();
     renderMap();
@@ -961,7 +964,7 @@
         setLineageStep(g.idx[0]);
       });
       svg.appendChild(node);
-      const label = svgEl("text", { x: x + r + 6, y: y + 4, class: "map-city-label", opacity: seen.length ? 1 : 0.35 }, g.place.name.split(" (")[0]);
+      const label = svgEl("text", { x: x + r + 6, y: y + 4, class: "map-city-label", opacity: seen.length ? 1 : 0.35, "data-ax": x, "data-ay": y }, g.place.name.split(" (")[0]);
       svg.appendChild(label);
     });
   }
@@ -1049,6 +1052,7 @@
   }
 
   function initMapControls() {
+    initMapZoom();
     document.getElementById("map-toggle-routes").addEventListener("click", (ev) => {
       showMapRoutes = !showMapRoutes;
       ev.currentTarget.textContent = "Verhuisroutes: " + (showMapRoutes ? "Aan" : "Uit");
@@ -1058,21 +1062,146 @@
     document.querySelectorAll(".map-zoom-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
         activeMapRegion = btn.getAttribute("data-region");
+        mapView = null;
         document.querySelectorAll(".map-zoom-btn").forEach((b) => b.classList.toggle("active", b === btn));
         applyMapViewBox();
       });
     });
   }
 
+  const MAP_W = 820;
+  const MAP_H = 880;
+  const MAP_MAX_ZOOM = 12;
+  const MAP_REGIONS = {
+    all: [0, 0, 820, 880],
+    noord: [360, 15, 445, 375],
+    oost: [410, 215, 405, 425],
+    west: [120, 140, 420, 440]
+  };
+
+  function regionView(region) {
+    let box = MAP_REGIONS[region];
+    if (region === "groningen") {
+      const proj = getMapProjection();
+      const [x1, y1] = proj.project(6.35, 53.42);
+      const [x2, y2] = proj.project(7.25, 52.88);
+      box = [x1, y1, x2 - x1, y2 - y1];
+    }
+    const [x, y, w, h] = box || MAP_REGIONS.all;
+    // keep the map's aspect ratio so zooming never changes the height on screen
+    const fw = Math.max(w, h * MAP_W / MAP_H);
+    const fh = fw * MAP_H / MAP_W;
+    return { x: x - (fw - w) / 2, y: y - (fh - h) / 2, w: fw, h: fh };
+  }
+
+  function clampView(v) {
+    const w = Math.min(MAP_W, Math.max(MAP_W / MAP_MAX_ZOOM, v.w));
+    const h = w * MAP_H / MAP_W;
+    return { x: Math.min(MAP_W - w, Math.max(0, v.x)), y: Math.min(MAP_H - h, Math.max(0, v.y)), w, h };
+  }
+
   function applyMapViewBox() {
     const svg = document.getElementById("map-svg");
-    const boxes = {
-      all: "0 0 820 880",
-      noord: "360 15 445 375",
-      oost: "410 215 405 425",
-      west: "120 140 420 440"
+    if (!mapView) mapView = clampView(regionView(activeMapRegion));
+    svg.setAttribute("viewBox", [mapView.x, mapView.y, mapView.w, mapView.h].map((n) => n.toFixed(2)).join(" "));
+    svg.classList.toggle("zoomed", mapView.w < MAP_W - 1);
+    scaleMapMarks(svg);
+  }
+
+  // Pins and labels keep their on-screen size, so zooming spreads clusters apart
+  function scaleMapMarks(svg) {
+    const k = mapView.w / MAP_W;
+    const around = (x, y) => "translate(" + x + "," + y + ") scale(" + k + ") translate(" + -x + "," + -y + ")";
+    svg.querySelectorAll("g.map-pin, g.journey-stop-pin").forEach((g) => {
+      if (!g.dataset.pos) g.dataset.pos = g.getAttribute("transform");
+      g.setAttribute("transform", g.dataset.pos + " scale(" + k + ")");
+    });
+    svg.querySelectorAll(":scope > text").forEach((t) => {
+      const x = t.dataset.ax || t.getAttribute("x") || 0;
+      const y = t.dataset.ay || t.getAttribute("y") || 0;
+      t.setAttribute("transform", around(Number(x), Number(y)));
+    });
+    svg.querySelectorAll("marker").forEach((m) => {
+      if (!m.dataset.size) m.dataset.size = m.getAttribute("markerWidth");
+      m.setAttribute("markerWidth", m.dataset.size * k);
+      m.setAttribute("markerHeight", m.dataset.size * k);
+    });
+    svg.querySelectorAll(".map-deco").forEach((e) => { e.style.display = k < 0.99 ? "none" : ""; });
+    svg.querySelectorAll(".map-minor-label").forEach((e) => { e.style.display = k < 0.34 ? "" : "none"; });
+  }
+
+  // Zoom around a point given as a fraction (0..1) of the visible map
+  function zoomMap(factor, fx, fy) {
+    const w = Math.min(MAP_W, Math.max(MAP_W / MAP_MAX_ZOOM, mapView.w / factor));
+    const h = w * MAP_H / MAP_W;
+    mapView = clampView({ x: mapView.x + (mapView.w - w) * fx, y: mapView.y + (mapView.h - h) * fy, w, h });
+    applyMapViewBox();
+  }
+
+  function initMapZoom() {
+    const svg = document.getElementById("map-svg");
+    const frac = (ev) => {
+      const r = svg.getBoundingClientRect();
+      return [(ev.clientX - r.left) / r.width, (ev.clientY - r.top) / r.height, r];
     };
-    svg.setAttribute("viewBox", boxes[activeMapRegion] || boxes.all);
+    svg.addEventListener("wheel", (ev) => {
+      // at full view, scrolling down scrolls the page as usual
+      if (ev.deltaY > 0 && mapView.w >= MAP_W) return;
+      ev.preventDefault();
+      const [fx, fy] = frac(ev);
+      zoomMap(ev.deltaY < 0 ? 1.25 : 0.8, fx, fy);
+    }, { passive: false });
+
+    const pointers = new Map();
+    let travelled = 0;
+    svg.addEventListener("pointerdown", (ev) => {
+      if (ev.pointerType === "mouse" && ev.button !== 0) return;
+      pointers.set(ev.pointerId, { x: ev.clientX, y: ev.clientY });
+      if (pointers.size === 1) { travelled = 0; mapDragged = false; }
+    });
+    window.addEventListener("pointermove", (ev) => {
+      const last = pointers.get(ev.pointerId);
+      if (!last) return;
+      const r = svg.getBoundingClientRect();
+      const now = { x: ev.clientX, y: ev.clientY };
+      const other = Array.from(pointers.entries()).find(([id]) => id !== ev.pointerId);
+      if (other) {
+        const o = other[1];
+        const before = Math.hypot(last.x - o.x, last.y - o.y);
+        const after = Math.hypot(now.x - o.x, now.y - o.y);
+        if (before > 0) zoomMap(after / before, ((now.x + o.x) / 2 - r.left) / r.width, ((now.y + o.y) / 2 - r.top) / r.height);
+        mapDragged = true;
+      } else {
+        travelled += Math.hypot(now.x - last.x, now.y - last.y);
+        if (travelled > 4) mapDragged = true;
+        if (mapDragged && mapView.w < MAP_W) {
+          svg.classList.add("dragging");
+          hideTooltip();
+          mapView = clampView({ x: mapView.x - (now.x - last.x) * mapView.w / r.width, y: mapView.y - (now.y - last.y) * mapView.h / r.height, w: mapView.w, h: mapView.h });
+          applyMapViewBox();
+        }
+      }
+      pointers.set(ev.pointerId, now);
+    });
+    const release = (ev) => {
+      pointers.delete(ev.pointerId);
+      svg.classList.remove("dragging");
+    };
+    window.addEventListener("pointerup", release);
+    window.addEventListener("pointercancel", release);
+    // a drag that ends on a pin must not count as a click
+    svg.addEventListener("click", (ev) => {
+      if (mapDragged) { ev.stopPropagation(); mapDragged = false; }
+    }, true);
+
+    document.getElementById("map-zoom-in").addEventListener("click", () => zoomMap(1.6, 0.5, 0.5));
+    document.getElementById("map-zoom-out").addEventListener("click", () => zoomMap(0.625, 0.5, 0.5));
+    document.getElementById("map-zoom-reset").addEventListener("click", () => {
+      activeMapRegion = "all";
+      mapView = null;
+      document.querySelectorAll(".map-zoom-btn").forEach((b) => b.classList.toggle("active", b.getAttribute("data-region") === "all"));
+      applyMapViewBox();
+    });
   }
 
   function openMapTab() {
@@ -1090,6 +1219,7 @@
     activeMapBranch = "all";
     activeMapEra = "all";
     activeMapRegion = "all";
+    mapView = null;
     document.querySelectorAll(".map-zoom-btn").forEach((b) => b.classList.toggle("active", b.getAttribute("data-region") === "all"));
     openMapTab();
     renderMap();
@@ -1103,6 +1233,7 @@
     activeMapBranch = "all";
     activeMapEra = "all";
     activeMapRegion = "all";
+    mapView = null;
     document.querySelectorAll(".map-zoom-btn").forEach((b) => b.classList.toggle("active", b.getAttribute("data-region") === "all"));
     openMapTab();
     renderMap();
@@ -1293,7 +1424,10 @@
       svg.appendChild(g);
 
       if (!isolated && (pl.major || selectedPlaceId === pl.id)) {
-        svg.appendChild(svgEl("text", { x: x + r + 5, y: y + 4, class: "map-city-label" }, pl.name.split(" (")[0]));
+        svg.appendChild(svgEl("text", { x: x + r + 5, y: y + 4, class: "map-city-label", "data-ax": x, "data-ay": y }, pl.name.split(" (")[0]));
+      } else if (!isolated) {
+        // shown only when zoomed in far enough
+        svg.appendChild(svgEl("text", { x: x + r + 5, y: y + 4, class: "map-city-label map-minor-label", "data-ax": x, "data-ay": y }, pl.name.split(" (")[0]));
       }
     });
 
@@ -1356,6 +1490,8 @@
           x: x + r + 8,
           y: y + 4,
           class: "map-city-label",
+          "data-ax": x,
+          "data-ay": y,
           "font-size": 12
         }, pl.name.split(" (")[0] + " (" + info.years.join(" / ") + ")"));
       });
@@ -1364,7 +1500,7 @@
     if (linePoints) drawLineage(svg, proj, linePoints);
 
     // Compass rose & scale bar
-    const cg = svgEl("g", { transform: "translate(66, 78)", opacity: 0.72 });
+    const cg = svgEl("g", { class: "map-deco", transform: "translate(66, 78)", opacity: 0.72 });
     cg.appendChild(svgEl("circle", { cx: 0, cy: 0, r: 22, fill: "rgba(255,255,255,0.45)", stroke: "#7f8f99", "stroke-width": 1 }));
     cg.appendChild(svgEl("path", { d: "M 0 -18 L 4 0 L 0 18 L -4 0 Z", fill: "#1c3144" }));
     cg.appendChild(svgEl("path", { d: "M -18 0 L 0 -4 L 18 0 L 0 4 Z", fill: "#b07a32" }));
@@ -1372,13 +1508,14 @@
     svg.appendChild(cg);
 
     const barPx = 0.725 * proj.scalePerDegLon;
-    const sg = svgEl("g", { transform: "translate(34, 838)", opacity: 0.8 });
+    const sg = svgEl("g", { class: "map-deco", transform: "translate(34, 838)", opacity: 0.8 });
     sg.appendChild(svgEl("line", { x1: 0, y1: 0, x2: barPx.toFixed(1), y2: 0, stroke: "#1c3144", "stroke-width": 2.4 }));
     sg.appendChild(svgEl("line", { x1: 0, y1: -5, x2: 0, y2: 5, stroke: "#1c3144", "stroke-width": 2 }));
     sg.appendChild(svgEl("line", { x1: barPx.toFixed(1), y1: -5, x2: barPx.toFixed(1), y2: 5, stroke: "#1c3144", "stroke-width": 2 }));
     sg.appendChild(svgEl("text", { x: (barPx / 2).toFixed(1), y: -9, "text-anchor": "middle", fill: "#1c3144", "font-size": 10, "font-weight": 700 }, "ca. 50 km"));
     svg.appendChild(sg);
 
+    applyMapViewBox();
     renderMapSidebar(filteredPlaces, placeById, filteredJourneys, activeJourney, allPlaceById, linePoints);
   }
 

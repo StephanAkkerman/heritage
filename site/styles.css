@@ -794,7 +794,14 @@ html, body {
   overflow: hidden;
   padding: 6px;
 }
-.map-svg { width: 100%; height: auto; display: block; border-radius: 10px; background: #e4edf2; }
+.map-svg { width: 100%; height: auto; display: block; border-radius: 10px; background: #e4edf2; touch-action: pan-y; user-select: none; }
+.map-svg.zoomed { touch-action: none; cursor: grab; }
+.map-svg.dragging { cursor: grabbing; }
+.map-svg path, .map-svg line, .map-svg circle { vector-effect: non-scaling-stroke; }
+.map-stage { position: relative; }
+.map-zoom-controls { position: absolute; top: 24px; right: 24px; display: flex; flex-direction: column; gap: 6px; }
+.map-zoom-controls button { width: 36px; height: 36px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); color: var(--ink); font-size: 1.2rem; font-weight: 700; cursor: pointer; box-shadow: var(--shadow); }
+.map-zoom-hint { margin: 6px 0 0; font-size: 0.76rem; color: var(--ink-muted); text-align: center; }
 .map-province { fill: #f6f0e2; stroke: #c6bba4; stroke-width: 1.1; stroke-linejoin: round; }
 .map-neighbor { fill: #ece5d5; stroke: #d4cab4; stroke-width: 0.8; }
 .map-border-de { fill: none; stroke: #8d7d63; stroke-width: 1.4; stroke-dasharray: 5 4; }

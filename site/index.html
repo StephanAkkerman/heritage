@@ -115,11 +115,18 @@
         <button class="tool-btn map-zoom-btn" data-region="noord" type="button">Noord (GR / FR / DR)</button>
         <button class="tool-btn map-zoom-btn" data-region="oost" type="button">Oost + Emsland (DE)</button>
         <button class="tool-btn map-zoom-btn" data-region="west" type="button">West (NH / ZH / UT)</button>
+        <button class="tool-btn map-zoom-btn" data-region="groningen" type="button">Groningen</button>
       </div>
 
       <div class="map-layout">
         <div class="map-stage">
           <svg id="map-svg" class="map-svg" viewBox="0 0 820 880" role="img" aria-label="Interactieve kaart van woonplaatsen en levensreizen"></svg>
+          <div class="map-zoom-controls">
+            <button id="map-zoom-in" type="button" aria-label="Inzoomen" title="Inzoomen">+</button>
+            <button id="map-zoom-out" type="button" aria-label="Uitzoomen" title="Uitzoomen">−</button>
+            <button id="map-zoom-reset" type="button" aria-label="Hele kaart" title="Hele kaart">⟲</button>
+          </div>
+          <p class="map-zoom-hint">Scroll of knijp om te zoomen · sleep om te verschuiven</p>
         </div>
         <aside class="map-sidebar" id="map-sidebar" aria-live="polite"></aside>
       </div>
