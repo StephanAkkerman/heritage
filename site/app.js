@@ -1818,6 +1818,39 @@
     }
   }
 
+  // Simple drawing from the recorded traits; deliberately schematic, not a likeness
+  function signalementSketch(look) {
+    const svg = svgEl("svg", { viewBox: "0 0 100 120", class: "sig-sketch", role: "img", "aria-label": "Schematische tekening op basis van het signalement" });
+    const add = (tag, attrs) => svg.appendChild(svgEl(tag, attrs));
+    add("path", { d: "M18 118 Q22 94 50 94 Q78 94 82 118 Z", fill: "#3d4a5c" });
+    add("ellipse", { cx: 50, cy: 58, rx: 29, ry: 37, fill: "#eac9ab" });
+    add("path", { d: "M21 52 Q18 18 50 18 Q82 18 79 52 Q70 32 50 34 Q30 32 21 52 Z", fill: look.hair });
+    [39, 61].forEach((x) => {
+      add("path", { d: "M" + (x - 7) + " 48 Q" + x + " 44 " + (x + 7) + " 48", stroke: look.hair, "stroke-width": 2.5, fill: "none" });
+      add("circle", { cx: x, cy: 56, r: 3.4, fill: look.eyes });
+    });
+    add("path", { d: "M50 57 L47 70 L52 71", stroke: "#b98f73", "stroke-width": 1.5, fill: "none" });
+    add("path", { d: "M42 80 Q50 83 58 80", stroke: "#a96a60", "stroke-width": 2, fill: "none" });
+    return svg;
+  }
+
+  function appendSignalement(box, s) {
+    box.appendChild(el("h3", { text: "Zo zag hij eruit (" + s.year + ", " + s.age + " jaar)" }));
+    const table = el("dl", { class: "modal-dl sig-dl" });
+    s.rows.forEach(([k, v]) => {
+      table.appendChild(el("dt", { text: k }));
+      table.appendChild(el("dd", { text: v }));
+    });
+    box.appendChild(el("div", { class: "sig-block" }, [
+      el("figure", { class: "sig-figure" }, [signalementSketch(s.look), el("figcaption", { text: "Schematische tekening, geen portret" })]),
+      table
+    ]));
+    box.appendChild(el("figure", { class: "sig-scan" }, [
+      el("a", { href: s.image, target: "_blank", rel: "noopener" }, [el("img", { src: s.image, alt: "Regel uit het militieregister", loading: "lazy" })]),
+      el("figcaption", { text: "De regel uit het register · " + s.source })
+    ]));
+  }
+
   function openModal(id) {
     const p = personMap[id];
     if (!p) return;
@@ -1901,6 +1934,8 @@
     }
 
     if (p.bio) box.appendChild(el("p", { text: p.bio }));
+
+    if (p.signalement) appendSignalement(box, p.signalement);
 
     if (p.facts && p.facts.length) {
       box.appendChild(el("h3", { text: "Weetjes & levensfeiten" }));

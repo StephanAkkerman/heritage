@@ -277,8 +277,8 @@
       "confirmed": true,
       "born": "ca. 1879",
       "birthplace": "Veendam",
-      "died": null,
-      "deathplace": null,
+      "died": "13 juni 1932",
+      "deathplace": "Groningen",
       "occupation": "Fabrieksarbeider, later slager",
       "bio": "Trouwde op 17 juni 1899 in Nieuwe Pekela met Jantje Susanna Bult. Begon als fabrieksarbeider en werd later slager.",
       "parents": [
@@ -289,12 +289,17 @@
         {
           "label": "AlleGroningers — BS Huwelijk Nieuwe Pekela 1899, akte 26",
           "url": "https://www.openarchieven.nl/gra:1dd9ec89-eaae-61d6-8a4e-cd25bb3e073b"
+        },
+        {
+          "label": "BS Overlijden Groningen 1932",
+          "url": "https://www.openarchieven.nl/gra:251cf360-3a0b-0663-b798-ec9f755bfe1d"
         }
       ],
       "facts": [
         "Maakte rond de eeuwwisseling de overstap van fabrieksarbeider (bij zijn huwelijk in 1899 en de geboorte van zoon Ruurt in 1902) naar zelfstandig slager.",
         "Trouwde op ongeveer 20-jarige leeftijd met Jantje Susanna Bult, zelf dochter van een slager — mogelijk leerde hij het vak via zijn schoonfamilie.",
-        "Verhuisde met zijn gezin van de Veenkoloniën (Veendam / Nieuwe Pekela) naar de stad Groningen."
+        "Verhuisde met zijn gezin van de Veenkoloniën (Veendam / Nieuwe Pekela) naar de stad Groningen.",
+        "Overleed op 13 juni 1932 in Groningen."
       ]
     },
     {
@@ -728,10 +733,10 @@
       "branch": "wijngaard-zierts",
       "generation": 6,
       "confirmed": true,
-      "born": null,
-      "birthplace": null,
-      "died": null,
-      "deathplace": null,
+      "born": "ca. 1844",
+      "birthplace": "Westerbroek gem. Hoogezand",
+      "died": "1 oktober 1905",
+      "deathplace": "Groningen",
       "occupation": null,
       "bio": "Moeder van Johannes Hermannus Zierts.",
       "parents": [
@@ -746,12 +751,17 @@
         {
           "label": "AlleGroningers — BS Huwelijk Haren 1874",
           "url": "https://www.openarchieven.nl/gra:02bbef77-ad02-ed87-ea87-971f16b8b99d"
+        },
+        {
+          "label": "BS Overlijden Groningen 1905",
+          "url": "https://www.openarchieven.nl/gra:e25e82ad-83be-a0a8-0b0f-0f7b6bb64112"
         }
       ],
       "facts": [
         "Moeder van Johannes Hermannus Zierts (geboren 1874 te Kloosterveen/Assen).",
         "De achternaam Homan komt van oudsher veel voor in Drenthe en Groningen.",
-        "Haar eigen geboorte- en overlijdensakte zijn nog open onderzoekssporen in Drenthe."
+        "Haar eigen geboorte- en overlijdensakte zijn nog open onderzoekssporen in Drenthe.",
+        "Overleed op 1 oktober 1905 in Groningen."
       ]
     },
     {
@@ -883,8 +893,8 @@
       "confirmed": true,
       "born": "ca. 1868",
       "birthplace": "Vlagtwedde",
-      "died": null,
-      "deathplace": null,
+      "died": "10 september 1943",
+      "deathplace": "Vlagtwedde",
       "occupation": "Arbeider, later landbouwer",
       "bio": "Trouwde op 26 april 1890 in Vlagtwedde met Antje van der Laan.",
       "parents": [
@@ -895,12 +905,17 @@
         {
           "label": "AlleGroningers — BS Huwelijk Vlagtwedde 1890, akte 18",
           "url": "https://www.openarchieven.nl/gra:87c279b9-5635-d70b-e441-7434ad95b445"
+        },
+        {
+          "label": "BS Overlijden Vlagtwedde 1943",
+          "url": "https://www.openarchieven.nl/gra:265b1882-a8c1-b675-2a61-02aac95f67d7"
         }
       ],
       "facts": [
         "Trouwde op 22-jarige leeftijd (26 april 1890) in Vlagtwedde met Antje van der Laan.",
         "Groeide in het Groningse Westerwolde door van arbeider tot zelfstandig landbouwer.",
-        "Zijn zoon Nanne (geb. 1896) zette de familietraditie van hard grondwerk voort, maar dan in de grote waterbouw."
+        "Zijn zoon Nanne (geb. 1896) zette de familietraditie van hard grondwerk voort, maar dan in de grote waterbouw.",
+        "Overleed op 10 september 1943 in Vlagtwedde."
       ]
     },
     {
@@ -911,8 +926,8 @@
       "confirmed": true,
       "born": "ca. 1867",
       "birthplace": "Oude Pekela",
-      "died": null,
-      "deathplace": null,
+      "died": "27 juni 1942",
+      "deathplace": "Groningen",
       "occupation": null,
       "bio": "Dochter van voerman Berend van der Laan en Zwaantje Smilde.",
       "parents": [
@@ -923,12 +938,17 @@
         {
           "label": "AlleGroningers — BS Huwelijk Vlagtwedde 1890, akte 18",
           "url": "https://www.openarchieven.nl/gra:87c279b9-5635-d70b-e441-7434ad95b445"
+        },
+        {
+          "label": "BS Overlijden Groningen 1942",
+          "url": "https://www.openarchieven.nl/gra:147ef28f-3568-50fc-4186-01cf1824ddfc"
         }
       ],
       "facts": [
         "Geboren in Oude Pekela als dochter van voerman (transporteur) Berend van der Laan en Zwaantje Smilde.",
         "Trouwde rond haar 23e levensjaar in Vlagtwedde met Jan Wams.",
-        "Verbond de veenkoloniale transportfamilie Van der Laan met de landbouwers van Westerwolde."
+        "Verbond de veenkoloniale transportfamilie Van der Laan met de landbouwers van Westerwolde.",
+        "Overleed op 27 juni 1942 in Groningen."
       ]
     },
     {
@@ -971,8 +991,8 @@
       "confirmed": true,
       "born": "ca. 1844",
       "birthplace": "Sellingen (Vlagtwedde)",
-      "died": null,
-      "deathplace": null,
+      "died": "20 mei 1931",
+      "deathplace": "Ter Apelkanaal gem. Vlagtwedde",
       "occupation": null,
       "bio": "Dochter van Jan Alvrigs Veldhuis (arbeider) en Margaretha Frederika Batteram.",
       "parents": [
@@ -983,13 +1003,18 @@
         {
           "label": "AlleGroningers — BS Huwelijk Vlagtwedde 1866, akte 17",
           "url": "https://www.openarchieven.nl/gra:06ebb222-79c0-f315-265c-0aa9cc547e01"
+        },
+        {
+          "label": "BS Overlijden Ter Apelkanaal gem. Vlagtwedde 1931",
+          "url": "https://www.openarchieven.nl/gra:2d84a5cd-07e7-bd08-9d9f-755110cd8b9c"
         }
       ],
       "facts": [
         "Geboren in het eeuwenoude Westerwoldse dorp Sellingen (Vlagtwedde).",
         "Dochter van arbeider Jan Alvrigs Veldhuis en Margaretha Frederika Batteram.",
         "Was ongeveer 22 jaar oud bij haar huwelijk met de twaalf jaar oudere Nanne Wams (1866).",
-        "Via haar moeder Margaretha Friderika Batteram (geboren in Bunde, Ostfriesland) heeft ook deze Groningse tak Duitse wortels."
+        "Via haar moeder Margaretha Friderika Batteram (geboren in Bunde, Ostfriesland) heeft ook deze Groningse tak Duitse wortels.",
+        "Overleed op 20 mei 1931 in Ter Apelkanaal gem. Vlagtwedde."
       ]
     },
     {
@@ -1150,17 +1175,78 @@
         {
           "label": "Noord-Hollands Archief — Militie Lotingsregister Wieringerwaard 1886",
           "url": "https://www.openarchieven.nl/nha:2c861606-7a44-40aa-a034-7926cd526301"
+        },
+        {
+          "label": "Noord-Hollands Archief — Militieregister Den Helder 1886",
+          "url": "https://www.openarchieven.nl/nha:6ABC1CEE-E343-7FEA-E053-CA00A8C0CBDA"
         }
       ],
       "badges": [
-        "🎖️ Militie 1886"
+        "🎖️ Militie 1886",
+        "👤 Signalement"
       ],
       "facts": [
         "Werd geboren als Cornelis Gijsbertus Lamping (1866, Schiedam) en kreeg de naam Post toen zijn moeder in 1873 met Roelof Post trouwde.",
         "Staat al in het Militie Lotingsregister van 1886 in Wieringerwaard ingeschreven — hij woonde dus al rond zijn 20e in de kop van Noord-Holland.",
         "Bouwde een opmerkelijke dubbele loopbaan op: eerst sergeant-zeilmaker (bij de marine/scheepvaart) en later gemeenteveldwachter op Wieringen.",
-        "Overleed op 82-jarige leeftijd op het voormalige eiland Wieringen (december 1948)."
-      ]
+        "Overleed op 82-jarige leeftijd op het voormalige eiland Wieringen (december 1948).",
+        "In 1886 genoteerd als 1,65 m lang (militieregister), zie ‘Zo zag hij eruit’.",
+        "Was bij de keuring al matroos bij de Marine in Den Helder."
+      ],
+      "signalement": {
+        "year": 1886,
+        "age": 19,
+        "height": "1,65 m",
+        "rows": [
+          [
+            "Lengte",
+            "1652 mm"
+          ],
+          [
+            "Aangezicht",
+            "ovaal"
+          ],
+          [
+            "Voorhoofd",
+            "gewoon"
+          ],
+          [
+            "Ogen",
+            "grijs"
+          ],
+          [
+            "Neus",
+            "gewoon"
+          ],
+          [
+            "Mond",
+            "gewoon"
+          ],
+          [
+            "Kin",
+            "rond"
+          ],
+          [
+            "Haar",
+            "blond"
+          ],
+          [
+            "Wenkbrauwen",
+            "blond"
+          ],
+          [
+            "Merkbare tekenen",
+            "litteken linkerhand"
+          ]
+        ],
+        "image": "img/signalement-post.jpg",
+        "url": "https://www.openarchieven.nl/nha:6ABC1CEE-E343-7FEA-E053-CA00A8C0CBDA",
+        "source": "Noord-Hollands Archief — Militieregister Den Helder 1886",
+        "look": {
+          "eyes": "#7d8a91",
+          "hair": "#d9b96a"
+        }
+      }
     },
     {
       "id": "roelof_post_1838",
@@ -1170,8 +1256,8 @@
       "confirmed": true,
       "born": "ca. 1838",
       "birthplace": "Schiedam",
-      "died": null,
-      "deathplace": null,
+      "died": "13 maart 1898",
+      "deathplace": "Den Helder",
       "occupation": null,
       "bio": "Zoon van Pieter Post (1804) en Catharina Wilhelmina van Breda (1805). Trouwde op 10 september 1873 in Rotterdam met Tetje Lamping.",
       "parents": [
@@ -1182,12 +1268,17 @@
         {
           "label": "Stadsarchief Rotterdam — BS Huwelijk Rotterdam 1873, akte 980",
           "url": "https://www.openarchieven.nl/srt:3a49dd55-405f-d700-3d30-5b651a2c91ea"
+        },
+        {
+          "label": "BS Overlijden Den Helder 1898",
+          "url": "https://www.openarchieven.nl/nha:28CDFBFB-3E7F-4D33-A416-FA7159F2E87B"
         }
       ],
       "facts": [
         "Geboren in jenever- en havenstad Schiedam; trouwde op 10 september 1873 in Rotterdam met Tetje Lamping.",
         "Via zijn huwelijk kreeg de toen zevenjarige Cornelis Gijsbertus de familienaam Post mee.",
-        "Stamt af van zowel Amsterdamse (vaderlijke grootvader Roelof) als Schiedamse families."
+        "Stamt af van zowel Amsterdamse (vaderlijke grootvader Roelof) als Schiedamse families.",
+        "Overleed op 13 maart 1898 in Den Helder."
       ]
     },
     {
@@ -1198,8 +1289,8 @@
       "confirmed": true,
       "born": "15 juni 1842",
       "birthplace": "Schiedam",
-      "died": null,
-      "deathplace": null,
+      "died": "14 juli 1919",
+      "deathplace": "Rotterdam",
       "occupation": null,
       "bio": "Dochter van Willem Lamping en Maartje van Spijk. Trouwde in 1873 te Rotterdam met Roelof Post.",
       "parents": [
@@ -1214,12 +1305,17 @@
         {
           "label": "Stadsarchief Rotterdam — BS Huwelijk Rotterdam 1873, akte 980",
           "url": "https://www.openarchieven.nl/srt:3a49dd55-405f-d700-3d30-5b651a2c91ea"
+        },
+        {
+          "label": "BS Overlijden Rotterdam 1919",
+          "url": "https://www.openarchieven.nl/srt:8B1E6270-6D52-4847-A659-BD357FDC06D8"
         }
       ],
       "facts": [
         "Geboren in Schiedam als dochter van Willem Lamping en Maartje van Spijk.",
         "Bracht zoon Cornelis Gijsbertus (geboren 1866) mee in haar huwelijk met Roelof Post (1873, Rotterdam).",
-        "De familienaam 'Lamping' heeft vermoedelijk Duitse/Noord-Duitse roots."
+        "De familienaam 'Lamping' heeft vermoedelijk Duitse/Noord-Duitse roots.",
+        "Overleed op 14 juli 1919 in Rotterdam."
       ]
     },
     {
@@ -1230,8 +1326,8 @@
       "confirmed": true,
       "born": "26 september 1804",
       "birthplace": "Schiedam",
-      "died": null,
-      "deathplace": null,
+      "died": "25 juni 1886",
+      "deathplace": "Schiedam",
       "occupation": null,
       "bio": "Zoon van Roelof Post (uit Amsterdam) en Johanna Maria Roetman (uit Schiedam). Trouwde in 1823 met Catharina Wilhelmina van Breda.",
       "parents": [
@@ -1242,12 +1338,17 @@
         {
           "label": "Gemeentearchief Schiedam — BS Huwelijk Schiedam 1823",
           "url": "https://www.openarchieven.nl/sch:148c9b0a-d72d-393b-bf8e-74438a45e4cf"
+        },
+        {
+          "label": "BS Overlijden Schiedam 1886",
+          "url": "https://www.openarchieven.nl/sch:01ee70c2-f3aa-7530-b48c-7854187feaaa"
         }
       ],
       "facts": [
         "Geboren in Schiedam als zoon van een Amsterdammer (Roelof Post) en een Schiedamse (Johanna Maria Roetman).",
         "Trouwde op slechts 19-jarige leeftijd in november 1823 in Schiedam met Catharina Wilhelmina van Breda.",
-        "Zijn naam 'Pieter Post' roept bij moderne lezers natuurlijk meteen een glimlach op — maar de echte Schiedamse Pieter leefde begin 19e eeuw."
+        "Zijn naam 'Pieter Post' roept bij moderne lezers natuurlijk meteen een glimlach op — maar de echte Schiedamse Pieter leefde begin 19e eeuw.",
+        "Overleed op 25 juni 1886 in Schiedam."
       ]
     },
     {
@@ -1258,8 +1359,8 @@
       "confirmed": true,
       "born": "20 september 1805",
       "birthplace": "Schiedam",
-      "died": null,
-      "deathplace": null,
+      "died": "13 juli 1887",
+      "deathplace": "Schiedam",
       "occupation": null,
       "bio": "Dochter van Dirk van Breda (uit Ochten) en Geertje Sterk (uit Everdingen).",
       "parents": [
@@ -1270,12 +1371,17 @@
         {
           "label": "Gemeentearchief Schiedam — BS Huwelijk Schiedam 1823",
           "url": "https://www.openarchieven.nl/sch:148c9b0a-d72d-393b-bf8e-74438a45e4cf"
+        },
+        {
+          "label": "BS Overlijden Schiedam 1887",
+          "url": "https://www.openarchieven.nl/sch:585f7ea1-3a12-a63b-cb91-ee4e34cf9dc7"
         }
       ],
       "facts": [
         "Geboren in Schiedam (1805), maar met Betuwse en Vijfheerenlandse wortels: haar ouders kwamen uit Ochten en Everdingen.",
         "Was pas 18 jaar oud toen zij in november 1823 in Schiedam trouwde met Pieter Post.",
-        "Verbindt zo het rivierengebied (Gelderland/Utrecht) met het Zuid-Hollandse Schiedam."
+        "Verbindt zo het rivierengebied (Gelderland/Utrecht) met het Zuid-Hollandse Schiedam.",
+        "Overleed op 13 juli 1887 in Schiedam."
       ]
     },
     {
@@ -1286,8 +1392,8 @@
       "confirmed": true,
       "born": "ca. 1877",
       "birthplace": "Wieringen",
-      "died": null,
-      "deathplace": null,
+      "died": "11 september 1939",
+      "deathplace": "Wieringen",
       "occupation": null,
       "bio": "Vernoemd naar haar grootmoeder Gerbrig de Haan. Trouwde op 15 januari 1899 op Wieringen met Cornelis Gijsbertus Post.",
       "parents": [
@@ -1298,12 +1404,17 @@
         {
           "label": "Noord-Hollands Archief — BS Huwelijk Wieringen 1899, akte 1",
           "url": "https://www.openarchieven.nl/nha:4EF7D942-A84A-4543-BB74-C36D7184D8C7"
+        },
+        {
+          "label": "BS Overlijden Wieringen 1939",
+          "url": "https://www.openarchieven.nl/nha:2722182E-A556-4A3D-BEC0-7C0EB4ED8CEB"
         }
       ],
       "facts": [
         "Geboren op het toenmalige Zuiderzee-eiland Wieringen als dochter van een schipper.",
         "Vernoemd naar haar Friese grootmoeder Gerbrig de Haan — de tweede schakel in een zeldzame vier-generaties-naamketen.",
-        "Trouwde in januari 1899 op 21-jarige leeftijd met Cornelis Gijsbertus Post."
+        "Trouwde in januari 1899 op 21-jarige leeftijd met Cornelis Gijsbertus Post.",
+        "Overleed op 11 september 1939 in Wieringen."
       ]
     },
     {
@@ -1314,8 +1425,8 @@
       "confirmed": true,
       "born": "ca. 1855",
       "birthplace": "Wieringen",
-      "died": null,
-      "deathplace": null,
+      "died": "14 februari 1930",
+      "deathplace": "Wieringen",
       "occupation": "Schipper",
       "bio": "Schipper op Wieringen; zoon van Klaas Kuijt en Gerbrig de Haan. Trouwde op 6 mei 1877 met Geertje Wagemaker.",
       "parents": [
@@ -1326,13 +1437,18 @@
         {
           "label": "Noord-Hollands Archief — BS Huwelijk Wieringen 1877, akte 10",
           "url": "https://www.openarchieven.nl/nha:73258602-FD0E-48B5-BB2B-3E9EACC6931B"
+        },
+        {
+          "label": "BS Overlijden Wieringen 1930",
+          "url": "https://www.openarchieven.nl/nha:E83D786D-D856-4A5E-BF51-802B23FFF361"
         }
       ],
       "facts": [
         "Schipper op het voormalige eiland Wieringen, in een tijd dat visserij, wiermaaien en vrachtvaart de eilandse economie bepaalden.",
         "Trouwde op 6 mei 1877 (ca. 22 jaar oud) met Geertje Wagemaker.",
         "Zette de maritieme traditie voort van zijn grootvader van moederskant, de Friese schipper Lammert Eises de Haan.",
-        "Zijn vrouw Geertje Wagemaker was zijn achternicht: hun gezamenlijke overgrootouders waren Meijert Wagemaker en Gerbrig Kooij."
+        "Zijn vrouw Geertje Wagemaker was zijn achternicht: hun gezamenlijke overgrootouders waren Meijert Wagemaker en Gerbrig Kooij.",
+        "Overleed op 14 februari 1930 in Wieringen."
       ],
       "badges": [
         "💍 Huwelijk binnen de familie"
@@ -1750,8 +1866,8 @@
       "confirmed": true,
       "born": "ca. 1862",
       "birthplace": "Zwolle",
-      "died": null,
-      "deathplace": null,
+      "died": "31 juli 1948",
+      "deathplace": "Zwolle",
       "occupation": "Landbouwer, later koetsier",
       "bio": "Trouwde op 19 april 1888 te Zwolle met Johanna Berendina Bouman.",
       "parents": [
@@ -1762,12 +1878,17 @@
         {
           "label": "Collectie Overijssel — BS Huwelijk Zwolle 1888, akte 48",
           "url": "https://www.openarchieven.nl/hco:4B3091BC-5815-42E6-9784-C94D35C3711D"
+        },
+        {
+          "label": "BS Overlijden Zwolle 1948",
+          "url": "https://www.openarchieven.nl/hco:ECA43B45-023C-4692-84C7-6C86DE2EE14C"
         }
       ],
       "facts": [
         "Maakte de overstap van boerenwerk (landbouwer) naar koetsier in het groeiende Zwolle van eind 19e eeuw.",
         "Trouwde op ongeveer 26-jarige leeftijd (19 april 1888) in Zwolle met Johanna Berendina Bouman.",
-        "Gaf zijn voornaam 'Frederikus' door aan zijn zoon (roepnaam Frits)."
+        "Gaf zijn voornaam 'Frederikus' door aan zijn zoon (roepnaam Frits).",
+        "Overleed op 31 juli 1948 in Zwolle."
       ]
     },
     {
@@ -1778,8 +1899,8 @@
       "confirmed": true,
       "born": "ca. 1865",
       "birthplace": "Zwollerkerspel",
-      "died": null,
-      "deathplace": null,
+      "died": "8 januari 1929",
+      "deathplace": "Zwolle",
       "occupation": "Dienstbode",
       "bio": "Dochter van Jan Willem Bouman (uit Hattem) en Gerritdina Lankhorst (uit Raalte).",
       "parents": [
@@ -1790,12 +1911,17 @@
         {
           "label": "Collectie Overijssel — BS Huwelijk Zwolle 1888, akte 48",
           "url": "https://www.openarchieven.nl/hco:4B3091BC-5815-42E6-9784-C94D35C3711D"
+        },
+        {
+          "label": "BS Overlijden Zwolle 1929",
+          "url": "https://www.openarchieven.nl/hco:62022AF3-D7A4-42C3-879F-59A864B70F12"
         }
       ],
       "facts": [
         "Geboren in het landelijke Zwollerkerspel (het buitengebied rondom Zwolle).",
         "Werkte vóór haar huwelijk als dienstbode — een van de meest voorkomende beroepen voor jonge vrouwen in de 19e eeuw.",
-        "Bracht Gelders-Overijssels bloed uit Hattem (vader) en Raalte (moeder) in de familie."
+        "Bracht Gelders-Overijssels bloed uit Hattem (vader) en Raalte (moeder) in de familie.",
+        "Overleed op 8 januari 1929 in Zwolle."
       ]
     },
     {
@@ -1842,8 +1968,8 @@
       "confirmed": true,
       "born": "ca. 1826",
       "birthplace": "Zwolle",
-      "died": null,
-      "deathplace": null,
+      "died": "29 januari 1904",
+      "deathplace": "Zwolle",
       "occupation": null,
       "bio": "Dochter van Gerrit van Poorten en Johanna Jansen.",
       "parents": [
@@ -1854,12 +1980,17 @@
         {
           "label": "Collectie Overijssel — BS Huwelijk Zwolle 1857, akte 61",
           "url": "https://www.openarchieven.nl/hco:2115A2FF-5564-4725-B4EF-807DDF93BFDB"
+        },
+        {
+          "label": "BS Overlijden Zwolle 1904",
+          "url": "https://www.openarchieven.nl/hco:DC0786DF-4EAC-4393-9E7A-6B7BE477BA43"
         }
       ],
       "facts": [
         "Geboren in Zwolle als dochter van Gerrit van Poorten en Johanna Jansen.",
         "Was ongeveer 31 jaar oud bij haar huwelijk met Jacob Kutterik in mei 1857.",
-        "Zorgde ervoor dat de oorspronkelijk Wijhese tak Kutterik zich blijvend in Zwolle vestigde."
+        "Zorgde ervoor dat de oorspronkelijk Wijhese tak Kutterik zich blijvend in Zwolle vestigde.",
+        "Overleed op 29 januari 1904 in Zwolle."
       ]
     },
     {
@@ -1927,8 +2058,8 @@
       "confirmed": true,
       "born": "12 maart 1829",
       "birthplace": "Hattem",
-      "died": null,
-      "deathplace": null,
+      "died": "21 juni 1896",
+      "deathplace": "Voorst (Zwollerkerspel)",
       "occupation": "Boerenknecht / arbeider",
       "bio": "Zoon van Berend Bouman (dagloner) en Jacomine Teunissen. Trouwde op 8 september 1859 te Zwollerkerspel met Gerritdina Lankhorst.",
       "parents": [
@@ -1943,12 +2074,17 @@
         {
           "label": "Collectie Overijssel — BS Huwelijk Zwollerkerspel 1859, akte 34",
           "url": "https://www.openarchieven.nl/hco:B15900E8-2ACD-474F-9F4A-CCE2E92C8D87"
+        },
+        {
+          "label": "BS Overlijden Voorst (Zwollerkerspel) 1896",
+          "url": "https://www.openarchieven.nl/hco:9B734A75-CAC5-4AA6-AEE8-0F7CA4CFAA0D"
         }
       ],
       "facts": [
         "Geboren aan de overkant van de IJssel, in de Gelderse Hanzestad Hattem (maart 1829).",
         "Zoon van dagloner Berend Bouman en Jacomine Teunissen; begon zelf als boerenknecht en arbeider.",
-        "Trouwde op 30-jarige leeftijd (september 1859) in Zwollerkerspel met de Sallandse boerenmeid Gerritdina Lankhorst."
+        "Trouwde op 30-jarige leeftijd (september 1859) in Zwollerkerspel met de Sallandse boerenmeid Gerritdina Lankhorst.",
+        "Overleed op 21 juni 1896 in Voorst (Zwollerkerspel)."
       ]
     },
     {
@@ -1959,8 +2095,8 @@
       "confirmed": true,
       "born": "ca. 1830",
       "birthplace": "Raalte",
-      "died": null,
-      "deathplace": null,
+      "died": "25 januari 1893",
+      "deathplace": "Voorst (Zwollerkerspel)",
       "occupation": "Boerenmeid",
       "bio": "Dochter van Hendrikus Lankhorst en Gerritdina Kolkmans.",
       "parents": [
@@ -1971,12 +2107,17 @@
         {
           "label": "Collectie Overijssel — BS Huwelijk Zwollerkerspel 1859, akte 34",
           "url": "https://www.openarchieven.nl/hco:B15900E8-2ACD-474F-9F4A-CCE2E92C8D87"
+        },
+        {
+          "label": "BS Overlijden Voorst (Zwollerkerspel) 1893",
+          "url": "https://www.openarchieven.nl/hco:D1C854E5-593D-49E2-B815-54082CB1DBB3"
         }
       ],
       "facts": [
         "Geboren in Raalte (Salland) als dochter van Hendrikus Lankhorst en Gerritdina Kolkmans.",
         "Werkte vóór haar huwelijk in 1859 als boerenmeid.",
-        "De familienaam 'Lankhorst' verwijst naar een lange, hoger gelegen zandrug ('horst') in het Sallandse landschap."
+        "De familienaam 'Lankhorst' verwijst naar een lange, hoger gelegen zandrug ('horst') in het Sallandse landschap.",
+        "Overleed op 25 januari 1893 in Voorst (Zwollerkerspel)."
       ]
     },
     {
@@ -2193,6 +2334,10 @@
         {
           "label": "Erfgoed Leiden — BS Overlijden Leiden 1938, akte 794",
           "url": "https://www.openarchieven.nl/elo:9eb7c460-f35f-a7f6-e3fc-fa8e2634db22"
+        },
+        {
+          "label": "Noord-Hollands Archief — Militieregister Haarlem 1930",
+          "url": "https://www.openarchieven.nl/nha:6ABC1CEF-7A9A-7FEA-E053-CA00A8C0CBDA"
         }
       ],
       "badges": [
@@ -2227,7 +2372,8 @@
         "Zette als boekdrukker het drukkersambacht van zijn vader voort; staat in 1930 ook in het Haarlemse militieregister ingeschreven.",
         "Woonde na zijn huwelijk (januari 1941) aan de Hertenstraat 1 in Zwolle.",
         "Was na de Tweede Wereldoorlog actief in het Zwolse openbare leven als penningmeester van de Centrale Commissie voor Nationale Gedenkdagen (o.a. openluchtspel 'Je Maintiendrai' in 1948 en het Koninklijk bezoek in 1949).",
-        "Trouwde twee keer: in 1936 in Nijmegen met Jacobine Reijers, die in 1938 overleed, en in 1941 met Elisabeth Hollak."
+        "Trouwde twee keer: in 1936 in Nijmegen met Jacobine Reijers, die in 1938 overleed, en in 1941 met Elisabeth Hollak.",
+        "Stond in 1929 in het militieregister als fotograaf, met ULO en handelsavondschool; vrijgesteld wegens broederdienst."
       ]
     },
     {
@@ -2317,12 +2463,17 @@
         {
           "label": "Delpher — Haarlem's Dagblad, 15 januari 1909 (25-jarig jubileum)",
           "url": "https://resolver.kb.nl/resolve?urn=MMNHA03:178983020:mpeg21:a00010"
+        },
+        {
+          "label": "Noord-Hollands Archief — Militieregister Haarlem 1887",
+          "url": "https://www.openarchieven.nl/nha:6ABC1CEE-E3EC-7FEA-E053-CA00A8C0CBDA"
         }
       ],
       "badges": [
         "🎖️ Militie 1887",
         "📰 Krant",
-        "🎂 87 jaar"
+        "🎂 87 jaar",
+        "👤 Signalement"
       ],
       "news": [
         {
@@ -2351,8 +2502,59 @@
         "Zijn exacte geboortedatum (13 januari 1867) is nu primair bevestigd via het Haarlemse Militie Lotingsregister van 1887.",
         "Begon al rond zijn 17e (1884) als drukker bij drukkerij Boom (voorheen firma Woest, Klein Heiligland) in Haarlem en vierde daar in januari 1909 zijn 25-jarig jubileum.",
         "Was maatschappelijk betrokken: in 1899 stelde de Haarlemse afdeling van de Algemene Nederlandse Typografenbond hem kandidaat voor de Kamer van Arbeid voor de Drukkersbedrijven.",
-        "Ondertekende in april 1915 namens het gezin in Haarlem's Dagblad het overlijdensbericht van zijn schoonmoeder te Lent."
-      ]
+        "Ondertekende in april 1915 namens het gezin in Haarlem's Dagblad het overlijdensbericht van zijn schoonmoeder te Lent.",
+        "In 1887 genoteerd als 1,69 m lang (militieregister), zie ‘Zo zag hij eruit’."
+      ],
+      "signalement": {
+        "year": 1887,
+        "age": 20,
+        "height": "1,69 m",
+        "rows": [
+          [
+            "Lengte",
+            "1691 mm"
+          ],
+          [
+            "Aangezicht",
+            "ovaal"
+          ],
+          [
+            "Voorhoofd",
+            "laag"
+          ],
+          [
+            "Ogen",
+            "blauw"
+          ],
+          [
+            "Neus",
+            "gewoon"
+          ],
+          [
+            "Mond",
+            "gewoon"
+          ],
+          [
+            "Kin",
+            "rond"
+          ],
+          [
+            "Haar",
+            "blond"
+          ],
+          [
+            "Wenkbrauwen",
+            "blond"
+          ]
+        ],
+        "image": "img/signalement-wijnand.jpg",
+        "url": "https://www.openarchieven.nl/nha:6ABC1CEE-E3EC-7FEA-E053-CA00A8C0CBDA",
+        "source": "Noord-Hollands Archief — Militieregister Haarlem 1887",
+        "look": {
+          "eyes": "#5b7fa6",
+          "hair": "#d9b96a"
+        }
+      }
     },
     {
       "id": "willemina_van_beek",
@@ -2362,8 +2564,8 @@
       "confirmed": true,
       "born": "ca. 1878",
       "birthplace": "Bemmel",
-      "died": null,
-      "deathplace": null,
+      "died": "1 augustus 1966",
+      "deathplace": "'s-Gravenhage",
       "occupation": null,
       "bio": "Dochter van warmoezenier Gerrit van Beek en Willemina Johanna Tap.",
       "parents": [
@@ -2374,12 +2576,17 @@
         {
           "label": "Gelders Archief — BS Huwelijk Elst 1907, akte 29",
           "url": "https://www.openarchieven.nl/gld:841EB290-6E62-4E9B-A217-D87B85371247"
+        },
+        {
+          "label": "BS Overlijden 's-Gravenhage 1966",
+          "url": "https://www.openarchieven.nl/hga:F0BEE51A-31CF-4B55-A867-8CFAD25B2555"
         }
       ],
       "facts": [
         "Geboren in het Gelderse Bemmel (Over-Betuwe) als dochter van een warmoezenier (groentekweker).",
         "Trouwde op 29-jarige leeftijd (12 september 1907) in Elst met de Haarlemse boekdrukker Wijnand Johannes Akkerman.",
-        "Haar verhuizing bracht het Betuwse rivierengebied samen met het Noord-Hollandse Haarlem."
+        "Haar verhuizing bracht het Betuwse rivierengebied samen met het Noord-Hollandse Haarlem.",
+        "Overleed op 1 augustus 1966 in 's-Gravenhage."
       ]
     },
     {
@@ -2390,8 +2597,8 @@
       "confirmed": true,
       "born": "18 januari 1841",
       "birthplace": "Bemmel",
-      "died": null,
-      "deathplace": null,
+      "died": "7 februari 1918",
+      "deathplace": "Elst",
       "occupation": "Arbeider / warmoezenier",
       "bio": "Zoon van Jan van Beek en Hendrina Janssen. Trouwde op 16 november 1870 in Bemmel met Willemina Johanna Tap.",
       "parents": [
@@ -2402,12 +2609,17 @@
         {
           "label": "Gelders Archief — BS Huwelijk Bemmel 1870, akte 36",
           "url": "https://www.openarchieven.nl/gld:D805C6DC-6460-4E49-80DA-65680AF1AB50"
+        },
+        {
+          "label": "BS Overlijden Elst 1918",
+          "url": "https://www.openarchieven.nl/gld:187B501A-0CE6-49C7-A224-AE156A831032"
         }
       ],
       "facts": [
         "Warmoezenier (groentekweker) in Bemmel — de vruchtbare Betuwse kleigrond was ideaal voor tuinbouw en fruit.",
         "Trouwde op 29-jarige leeftijd (16 november 1870) in Bemmel met Willemina Johanna Tap.",
-        "Zoon van Jan van Beek en Hendrina Janssen."
+        "Zoon van Jan van Beek en Hendrina Janssen.",
+        "Overleed op 7 februari 1918 in Elst."
       ]
     },
     {
@@ -3039,8 +3251,8 @@
       "confirmed": true,
       "born": "ca. 1850",
       "birthplace": "Utrecht",
-      "died": null,
-      "deathplace": null,
+      "died": "27 mei 1928",
+      "deathplace": "Made en Drimmelen",
       "occupation": null,
       "bio": "Dochter van Johannes Simon Huinck en Christina Geertruida de Graaf (gehuwd 28 augustus 1844, Utrecht).",
       "parents": [
@@ -3055,12 +3267,17 @@
         {
           "label": "Het Utrechts Archief — BS Huwelijk Utrecht 1872, akte 475",
           "url": "https://www.openarchieven.nl/hua:1500B6D6-3A70-4BC9-918A-29DBBD7DD883"
+        },
+        {
+          "label": "BS Overlijden Made en Drimmelen 1928",
+          "url": "https://www.openarchieven.nl/bhi:0038b181-1e4c-1c84-4647-e8dddf66c7e3"
         }
       ],
       "facts": [
         "Geboren in Utrecht (ca. 1850) als dochter van Johannes Simon Huinck en Christina Geertruida de Graaf.",
         "Trouwde op ongeveer 22-jarige leeftijd (oktober 1872) in Utrecht met de Zwolse bakker Johannes Josephus Hollak.",
-        "Verhuisde na haar huwelijk naar Zwolle om aan de Oude Vischmarkt in het bakkersbedrijf te leven."
+        "Verhuisde na haar huwelijk naar Zwolle om aan de Oude Vischmarkt in het bakkersbedrijf te leven.",
+        "Overleed op 27 mei 1928 in Made en Drimmelen."
       ]
     },
     {
@@ -4827,8 +5044,8 @@
       "confirmed": true,
       "born": "ca. 1824",
       "birthplace": "Wieringen",
-      "died": null,
-      "deathplace": null,
+      "died": "23 april 1860",
+      "deathplace": "Wieringen",
       "occupation": "Arbeider (1854)",
       "bio": "Zoon van Cornelis Wagemaker en Geertje de Jong. Trouwde in 1854 met Pietertje Kippenbroek. Hij was een volle neef van Gerbrig de Haan — hun kinderen trouwden met elkaar.",
       "parents": [
@@ -4843,11 +5060,16 @@
         {
           "label": "Noord-Hollands Archief — BS Huwelijk Wieringen 1877, akte 10",
           "url": "https://www.openarchieven.nl/nha:73258602-FD0E-48B5-BB2B-3E9EACC6931B"
+        },
+        {
+          "label": "BS Overlijden Wieringen 1860",
+          "url": "https://www.openarchieven.nl/nha:B560D65B-81D2-4791-ADF5-FB139B0DE8F8"
         }
       ],
       "facts": [
         "Trouwde op 19 maart 1854 op Wieringen, 30 jaar oud.",
-        "Zijn dochter Geertje trouwde in 1877 met Jan Kuijt, de zoon van zijn volle nicht Gerbrig de Haan."
+        "Zijn dochter Geertje trouwde in 1877 met Jan Kuijt, de zoon van zijn volle nicht Gerbrig de Haan.",
+        "Overleed op 23 april 1860 in Wieringen."
       ],
       "badges": [
         "💍 Neef-nichtlijn"
@@ -4921,10 +5143,10 @@
       "branch": "wams-post",
       "generation": 8,
       "confirmed": true,
-      "born": null,
-      "birthplace": null,
-      "died": null,
-      "deathplace": null,
+      "born": "ca. 1800",
+      "birthplace": "Wieringen",
+      "died": "15 november 1871",
+      "deathplace": "Wieringen",
       "occupation": null,
       "bio": "Echtgenote van Cornelis Wagemaker.",
       "parents": [
@@ -4939,11 +5161,16 @@
         {
           "label": "Noord-Hollands Archief — BS Huwelijk Wieringen 1821",
           "url": "https://www.openarchieven.nl/nha:FADEDF3B-1874-4EC2-926A-6E9B0C9BDF58"
+        },
+        {
+          "label": "BS Overlijden Wieringen 1871",
+          "url": "https://www.openarchieven.nl/nha:19C51B80-171C-4A08-835D-00ACC6F0073E"
         }
       ],
       "facts": [
         "Moeder van Meijert Wagemaker (geb. ca. 1824).",
-        "Wordt genoemd in de huwelijksakte van haar zoon (1854)."
+        "Wordt genoemd in de huwelijksakte van haar zoon (1854).",
+        "Overleed op 15 november 1871 in Wieringen."
       ]
     },
     {
@@ -4952,10 +5179,10 @@
       "branch": "wams-post",
       "generation": 8,
       "confirmed": true,
-      "born": null,
+      "born": "ca. 1784",
       "birthplace": null,
-      "died": null,
-      "deathplace": null,
+      "died": "6 april 1835",
+      "deathplace": "Wieringen",
       "occupation": null,
       "bio": "Vader van Pietertje Kippenbroek.",
       "parents": [],
@@ -4967,11 +5194,16 @@
         {
           "label": "Noord-Hollands Archief — BS Overlijden Wieringen 1881, akte 28",
           "url": "https://www.openarchieven.nl/nha:E3C7ECF3-E41B-498D-82F7-48DF2620B7C4"
+        },
+        {
+          "label": "BS Overlijden Wieringen 1835",
+          "url": "https://www.openarchieven.nl/nha:346C629A-1E45-425E-99B9-655C1EAF50FB"
         }
       ],
       "facts": [
         "Wordt genoemd in de huwelijksakte van zijn dochter (1854).",
-        "Wordt opnieuw genoemd in haar overlijdensakte (1881)."
+        "Wordt opnieuw genoemd in haar overlijdensakte (1881).",
+        "Overleed op 6 april 1835 in Wieringen."
       ]
     },
     {
@@ -5640,8 +5872,8 @@
       "confirmed": true,
       "born": "ca. 1815",
       "birthplace": "Utrecht",
-      "died": null,
-      "deathplace": null,
+      "died": "19 augustus 1865",
+      "deathplace": "Utrecht",
       "occupation": null,
       "bio": "Ouder van Johanna Christina Huinck, als zodanig genoemd in de huwelijksakte van 1872.",
       "parents": [
@@ -5656,11 +5888,15 @@
         {
           "label": "Het Utrechts Archief — BS Huwelijk Utrecht 1844, akte 296",
           "url": "https://www.openarchieven.nl/hua:0C72C24E-C3E5-4626-9EA8-278CEB11A99B"
+        },
+        {
+          "label": "BS Overlijden Utrecht 1865",
+          "url": "https://www.openarchieven.nl/hua:4FA1D43C-F5A9-4866-BF7A-0D3A2DFD7BDF"
         }
       ],
       "facts": [
         "Genoemd in de huwelijksakte van 1872 als ouder van Johanna Christina Huinck.",
-        "Verdere levensdata zijn nog niet teruggevonden."
+        "Overleed op 19 augustus 1865 in Utrecht."
       ]
     },
     {
@@ -5671,8 +5907,8 @@
       "confirmed": true,
       "born": "ca. 1824",
       "birthplace": "Utrecht",
-      "died": null,
-      "deathplace": null,
+      "died": "12 maart 1898",
+      "deathplace": "Utrecht",
       "occupation": null,
       "bio": "Ouder van Johanna Christina Huinck, als zodanig genoemd in de huwelijksakte van 1872.",
       "parents": [
@@ -5687,11 +5923,15 @@
         {
           "label": "Het Utrechts Archief — BS Huwelijk Utrecht 1844, akte 296",
           "url": "https://www.openarchieven.nl/hua:0C72C24E-C3E5-4626-9EA8-278CEB11A99B"
+        },
+        {
+          "label": "BS Overlijden Utrecht 1898",
+          "url": "https://www.openarchieven.nl/hua:258785B1-99B8-4BF8-973D-CB00392D98A5"
         }
       ],
       "facts": [
         "Genoemd in de huwelijksakte van 1872 als ouder van Johanna Christina Huinck.",
-        "Verdere levensdata zijn nog niet teruggevonden."
+        "Overleed op 12 maart 1898 in Utrecht."
       ]
     },
     {
@@ -5796,10 +6036,10 @@
       "branch": "wijngaard-zierts",
       "generation": 6,
       "confirmed": true,
-      "born": null,
-      "birthplace": null,
-      "died": null,
-      "deathplace": null,
+      "born": "ca. 1850",
+      "birthplace": "Termunten",
+      "died": "26 maart 1927",
+      "deathplace": "Wagenborgen gem. Termunten",
       "occupation": null,
       "bio": "Ouder van Jantje Susanna Bult, als zodanig genoemd in de geboorteakte van 1878.",
       "parents": [
@@ -5814,11 +6054,15 @@
         {
           "label": "AlleGroningers — BS Huwelijk Termunten 1873",
           "url": "https://www.openarchieven.nl/gra:a4f1853c-1af0-57a1-a969-f8a15503ff2d"
+        },
+        {
+          "label": "BS Overlijden Wagenborgen gem. Termunten 1927",
+          "url": "https://www.openarchieven.nl/gra:979fb271-6273-0ccb-645f-92e055a866d9"
         }
       ],
       "facts": [
         "Genoemd in de geboorteakte van 1878 als ouder van Jantje Susanna Bult.",
-        "Verdere levensdata zijn nog niet teruggevonden."
+        "Overleed op 26 maart 1927 in Wagenborgen gem. Termunten."
       ]
     },
     {
@@ -5858,10 +6102,10 @@
       "branch": "wijngaard-zierts",
       "generation": 6,
       "confirmed": true,
-      "born": null,
-      "birthplace": null,
-      "died": null,
-      "deathplace": null,
+      "born": "ca. 1844",
+      "birthplace": "Kropswolde",
+      "died": "1 maart 1881",
+      "deathplace": "Groningen",
       "occupation": null,
       "bio": "Ouder van Berendina Fennechina Nieborg, als zodanig genoemd in de huwelijksakte van 1896.",
       "parents": [
@@ -5876,11 +6120,15 @@
         {
           "label": "AlleGroningers — BS Huwelijk Hoogezand 1870",
           "url": "https://www.openarchieven.nl/gra:70913128-bbd7-d24b-08a7-ed7f04c3e44e"
+        },
+        {
+          "label": "BS Overlijden Groningen 1881",
+          "url": "https://www.openarchieven.nl/gra:b386145e-33c5-6590-f755-0b1964d7154d"
         }
       ],
       "facts": [
         "Genoemd in de huwelijksakte van 1896 als ouder van Berendina Fennechina Nieborg.",
-        "Verdere levensdata zijn nog niet teruggevonden."
+        "Overleed op 1 maart 1881 in Groningen."
       ]
     },
     {
@@ -5889,10 +6137,10 @@
       "branch": "wijngaard-zierts",
       "generation": 6,
       "confirmed": true,
-      "born": null,
-      "birthplace": null,
-      "died": null,
-      "deathplace": null,
+      "born": "11 september 1846",
+      "birthplace": "Sappemeer",
+      "died": "12 november 1918",
+      "deathplace": "Anloo",
       "occupation": null,
       "bio": "Ouder van Berendina Fennechina Nieborg, als zodanig genoemd in de huwelijksakte van 1896.",
       "parents": [
@@ -5907,11 +6155,15 @@
         {
           "label": "AlleGroningers — BS Huwelijk Hoogezand 1870",
           "url": "https://www.openarchieven.nl/gra:70913128-bbd7-d24b-08a7-ed7f04c3e44e"
+        },
+        {
+          "label": "BS Overlijden Anloo 1918",
+          "url": "https://www.openarchieven.nl/dar:47576da3-803a-424b-a976-1ed27621ad67"
         }
       ],
       "facts": [
         "Genoemd in de huwelijksakte van 1896 als ouder van Berendina Fennechina Nieborg.",
-        "Verdere levensdata zijn nog niet teruggevonden."
+        "Overleed op 12 november 1918 in Anloo."
       ]
     },
     {
@@ -5951,10 +6203,10 @@
       "branch": "wams-post",
       "generation": 6,
       "confirmed": true,
-      "born": null,
-      "birthplace": null,
-      "died": null,
-      "deathplace": null,
+      "born": "ca. 1840",
+      "birthplace": "Oude Pekela",
+      "died": "31 maart 1924",
+      "deathplace": "Oude Pekela",
       "occupation": null,
       "bio": "Ouder van Antje van der Laan, als zodanig genoemd in de huwelijksakte van 1890.",
       "parents": [
@@ -5969,11 +6221,15 @@
         {
           "label": "AlleGroningers — BS Huwelijk Oude Pekela 1859",
           "url": "https://www.openarchieven.nl/gra:420fb856-fff5-50c2-b9a4-f47690526bab"
+        },
+        {
+          "label": "BS Overlijden Oude Pekela 1924",
+          "url": "https://www.openarchieven.nl/gra:a8b21ea5-06b2-e659-aeea-3889c8021354"
         }
       ],
       "facts": [
         "Genoemd in de huwelijksakte van 1890 als ouder van Antje van der Laan.",
-        "Verdere levensdata zijn nog niet teruggevonden."
+        "Overleed op 31 maart 1924 in Oude Pekela."
       ]
     },
     {
@@ -6078,10 +6334,10 @@
       "branch": "wams-post",
       "generation": 7,
       "confirmed": true,
-      "born": null,
-      "birthplace": null,
-      "died": null,
-      "deathplace": null,
+      "born": "ca. 1806",
+      "birthplace": "Schiedam",
+      "died": "4 april 1874",
+      "deathplace": "Rotterdam",
       "occupation": null,
       "bio": "Ouder van Tetje Lamping, als zodanig genoemd in de geboorteakte van 1842.",
       "parents": [],
@@ -6089,11 +6345,15 @@
         {
           "label": "BS Geboorte Schiedam 1842",
           "url": "https://www.openarchieven.nl/rzh:13534e77-deed-4807-be7c-3b49f92a0b76"
+        },
+        {
+          "label": "BS Overlijden Rotterdam 1874",
+          "url": "https://www.openarchieven.nl/srt:04DB358A-3D8B-413E-BCDD-12A8CC2B847C"
         }
       ],
       "facts": [
         "Genoemd in de geboorteakte van 1842 als ouder van Tetje Lamping.",
-        "Verdere levensdata zijn nog niet teruggevonden."
+        "Overleed op 4 april 1874 in Rotterdam."
       ]
     },
     {
@@ -6318,10 +6578,10 @@
       "branch": "akkerman-hollak",
       "generation": 7,
       "confirmed": true,
-      "born": null,
-      "birthplace": null,
-      "died": null,
-      "deathplace": null,
+      "born": "ca. 1811",
+      "birthplace": "Zwolle",
+      "died": "23 maart 1862",
+      "deathplace": "Zwolle",
       "occupation": null,
       "bio": "Ouder van Hermannus Johannes Antonius Bos, als zodanig genoemd in de huwelijksakte van 1877.",
       "parents": [],
@@ -6329,11 +6589,15 @@
         {
           "label": "AlleFriezen — BS Huwelijk Leeuwarden 1877, akte 0259",
           "url": "https://www.openarchieven.nl/frl:44bd450d-1140-4d31-f799-7dee74739180"
+        },
+        {
+          "label": "BS Overlijden Zwolle 1862",
+          "url": "https://www.openarchieven.nl/hco:005C827E-B489-4CF5-89FE-E0C8E93E4BA4"
         }
       ],
       "facts": [
         "Genoemd in de huwelijksakte van 1877 als ouder van Hermannus Johannes Antonius Bos.",
-        "Verdere levensdata zijn nog niet teruggevonden."
+        "Overleed op 23 maart 1862 in Zwolle."
       ]
     },
     {
@@ -6342,10 +6606,10 @@
       "branch": "akkerman-hollak",
       "generation": 7,
       "confirmed": true,
-      "born": null,
-      "birthplace": null,
-      "died": null,
-      "deathplace": null,
+      "born": "ca. 1811",
+      "birthplace": "Leiden",
+      "died": "29 augustus 1887",
+      "deathplace": "Zwolle",
       "occupation": null,
       "bio": "Ouder van Hermannus Johannes Antonius Bos, als zodanig genoemd in de huwelijksakte van 1877.",
       "parents": [],
@@ -6353,11 +6617,15 @@
         {
           "label": "AlleFriezen — BS Huwelijk Leeuwarden 1877, akte 0259",
           "url": "https://www.openarchieven.nl/frl:44bd450d-1140-4d31-f799-7dee74739180"
+        },
+        {
+          "label": "BS Overlijden Zwolle 1887",
+          "url": "https://www.openarchieven.nl/hco:44B0B640-C9B8-4E05-A468-62D37A59E351"
         }
       ],
       "facts": [
         "Genoemd in de huwelijksakte van 1877 als ouder van Hermannus Johannes Antonius Bos.",
-        "Verdere levensdata zijn nog niet teruggevonden."
+        "Overleed op 29 augustus 1887 in Zwolle."
       ]
     },
     {
@@ -6464,8 +6732,8 @@
       "confirmed": true,
       "born": null,
       "birthplace": null,
-      "died": null,
-      "deathplace": null,
+      "died": "29 september 1864",
+      "deathplace": "Schiedam",
       "occupation": null,
       "bio": "Ouder van Pieter Post, als zodanig genoemd in de huwelijksakte van 1823 (Schiedam).",
       "parents": [],
@@ -6473,11 +6741,15 @@
         {
           "label": "Gemeentearchief Schiedam — BS Huwelijk Schiedam 1823",
           "url": "https://www.openarchieven.nl/sch:148c9b0a-d72d-393b-bf8e-74438a45e4cf"
+        },
+        {
+          "label": "BS Overlijden Schiedam 1864",
+          "url": "https://www.openarchieven.nl/sch:66507e07-61f6-2ed9-f80a-49073246928c"
         }
       ],
       "facts": [
         "Genoemd in de huwelijksakte van 1823 als ouder van Pieter Post.",
-        "Verdere levensdata zijn nog niet teruggevonden."
+        "Overleed op 29 september 1864 in Schiedam."
       ]
     },
     {
@@ -6487,9 +6759,9 @@
       "generation": 8,
       "confirmed": true,
       "born": null,
-      "birthplace": null,
-      "died": null,
-      "deathplace": null,
+      "birthplace": "Schiedam",
+      "died": "23 februari 1833",
+      "deathplace": "Schiedam",
       "occupation": null,
       "bio": "Ouder van Pieter Post, als zodanig genoemd in de huwelijksakte van 1823 (Schiedam).",
       "parents": [],
@@ -6497,11 +6769,15 @@
         {
           "label": "Gemeentearchief Schiedam — BS Huwelijk Schiedam 1823",
           "url": "https://www.openarchieven.nl/sch:148c9b0a-d72d-393b-bf8e-74438a45e4cf"
+        },
+        {
+          "label": "BS Overlijden Schiedam 1833",
+          "url": "https://www.openarchieven.nl/sch:41c99a99-6f46-0b96-96dd-9c2cbb8134b8"
         }
       ],
       "facts": [
         "Genoemd in de huwelijksakte van 1823 als ouder van Pieter Post.",
-        "Verdere levensdata zijn nog niet teruggevonden."
+        "Overleed op 23 februari 1833 in Schiedam."
       ]
     },
     {
@@ -6511,9 +6787,9 @@
       "generation": 8,
       "confirmed": true,
       "born": null,
-      "birthplace": null,
-      "died": null,
-      "deathplace": null,
+      "birthplace": "Ochten",
+      "died": "22 april 1837",
+      "deathplace": "Schiedam",
       "occupation": null,
       "bio": "Ouder van Catharina Wilhelmina van Breda, als zodanig genoemd in de huwelijksakte van 1823 (Schiedam).",
       "parents": [
@@ -6532,7 +6808,7 @@
       ],
       "facts": [
         "Genoemd in de huwelijksakte van 1823 als ouder van Catharina Wilhelmina van Breda.",
-        "Verdere levensdata zijn nog niet teruggevonden."
+        "Overleed op 22 april 1837 in Schiedam."
       ]
     },
     {
@@ -6542,9 +6818,9 @@
       "generation": 8,
       "confirmed": true,
       "born": null,
-      "birthplace": null,
-      "died": null,
-      "deathplace": null,
+      "birthplace": "Everdingen",
+      "died": "2 april 1841",
+      "deathplace": "Schiedam",
       "occupation": null,
       "bio": "Ouder van Catharina Wilhelmina van Breda, als zodanig genoemd in de huwelijksakte van 1823 (Schiedam).",
       "parents": [
@@ -6563,7 +6839,7 @@
       ],
       "facts": [
         "Genoemd in de huwelijksakte van 1823 als ouder van Catharina Wilhelmina van Breda.",
-        "Verdere levensdata zijn nog niet teruggevonden."
+        "Overleed op 2 april 1841 in Schiedam."
       ]
     },
     {
@@ -6572,10 +6848,10 @@
       "branch": "wams-post",
       "generation": 8,
       "confirmed": true,
-      "born": null,
-      "birthplace": null,
-      "died": null,
-      "deathplace": null,
+      "born": "ca. 1773",
+      "birthplace": "Wieringen",
+      "died": "1 mei 1829",
+      "deathplace": "Wieringen",
       "occupation": null,
       "bio": "Ouder van Klaas Kuijt, als zodanig genoemd in de huwelijksakte van 1842 (Wieringen).",
       "parents": [
@@ -6594,7 +6870,7 @@
       ],
       "facts": [
         "Genoemd in de huwelijksakte van 1842 als ouder van Klaas Kuijt.",
-        "Verdere levensdata zijn nog niet teruggevonden."
+        "Overleed op 1 mei 1829 in Wieringen."
       ]
     },
     {
@@ -7025,10 +7301,10 @@
       "branch": "wijngaard-zierts",
       "generation": 7,
       "confirmed": true,
-      "born": null,
-      "birthplace": null,
-      "died": null,
-      "deathplace": null,
+      "born": "ca. 1789",
+      "birthplace": "Borgercompagnie gem. Veendam",
+      "died": "9 maart 1866",
+      "deathplace": "Achterdiep, gem. Sappemeer",
       "occupation": "Landbouwer",
       "bio": "Ouder van Fennegien Meelker, als zodanig genoemd in de huwelijksakte van 1870 (Hoogezand).",
       "parents": [
@@ -7043,11 +7319,16 @@
         {
           "label": "AlleGroningers — BS Huwelijk Sappemeer 1841",
           "url": "https://www.openarchieven.nl/gra:b4fe38f5-280b-22b8-4d38-db5729be8848"
+        },
+        {
+          "label": "BS Overlijden Achterdiep, gem. Sappemeer 1866",
+          "url": "https://www.openarchieven.nl/gra:1acbd031-cb1f-c912-cba6-b1a5e70cc345"
         }
       ],
       "facts": [
         "Genoemd in de huwelijksakte van 1870 als ouder van Fennegien Meelker.",
-        "Beroep in die akte: landbouwer."
+        "Beroep in die akte: landbouwer.",
+        "Overleed op 9 maart 1866 in Achterdiep, gem. Sappemeer."
       ]
     },
     {
@@ -7276,10 +7557,10 @@
       "branch": "wams-post",
       "generation": 9,
       "confirmed": true,
-      "born": null,
+      "born": "ca. 1731",
       "birthplace": null,
-      "died": null,
-      "deathplace": null,
+      "died": "14 juni 1814",
+      "deathplace": "Everdingen",
       "occupation": null,
       "bio": "Ouder van Geertje Sterk, als zodanig genoemd in de overlijdensakte van 1841 (Schiedam).",
       "parents": [],
@@ -7287,11 +7568,15 @@
         {
           "label": "Gemeentearchief Schiedam — BS Overlijden Schiedam 1841",
           "url": "https://www.openarchieven.nl/sch:6be39ee1-83b9-4d0a-67e7-bb365fdf0b07"
+        },
+        {
+          "label": "BS Overlijden Everdingen 1814",
+          "url": "https://www.openarchieven.nl/hua:8A462D76-6F98-45E0-95A4-716A7F2E60BE"
         }
       ],
       "facts": [
         "Genoemd in de overlijdensakte van 1841 als ouder van Geertje Sterk.",
-        "Verdere levensdata zijn nog niet teruggevonden."
+        "Overleed op 14 juni 1814 in Everdingen."
       ]
     },
     {
@@ -7781,6 +8066,12 @@
       "era": "1760 – 1935",
       "title": "Soldaat, turfdrager, veldwachter, hoedenmaakster",
       "body": "De lijn van Betje Verkennis loopt vier generaties diep door Leeuwarden. Haar vader Hendrikus begon als flankeur in het leger en werd rijksveldwachter; grootvader Douwe droeg turf en trouwde met Aafke Jans uit Dokkum; zijn moeder Elisabeth Douwes was getrouwd met een soldaat. Aan moederskant was haar grootvader Wouter Stavinga kuiper. Betje zelf vlocht strohoeden en werd 90 jaar."
+    },
+    {
+      "branch": "akkerman-hollak",
+      "era": "1886–1887",
+      "title": "Hoe zagen ze eruit?",
+      "body": "Foto’s hebben we niet, maar de militiekeuring schreef het op. Wijnand Johannes Akkerman (20) uit Haarlem was 1,69 m, met blond haar, blauwe ogen, een ovaal gezicht en een ronde kin. Cornelis Gijsbertus Post (19), al matroos bij de Marine in Den Helder, was 1,65 m, blond, met grijze ogen en een litteken op zijn linkerhand. Open hun persoonskaart voor de originele regel uit het register."
     }
   ],
   "timeline": [
