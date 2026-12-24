@@ -31,7 +31,10 @@
   let activeRelBranch = "all";
   let activeMapBranch = "all";
   let activeMapEra = "all";
-  let mapSidebarMode = "places"; // "places" | "journeys"
+  let mapSidebarMode = "places"; // "places" | "journeys" | "lineage"
+  let lineageSel = null; // { ids: [oldest ... youngest], title }
+  let lineageStep = null; // null = whole line
+  let lineageTimer = null;
   let showMapRoutes = true;
   let selectedPlaceId = null;
   let selectedJourneyKey = null;
@@ -474,9 +477,9 @@
       "font-size": 12.5,
       "font-style": "italic"
     }, focusBranch === "all"
-      ? "Volledige kwartierstaat-waaier — klik op een takkaart hierboven of kies Boomdiagram voor generaties 11–12"
+      ? "Volledige kwartierstaat-waaier — klik op een takkaart hierboven of kies Boomdiagram voor generaties 11–16"
       : (maxTreeDepth(root) > depth
-        ? "Takfocus: " + (branchMap[focusBranch] ? branchMap[focusBranch].name : "") + " — eerste 8 ringen getoond; schakel naar Boomdiagram voor alle generaties t/m Gen 12"
+        ? "Takfocus: " + (branchMap[focusBranch] ? branchMap[focusBranch].name : "") + " — eerste 8 ringen getoond; schakel naar Boomdiagram voor alle generaties t/m Gen 16"
         : "Takfocus: " + (branchMap[focusBranch] ? branchMap[focusBranch].name : "") + " — beweeg over elk vak voor details")));
   }
 
@@ -797,11 +800,252 @@
     const lo = entry.min_year;
     const hi = entry.max_year || lo;
     if (!lo) return false;
-    if (era === "1600") return lo < 1700;
+    if (era === "1500") return lo < 1600;
+    if (era === "1600") return (hi >= 1600 && lo < 1700);
     if (era === "1700") return (hi >= 1700 && lo < 1800);
     if (era === "1800") return (hi >= 1800 && lo < 1900);
     if (era === "1900") return hi >= 1900;
     return true;
+  }
+
+  // ---- Generatiereis: one line followed parent -> child across centuries ----
+  const CENTURY_COLORS = [
+    { until: 1600, color: "#5b2a86", label: "16e eeuw" },
+    { until: 1700, color: "#1f5f99", label: "17e" },
+    { until: 1800, color: "#1f7a6b", label: "18e" },
+    { until: 1900, color: "#b07a32", label: "19e" },
+    { until: 9999, color: "#b23a48", label: "20e" }
+  ];
+
+  function centuryColor(year) {
+    if (!year) return "#7f8f99";
+    return CENTURY_COLORS.find((c) => year < c.until).color;
+  }
+
+  function childOf(id) {
+    return DATA.people.find((p) => (p.parents || []).includes(id)) || null;
+  }
+
+  function chainDown(id) {
+    const ids = [];
+    let p = personMap[id];
+    while (p && !ids.includes(p.id)) {
+      ids.push(p.id);
+      p = childOf(p.id);
+    }
+    return ids;
+  }
+
+  // Longest recorded ancestor path above a person, oldest first (excluding the person)
+  function deepestAbove(id) {
+    let best = [];
+    ((personMap[id] || {}).parents || []).forEach((pid) => {
+      const path = deepestAbove(pid).concat(pid);
+      if (path.length > best.length) best = path;
+    });
+    return best;
+  }
+
+  function lineagePoint(id) {
+    const p = personMap[id];
+    const hits = [];
+    DATA.places.forEach((pl) => {
+      pl.entries.forEach((e) => {
+        if (!e.is_relative && e.person_id === id) hits.push({ place: pl, entry: e });
+      });
+    });
+    const born = hits.find((h) => h.entry.roles.some((r) => /Gebo|Gedoopt|Doop/i.test(r)));
+    const hit = born || hits.slice().sort((a, b) => (a.entry.min_year || 9999) - (b.entry.min_year || 9999))[0] || null;
+    const m = String(p.born || "").match(/\d{4}/);
+    const year = m ? Number(m[0]) : (hit && hit.entry.min_year) || null;
+    const others = hits.filter((h) => hit && h.place.id !== hit.place.id).map((h) => h.place.name.split(" (")[0]);
+    const here = hit ? hit.place.name.split(" (")[0] : "plaats onbekend";
+    // Without a birth entry on the map, show the recorded birthplace instead of implying birth here
+    const where = born || !p.birthplace ? here : "geb. " + p.birthplace.split(" (")[0];
+    return { person: p, place: hit ? hit.place : null, year, where, others: Array.from(new Set(others)) };
+  }
+
+  function stopLineage() {
+    if (lineageTimer) clearInterval(lineageTimer);
+    lineageTimer = null;
+  }
+
+  function selectLineage(ids, title) {
+    stopLineage();
+    lineageSel = { ids, title };
+    lineageStep = null;
+  }
+
+  function followLineageFrom(personId) {
+    const down = chainDown(personId);
+    const ids = deepestAbove(personId).concat(down);
+    selectLineage(ids, "Lijn van " + personMap[personId].name.split(" (")[0]);
+    mapSidebarMode = "lineage";
+    selectedPlaceId = null;
+    selectedJourneyKey = null;
+    activeMapBranch = "all";
+    activeMapEra = "all";
+    activeMapRegion = "all";
+    document.querySelectorAll(".map-zoom-btn").forEach((b) => b.classList.toggle("active", b.getAttribute("data-region") === "all"));
+    openMapTab();
+    renderMap();
+  }
+
+  function setLineageStep(step) {
+    lineageStep = Math.max(0, Math.min(lineageSel.ids.length - 1, step));
+    renderMap();
+  }
+
+  function toggleLineagePlay() {
+    if (lineageTimer) {
+      stopLineage();
+      renderMap();
+      return;
+    }
+    const last = lineageSel.ids.length - 1;
+    lineageStep = (lineageStep === null || lineageStep >= last) ? 0 : lineageStep;
+    lineageTimer = setInterval(() => {
+      // stop when the user leaves the map or the line is finished
+      if (!document.getElementById("tab-kaart").classList.contains("active")) {
+        stopLineage();
+        return;
+      }
+      if (lineageStep >= last) stopLineage();
+      else lineageStep += 1;
+      renderMap();
+    }, 1700);
+    renderMap();
+  }
+
+  function drawLineage(svg, proj, points) {
+    const upto = lineageStep === null ? points.length - 1 : lineageStep;
+    let prev = null;
+    let seg = 0;
+    points.forEach((pt, i) => {
+      if (!pt.place) return;
+      if (prev && prev.place.id !== pt.place.id) {
+        const [x1, y1] = proj.project(prev.place.lon, prev.place.lat);
+        const [x2, y2] = proj.project(pt.place.lon, pt.place.lat);
+        const dist = Math.hypot(x2 - x1, y2 - y1);
+        const curve = Math.min(48, Math.max(14, dist * 0.2)) * (seg % 2 === 0 ? 1 : -1);
+        const nx = dist > 0 ? -(y2 - y1) / dist : 0;
+        const ny = dist > 0 ? (x2 - x1) / dist : 0;
+        const dPath = "M " + x1.toFixed(1) + " " + y1.toFixed(1) + " Q " + ((x1 + x2) / 2 + nx * curve).toFixed(1) + " " + ((y1 + y2) / 2 + ny * curve).toFixed(1) + " " + x2.toFixed(1) + " " + y2.toFixed(1);
+        const shown = i <= upto;
+        svg.appendChild(svgEl("path", { d: dPath, fill: "none", stroke: "#ffffff", "stroke-width": 6, "stroke-linecap": "round", opacity: shown ? 0.9 : 0.25 }));
+        svg.appendChild(svgEl("path", { d: dPath, fill: "none", stroke: centuryColor(pt.year), "stroke-width": 3.2, "stroke-linecap": "round", opacity: shown ? 1 : 0.18 }));
+        seg += 1;
+      }
+      prev = pt;
+    });
+
+    const groups = {};
+    points.forEach((pt, i) => {
+      if (!pt.place) return;
+      (groups[pt.place.id] = groups[pt.place.id] || { place: pt.place, idx: [] }).idx.push(i);
+    });
+    Object.values(groups).forEach((g) => {
+      const [x, y] = proj.project(g.place.lon, g.place.lat);
+      const current = lineageStep !== null && g.idx.includes(lineageStep);
+      const seen = g.idx.filter((i) => i <= upto);
+      const nums = g.idx.map((i) => i + 1);
+      const tag = nums.length > 2 ? nums[0] + "–" + nums[nums.length - 1] : nums.join(",");
+      const r = tag.length > 2 ? 14 : 11;
+      const colorIdx = current ? lineageStep : (seen.length ? seen[seen.length - 1] : g.idx[0]);
+      const node = svgEl("g", { class: "journey-stop-pin", transform: "translate(" + x.toFixed(1) + "," + y.toFixed(1) + ")", opacity: seen.length ? 1 : 0.3, style: "cursor:pointer" });
+      if (current) node.appendChild(svgEl("circle", { class: "ring-gold", cx: 0, cy: 0, r: r + 6 }));
+      node.appendChild(svgEl("circle", { cx: 0, cy: 0, r, fill: centuryColor(points[colorIdx].year) }));
+      node.appendChild(svgEl("text", { x: 0, y: 3.6, "text-anchor": "middle", "font-size": 9.5 }, tag));
+      node.addEventListener("click", () => {
+        stopLineage();
+        setLineageStep(g.idx[0]);
+      });
+      svg.appendChild(node);
+      const label = svgEl("text", { x: x + r + 6, y: y + 4, class: "map-city-label", opacity: seen.length ? 1 : 0.35 }, g.place.name.split(" (")[0]);
+      svg.appendChild(label);
+    });
+  }
+
+  function renderLineageSidebar(sb, points) {
+    if (!lineageSel) {
+      sb.appendChild(el("h3", { text: "Generatiereis" }));
+      sb.appendChild(el("p", { class: "map-sidebar-meta", text: "Volg een familielijn van ouder op kind door de eeuwen heen. Kies een lijn, of open een persoonskaart en klik op 'Volg lijn door generaties'." }));
+      const list = el("div", { class: "map-person-list" });
+      (DATA.lineages || []).forEach((l) => {
+        const start = personMap[l.start];
+        if (!start || (activeMapBranch !== "all" && start.branch !== activeMapBranch)) return;
+        const ids = chainDown(l.start);
+        const b = branchMap[start.branch];
+        list.appendChild(el("div", { class: "map-person-item", style: "border-left-color:" + (b ? b.color : "#1c3144") }, [
+          el("button", {
+            type: "button",
+            class: "map-person-item-btn",
+            onClick: () => {
+              selectLineage(ids, l.title);
+              renderMap();
+            }
+          }, [
+            el("strong", { text: l.title }),
+            el("div", { class: "map-person-sub", text: ids.length + " generaties" }),
+            el("div", { class: "journey-route-line", text: l.subtitle })
+          ])
+        ]));
+      });
+      sb.appendChild(list);
+      return;
+    }
+
+    sb.appendChild(el("button", {
+      type: "button",
+      class: "map-back-btn",
+      text: "← Alle familielijnen",
+      onClick: () => {
+        stopLineage();
+        lineageSel = null;
+        renderMap();
+      }
+    }));
+    sb.appendChild(el("h3", { text: lineageSel.title }));
+    sb.appendChild(el("p", { class: "map-sidebar-meta", text: points.length + " generaties, van oud naar jong" }));
+
+    const last = points.length - 1;
+    const prevBtn = el("button", { type: "button", text: "← Vorige", onClick: () => { stopLineage(); setLineageStep(lineageStep === null ? last : lineageStep - 1); } });
+    const playBtn = el("button", { type: "button", text: lineageTimer ? "❚❚ Pauze" : "▶ Afspelen", onClick: toggleLineagePlay });
+    const nextBtn = el("button", { type: "button", text: "Volgende →", onClick: () => { stopLineage(); setLineageStep(lineageStep === null ? 0 : lineageStep + 1); } });
+    if (lineageStep === 0) prevBtn.disabled = true;
+    if (lineageStep === last) nextBtn.disabled = true;
+    sb.appendChild(el("div", { class: "lineage-controls" }, [prevBtn, playBtn, nextBtn]));
+    sb.appendChild(el("div", { class: "lineage-legend" }, CENTURY_COLORS.map((c) =>
+      el("span", null, [el("i", { style: "background:" + c.color }), document.createTextNode(c.label)])
+    )));
+
+    if (lineageStep !== null) {
+      const cur = points[lineageStep];
+      const p = cur.person;
+      sb.appendChild(el("div", { class: "lineage-card", style: "border-left-color:" + centuryColor(cur.year) }, [
+        el("strong", { text: (lineageStep + 1) + ". " + p.name }),
+        el("div", { text: lifespan(p) }),
+        el("div", { text: cur.place ? "📍 op de kaart: " + cur.place.name : "Niet op de kaart" }),
+        p.birthplace ? el("div", { text: "Geboren: " + p.birthplace }) : null,
+        cur.others.length ? el("div", { text: "Ook in: " + cur.others.join(", ") }) : null,
+        p.occupation ? el("div", { text: p.occupation }) : null,
+        el("button", { type: "button", class: "map-mini-btn", text: "Persoonskaart & bronnen", onClick: () => { stopLineage(); renderMap(); openModal(p.id); } })
+      ]));
+    }
+
+    points.forEach((pt, i) => {
+      sb.appendChild(el("button", {
+        type: "button",
+        class: "lineage-step" + (i === lineageStep ? " active" : ""),
+        onClick: () => { stopLineage(); setLineageStep(i); }
+      }, [
+        el("span", { class: "lineage-num", style: "background:" + centuryColor(pt.year), text: String(i + 1) }),
+        el("span", null, [
+          document.createTextNode(pt.person.name),
+          el("small", { text: [pt.year, pt.where].filter(Boolean).join(" · ") })
+        ])
+      ]));
+    });
   }
 
   function initMapControls() {
@@ -842,6 +1086,7 @@
     selectedJourneyKey = null;
     selectedPlaceId = placeId;
     mapSidebarMode = "places";
+    stopLineage();
     activeMapBranch = "all";
     activeMapEra = "all";
     activeMapRegion = "all";
@@ -854,6 +1099,7 @@
     selectedPlaceId = null;
     selectedJourneyKey = journeyKey;
     mapSidebarMode = "journeys";
+    stopLineage();
     activeMapBranch = "all";
     activeMapEra = "all";
     activeMapRegion = "all";
@@ -877,7 +1123,7 @@
     }
     const eraWrap = document.getElementById("map-era-filters");
     eraWrap.innerHTML = "";
-    [["all", "Alle eeuwen"], ["1600", "17e eeuw"], ["1700", "18e eeuw"], ["1800", "19e eeuw"], ["1900", "20e eeuw"]].forEach(([val, lbl]) => {
+    [["all", "Alle eeuwen"], ["1500", "16e eeuw"], ["1600", "17e eeuw"], ["1700", "18e eeuw"], ["1800", "19e eeuw"], ["1900", "20e eeuw"]].forEach(([val, lbl]) => {
       eraWrap.appendChild(el("button", {
         type: "button",
         class: "chip" + (activeMapEra === val ? " active" : ""),
@@ -973,9 +1219,11 @@
       return (activeMapBranch === "all" || j.branch === activeMapBranch) && entryMatchesEra(j, activeMapEra);
     });
     const activeJourney = selectedJourneyKey ? journeyByKey[selectedJourneyKey] : null;
+    const linePoints = (mapSidebarMode === "lineage" && lineageSel) ? lineageSel.ids.map(lineagePoint) : null;
+    const isolated = Boolean(activeJourney || linePoints);
 
     // Background migration arcs (only when no individual journey is isolated)
-    if (showMapRoutes && !activeJourney && DATA.migrations) {
+    if (showMapRoutes && !isolated && DATA.migrations) {
       DATA.migrations.forEach((rt) => {
         if (activeMapBranch !== "all" && rt.branch !== activeMapBranch) return;
         if (!placeById[rt.from] || !placeById[rt.to]) return;
@@ -1011,7 +1259,7 @@
       const color = activeMapBranch !== "all" ? (branchMap[activeMapBranch]?.color || "#1c3144") : (pl.kind === "water" ? "#2d6478" : (branchMap[topBranch]?.color || "#1c3144"));
 
       const g = svgEl("g", {
-        class: "map-pin" + (selectedPlaceId === pl.id ? " selected" : "") + (activeJourney ? " dimmed" : ""),
+        class: "map-pin" + (selectedPlaceId === pl.id ? " selected" : "") + (isolated ? " dimmed" : ""),
         transform: "translate(" + x.toFixed(1) + "," + y.toFixed(1) + ")"
       });
       g.appendChild(svgEl("circle", { class: "pin-main", cx: 0, cy: 0, r: r.toFixed(1), fill: color }));
@@ -1021,7 +1269,7 @@
         g.appendChild(svgEl("text", { x: 0, y: 3.6, "text-anchor": "middle", "font-size": count >= 10 ? 9.5 : 10 }, String(count)));
       }
 
-      if (!activeJourney) {
+      if (!isolated) {
         g.addEventListener("mouseenter", (ev) => {
           const tt = tooltipEl();
           tt.innerHTML = "";
@@ -1039,11 +1287,12 @@
         selectedJourneyKey = null;
         selectedPlaceId = pl.id;
         mapSidebarMode = "places";
+        stopLineage();
         renderMap();
       });
       svg.appendChild(g);
 
-      if (!activeJourney && (pl.major || selectedPlaceId === pl.id)) {
+      if (!isolated && (pl.major || selectedPlaceId === pl.id)) {
         svg.appendChild(svgEl("text", { x: x + r + 5, y: y + 4, class: "map-city-label" }, pl.name.split(" (")[0]));
       }
     });
@@ -1112,6 +1361,8 @@
       });
     }
 
+    if (linePoints) drawLineage(svg, proj, linePoints);
+
     // Compass rose & scale bar
     const cg = svgEl("g", { transform: "translate(66, 78)", opacity: 0.72 });
     cg.appendChild(svgEl("circle", { cx: 0, cy: 0, r: 22, fill: "rgba(255,255,255,0.45)", stroke: "#7f8f99", "stroke-width": 1 }));
@@ -1128,10 +1379,10 @@
     sg.appendChild(svgEl("text", { x: (barPx / 2).toFixed(1), y: -9, "text-anchor": "middle", fill: "#1c3144", "font-size": 10, "font-weight": 700 }, "ca. 50 km"));
     svg.appendChild(sg);
 
-    renderMapSidebar(filteredPlaces, placeById, filteredJourneys, activeJourney, allPlaceById);
+    renderMapSidebar(filteredPlaces, placeById, filteredJourneys, activeJourney, allPlaceById, linePoints);
   }
 
-  function renderMapSidebar(filteredPlaces, placeById, filteredJourneys, activeJourney, allPlaceById) {
+  function renderMapSidebar(filteredPlaces, placeById, filteredJourneys, activeJourney, allPlaceById, linePoints) {
     const sb = document.getElementById("map-sidebar");
     sb.innerHTML = "";
 
@@ -1144,6 +1395,7 @@
         onClick: () => {
           mapSidebarMode = "places";
           selectedJourneyKey = null;
+          stopLineage();
           renderMap();
         }
       }),
@@ -1154,10 +1406,27 @@
         onClick: () => {
           mapSidebarMode = "journeys";
           selectedPlaceId = null;
+          stopLineage();
+          renderMap();
+        }
+      }),
+      el("button", {
+        type: "button",
+        class: "map-mode-btn" + (mapSidebarMode === "lineage" ? " active" : ""),
+        text: "Generatiereis",
+        onClick: () => {
+          mapSidebarMode = "lineage";
+          selectedPlaceId = null;
+          selectedJourneyKey = null;
           renderMap();
         }
       })
     ]));
+
+    if (mapSidebarMode === "lineage") {
+      renderLineageSidebar(sb, linePoints || []);
+      return;
+    }
 
     // Active individual journey itinerary
     if (activeJourney) {
@@ -1369,7 +1638,7 @@
   function renderStories() {
     const note = document.getElementById("stories-note");
     if (note) {
-      note.textContent = DATA.stories.length + " waargebeurde familieverhalen rechtstreeks uit geboorte-, doop-, huwelijks-, overlijdensaktes en historische kranten (1681–2003).";
+      note.textContent = DATA.stories.length + " waargebeurde familieverhalen rechtstreeks uit geboorte-, doop-, huwelijks-, overlijdensaktes, historische kranten en monografieën (1520–2003).";
     }
     const grid = document.getElementById("stories-grid");
     grid.innerHTML = "";
@@ -1461,6 +1730,15 @@
           onClick: () => jumpToPlaceOnMap(primaryPlace.id)
         }));
       }
+    }
+
+    if ((p.parents && p.parents.length) || childOf(p.id)) {
+      box.appendChild(el("button", {
+        type: "button",
+        class: "modal-map-btn",
+        text: "🧬 Volg lijn door generaties →",
+        onClick: () => followLineageFrom(p.id)
+      }));
     }
 
     if (p.parents && p.parents.length) {

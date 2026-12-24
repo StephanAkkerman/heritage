@@ -840,7 +840,7 @@ html, body {
 }
 .map-mode-switch {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr 1fr 1fr;
   gap: 5px;
   background: var(--surface-alt);
   padding: 4px;
@@ -852,12 +852,34 @@ html, body {
   background: transparent;
   color: var(--ink-muted);
   font-weight: 700;
-  font-size: 0.85rem;
-  padding: 8px 8px;
+  font-size: 0.8rem;
+  padding: 8px 4px;
   border-radius: 7px;
   cursor: pointer;
 }
 .map-mode-btn.active { background: var(--accent); color: #fff; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12); }
+
+.lineage-controls { display: grid; grid-template-columns: 1fr 1.4fr 1fr; gap: 6px; margin-bottom: 10px; }
+.lineage-controls button {
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+  color: var(--ink);
+  font-weight: 700;
+  font-size: 0.8rem;
+  padding: 8px 4px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.lineage-controls button:disabled { opacity: 0.4; cursor: default; }
+.lineage-card { border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: 8px; padding: 10px 12px; margin-bottom: 12px; font-size: 0.85rem; }
+.lineage-card strong { display: block; font-family: var(--serif); font-size: 1.02rem; }
+.lineage-card div { color: var(--ink-muted); margin-top: 2px; }
+.lineage-legend { display: flex; flex-wrap: wrap; gap: 8px; font-size: 0.74rem; color: var(--ink-muted); margin-bottom: 10px; }
+.lineage-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 4px; }
+.lineage-step { display: grid; grid-template-columns: 26px 1fr; gap: 8px; width: 100%; text-align: left; border: none; background: transparent; padding: 6px 4px; border-radius: 8px; cursor: pointer; font-family: var(--sans); color: var(--ink); }
+.lineage-step:hover, .lineage-step.active { background: var(--surface-alt); }
+.lineage-num { width: 24px; height: 24px; border-radius: 50%; color: #fff; font-weight: 700; font-size: 0.75rem; display: flex; align-items: center; justify-content: center; }
+.lineage-step small { display: block; color: var(--ink-muted); }
 
 .map-sidebar h3 { margin: 0 0 4px; font-family: var(--serif); font-size: 1.24rem; color: var(--accent); }
 .map-sidebar-meta { font-size: 0.85rem; color: var(--ink-muted); margin: 0 0 12px; }

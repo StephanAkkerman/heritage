@@ -15,8 +15,8 @@
       "color": "#2E6F6B",
       "confirmed": true,
       "status_label": "Bevestigd",
-      "origin_summary": "Groningen (Muntendam, Veendam, Noordbroek, Kropswolde), Friesland (Leeuwarden) & Drenthe (Assen) & Brandenburg (Drohn, Duitsland)",
-      "earliest_year": "ca. 1655"
+      "origin_summary": "Groningen (Muntendam, Veendam, Noordbroek, Kropswolde), Friesland (Leeuwarden) & Drenthe (Assen) & Brandenburg (Drohn, Duitsland), Emsland (Werlte/Heede, DE) & Drenthe (Emmen/Borger)",
+      "earliest_year": "ca. 1520"
     },
     {
       "id": "wams-post",
@@ -25,7 +25,7 @@
       "color": "#8A5A2B",
       "confirmed": true,
       "status_label": "Bevestigd",
-      "origin_summary": "Groningen (Onstwedde, Vlagtwedde, Delfzijl), Friesland (Haskerland), Noord-Holland (Wieringen, Den Helder) & Zuid-Holland (Schiedam) & Ostfriesland (Bunde, Duitsland)",
+      "origin_summary": "Groningen (Onstwedde, Vlagtwedde, Delfzijl), Friesland (Haskerland), Noord-Holland (Wieringen, Den Helder) & Zuid-Holland (Schiedam) & Ostfriesland (Bunde, Duitsland) & Drenthe (Eelde/Paterswolde)",
       "earliest_year": "~1743"
     },
     {
@@ -303,17 +303,24 @@
       "branch": "wijngaard-zierts",
       "generation": 5,
       "confirmed": true,
-      "born": "ca. 1879",
-      "birthplace": "Termunten",
+      "born": "7 oktober 1878",
+      "birthplace": "Wagenborgen (Termunten)",
       "died": null,
       "deathplace": null,
       "occupation": null,
       "bio": "Dochter van slager Menso Bult en Elsien Borst. Trouwde in 1899 te Nieuwe Pekela met Jurjen Wijngaard.",
-      "parents": [],
+      "parents": [
+        "menso_bult",
+        "elsien_borst"
+      ],
       "sources": [
         {
           "label": "AlleGroningers — BS Huwelijk Nieuwe Pekela 1899, akte 26",
           "url": "https://www.openarchieven.nl/gra:1dd9ec89-eaae-61d6-8a4e-cd25bb3e073b"
+        },
+        {
+          "label": "AlleGroningers — BS Geboorte Termunten (Wagenborgen) 1878",
+          "url": "https://www.openarchieven.nl/gra:d370094c-a52d-50cd-a7c1-9280d48e5650"
         }
       ],
       "facts": [
@@ -660,7 +667,10 @@
       "deathplace": null,
       "occupation": null,
       "bio": "Dochter van Tie Nieborg en Fennegien Meelker. Tweede voornaam wordt ook als 'Fennegina' gespeld.",
-      "parents": [],
+      "parents": [
+        "tie_nieborg",
+        "fennegien_meelker"
+      ],
       "sources": [
         {
           "label": "AlleGroningers — BS Huwelijk Noorddijk 1896, akte 3",
@@ -685,7 +695,10 @@
       "deathplace": null,
       "occupation": "Schipper, later tapper",
       "bio": "Vader van Johannes Hermannus Zierts. Een oudere tak in Assen/Smilde leidde de zeldzame naam 'Zierts' terug op het patroniem van Ziert Gerbes (1795), maar de directe koppeling met Katrinis is nog niet archiefbewijsbaar.",
-      "parents": [],
+      "parents": [
+        "johannes_harmannus_zierts",
+        "jantien_klaucke"
+      ],
       "sources": [
         {
           "label": "Drents Archief — BS Geboorte Assen 1874, akte 167",
@@ -694,6 +707,10 @@
         {
           "label": "AlleGroningers — BS Huwelijk Noorddijk 1896, akte 3",
           "url": "https://www.openarchieven.nl/gra:f53e1c05-c2ca-46ef-d72a-eee986f733ca"
+        },
+        {
+          "label": "AlleGroningers — BS Huwelijk Haren 1874",
+          "url": "https://www.openarchieven.nl/gra:02bbef77-ad02-ed87-ea87-971f16b8b99d"
         }
       ],
       "facts": [
@@ -714,11 +731,18 @@
       "deathplace": null,
       "occupation": null,
       "bio": "Moeder van Johannes Hermannus Zierts.",
-      "parents": [],
+      "parents": [
+        "albert_homan",
+        "derkien_flikker"
+      ],
       "sources": [
         {
           "label": "AlleGroningers — BS Huwelijk Noorddijk 1896, akte 3",
           "url": "https://www.openarchieven.nl/gra:f53e1c05-c2ca-46ef-d72a-eee986f733ca"
+        },
+        {
+          "label": "AlleGroningers — BS Huwelijk Haren 1874",
+          "url": "https://www.openarchieven.nl/gra:02bbef77-ad02-ed87-ea87-971f16b8b99d"
         }
       ],
       "facts": [
@@ -888,7 +912,10 @@
       "deathplace": null,
       "occupation": null,
       "bio": "Dochter van voerman Berend van der Laan en Zwaantje Smilde.",
-      "parents": [],
+      "parents": [
+        "berend_van_der_laan",
+        "zwaantje_smilde"
+      ],
       "sources": [
         {
           "label": "AlleGroningers — BS Huwelijk Vlagtwedde 1890, akte 18",
@@ -1169,7 +1196,10 @@
       "deathplace": null,
       "occupation": null,
       "bio": "Dochter van Willem Lamping en Maartje van Spijk. Trouwde in 1873 te Rotterdam met Roelof Post.",
-      "parents": [],
+      "parents": [
+        "willem_lamping",
+        "maartje_van_spijk"
+      ],
       "sources": [
         {
           "label": "Nationaal Archief Zuid-Holland — BS Geboorte Schiedam 1842, akte 195",
@@ -1289,7 +1319,11 @@
       "facts": [
         "Schipper op het voormalige eiland Wieringen, in een tijd dat visserij, wiermaaien en vrachtvaart de eilandse economie bepaalden.",
         "Trouwde op 6 mei 1877 (ca. 22 jaar oud) met Geertje Wagemaker.",
-        "Zette de maritieme traditie voort van zijn grootvader van moederskant, de Friese schipper Lammert Eises de Haan."
+        "Zette de maritieme traditie voort van zijn grootvader van moederskant, de Friese schipper Lammert Eises de Haan.",
+        "Zijn vrouw Geertje Wagemaker was zijn achternicht: hun gezamenlijke overgrootouders waren Meijert Wagemaker en Gerbrig Kooij."
+      ],
+      "badges": [
+        "💍 Huwelijk binnen de familie"
       ]
     },
     {
@@ -1304,7 +1338,10 @@
       "deathplace": null,
       "occupation": null,
       "bio": "Dochter van Meijert Wagemaker en Pietertje Kippenbroek.",
-      "parents": [],
+      "parents": [
+        "meijert_wagemaker_1824",
+        "pietertje_kippenbroek"
+      ],
       "sources": [
         {
           "label": "Noord-Hollands Archief — BS Huwelijk Wieringen 1877, akte 10",
@@ -1314,7 +1351,11 @@
       "facts": [
         "Geboren op Wieringen als dochter van Meijert Wagemaker en Pietertje Kippenbroek.",
         "De familienaam 'Wagemaker' komt diepgeworteld op Wieringen én in Friesland voor.",
-        "Trouwde in mei 1877 op ongeveer 21-jarige leeftijd met schipper Jan Kuijt."
+        "Trouwde in mei 1877 op ongeveer 21-jarige leeftijd met schipper Jan Kuijt.",
+        "Trouwde met haar achterneef Jan Kuijt: beiden zijn achterkleinkinderen van Meijert Wagemaker en Gerbrig Kooij."
+      ],
+      "badges": [
+        "💍 Huwelijk binnen de familie"
       ]
     },
     {
@@ -1415,23 +1456,30 @@
       "branch": "wams-post",
       "generation": 8,
       "confirmed": true,
-      "born": null,
-      "birthplace": null,
+      "born": "ca. 1791",
+      "birthplace": "Wieringen",
       "died": null,
       "deathplace": null,
       "occupation": "Boerin (op Wieringen)",
-      "bio": "Weduwe van schipper Lammert Eises de Haan; bouwde na 1825 een nieuw bestaan op Wieringen als boerin.",
-      "parents": [],
+      "bio": "Dochter van boer Meijert Wagemaker en Gerbrig Kooij. Trouwde op 5 juni 1814 op Wieringen met de Friese zeeman Lammert de Haan; na zijn dood in 1825 stond zij er op Wieringen als boerin voor.",
+      "parents": [
+        "meijert_wagemaker_sr",
+        "gerbrig_kooij"
+      ],
       "sources": [
+        {
+          "label": "Noord-Hollands Archief — BS Huwelijk Wieringen 1814 (Lammert de Haan × Geertje Wagemaker)",
+          "url": "https://www.openarchieven.nl/nha:8C61FA58-EE06-4FF5-ACA7-ED3536FCA786"
+        },
         {
           "label": "Noord-Hollands Archief — BS Huwelijk Wieringen 1851, akte 7",
           "url": "https://www.openarchieven.nl/nha:52F215F8-E406-499C-8A71-DEB9333DC78E"
         }
       ],
       "facts": [
-        "Na de verdrinkingsdood van haar man op de Zuiderzee (1825) bouwde zij met haar gezin een nieuw bestaan op als boerin op het eiland Wieringen.",
-        "Haar patroniem 'Meijerts' geeft aan dat haar vader Meijert heette — een naam die later terugkeert bij de Wieringse tak Wagemaker.",
-        "Sloeg met haar verhuizing de brug tussen het Friese veen- en merengebied en het Noord-Hollandse Wieringen."
+        "Trouwde op 5 juni 1814 op Wieringen met de uit Nijehaske afkomstige Lammert Eijses de Haan.",
+        "Na de verdrinkingsdood van haar man op de Zuiderzee (1825) leefde zij met haar gezin op Wieringen als boerin.",
+        "Haar broer Cornelis werd de grootvader van Geertje Wagemaker, die met haar kleinzoon Jan Kuijt trouwde."
       ]
     },
     {
@@ -1783,7 +1831,10 @@
       "deathplace": null,
       "occupation": null,
       "bio": "Dochter van Gerrit van Poorten en Johanna Jansen.",
-      "parents": [],
+      "parents": [
+        "gerrit_van_poorten",
+        "johanna_jansen"
+      ],
       "sources": [
         {
           "label": "Collectie Overijssel — BS Huwelijk Zwolle 1857, akte 61",
@@ -1862,7 +1913,10 @@
       "deathplace": null,
       "occupation": "Boerenknecht / arbeider",
       "bio": "Zoon van Berend Bouman (dagloner) en Jacomine Teunissen. Trouwde op 8 september 1859 te Zwollerkerspel met Gerritdina Lankhorst.",
-      "parents": [],
+      "parents": [
+        "berend_bouman",
+        "jacomine_teunissen"
+      ],
       "sources": [
         {
           "label": "Gelders Archief — BS Geboorte Hattem 1829, akte 20",
@@ -1891,7 +1945,10 @@
       "deathplace": null,
       "occupation": "Boerenmeid",
       "bio": "Dochter van Hendrikus Lankhorst en Gerritdina Kolkmans.",
-      "parents": [],
+      "parents": [
+        "hendrikus_lankhorst",
+        "gerritdina_kolkmans"
+      ],
       "sources": [
         {
           "label": "Collectie Overijssel — BS Huwelijk Zwollerkerspel 1859, akte 34",
@@ -1959,7 +2016,10 @@
       "deathplace": "Zwolle",
       "occupation": null,
       "bio": "Dochter van Jan Willem Peters en Jantjen Kroezen. Overleed jong op 46-jarige leeftijd in Zwolle.",
-      "parents": [],
+      "parents": [
+        "jan_willem_peters",
+        "jantjen_kroezen"
+      ],
       "sources": [
         {
           "label": "Collectie Overijssel — BS Geboorte Ambt Hardenberg 1862, akte 5",
@@ -1972,6 +2032,10 @@
         {
           "label": "Delpher — Zwolse krant, 18 januari 1908 (overlijden)",
           "url": "https://resolver.kb.nl/resolve?urn=MMHCO01:000078291:mpeg21:a0009"
+        },
+        {
+          "label": "Collectie Overijssel — BS Huwelijk Ambt Hardenberg 1886",
+          "url": "https://www.openarchieven.nl/hco:2AAA1726-9E99-4950-8825-59CD0E235BAE"
         }
       ],
       "badges": [
@@ -2007,7 +2071,10 @@
         "🇩🇪 Hannover"
       ],
       "bio": "Geboren in Meppen (Hannover/Emsland, Duitsland) als zoon van Gerhardus Hermannus Rolwes en Maria Catharina Bruns. Trouwde in 1857 te Ambt Hardenberg met Anna Margaretha Albers, maar overleed twee jaar later op slechts 25-jarige leeftijd — vier maanden voor de geboorte van zijn zoon.",
-      "parents": [],
+      "parents": [
+        "gerhardus_hermannus_rolwes",
+        "maria_catharina_bruns"
+      ],
       "sources": [
         {
           "label": "Collectie Overijssel — BS Huwelijk Ambt Hardenberg 1857, akte 29",
@@ -2040,7 +2107,10 @@
         "🎂 94 jaar"
       ],
       "bio": "Geboren net over de grens in Twist (Hannover, Duitsland) als dochter van Johann Theodor Albers en Maria Gesina Sievers. Hertrouwde in mei 1860 met Johan Hendrik van der Feltz en bereikte volgens de overlijdensakte een hoge leeftijd (94 jaar).",
-      "parents": [],
+      "parents": [
+        "johann_theodor_albers",
+        "maria_gesina_sivers"
+      ],
       "sources": [
         {
           "label": "Collectie Overijssel — BS Huwelijk Ambt Hardenberg 1857, akte 29",
@@ -2072,7 +2142,7 @@
       "died": "24 augustus 1969 (secundaire bron)",
       "deathplace": "Zwolle",
       "occupation": "Boekdrukker",
-      "bio": "Boekdrukker in Haarlem en Zwolle, zoon van boekdrukker Wijnand Johannes Akkerman en Willemina van Beek. Trouwde op 9 januari 1941 in Zwolle met Elisabeth Cecilia Maria Hollak en woonde aan de Hertenstraat 1. Was na de oorlog penningmeester van de Centrale Commissie voor Nationale Gedenkdagen te Zwolle.",
+      "bio": "Boekdrukker in Haarlem en Zwolle, zoon van boekdrukker Wijnand Johannes Akkerman en Willemina van Beek. Was eerst getrouwd met Jacobine Reijers (1936, overleden 1938). Hertrouwde op 9 januari 1941 in Zwolle met Elisabeth Cecilia Maria Hollak en woonde aan de Hertenstraat 1. Was na de oorlog penningmeester van de Centrale Commissie voor Nationale Gedenkdagen te Zwolle.",
       "parents": [
         "wijnand_johannes_akkerman",
         "willemina_van_beek"
@@ -2097,6 +2167,14 @@
         {
           "label": "Delpher — Zwolse krant, 19 oktober 1949 (Centrale Commissie)",
           "url": "https://resolver.kb.nl/resolve?urn=MMKB23:001256093:mpeg21:a00097"
+        },
+        {
+          "label": "Gelders Archief — BS Huwelijk Nijmegen 1936, akte 338",
+          "url": "https://www.openarchieven.nl/gld:2963099A-0238-4032-B478-A45B3BD01217"
+        },
+        {
+          "label": "Erfgoed Leiden — BS Overlijden Leiden 1938, akte 794",
+          "url": "https://www.openarchieven.nl/elo:9eb7c460-f35f-a7f6-e3fc-fa8e2634db22"
         }
       ],
       "badges": [
@@ -2130,7 +2208,8 @@
         "In familieverhalen werd zijn voornaam soms omgedraaid ('Gerardus Johannes'), maar de geboorteakte van Haarlem (1910, akte 837) bewijst Johannes Gerardus.",
         "Zette als boekdrukker het drukkersambacht van zijn vader voort; staat in 1930 ook in het Haarlemse militieregister ingeschreven.",
         "Woonde na zijn huwelijk (januari 1941) aan de Hertenstraat 1 in Zwolle.",
-        "Was na de Tweede Wereldoorlog actief in het Zwolse openbare leven als penningmeester van de Centrale Commissie voor Nationale Gedenkdagen (o.a. openluchtspel 'Je Maintiendrai' in 1948 en het Koninklijk bezoek in 1949)."
+        "Was na de Tweede Wereldoorlog actief in het Zwolse openbare leven als penningmeester van de Centrale Commissie voor Nationale Gedenkdagen (o.a. openluchtspel 'Je Maintiendrai' in 1948 en het Koninklijk bezoek in 1949).",
+        "Trouwde twee keer: in 1936 in Nijmegen met Jacobine Reijers, die in 1938 overleed, en in 1941 met Elisabeth Hollak."
       ]
     },
     {
@@ -2297,7 +2376,10 @@
       "deathplace": null,
       "occupation": "Arbeider / warmoezenier",
       "bio": "Zoon van Jan van Beek en Hendrina Janssen. Trouwde op 16 november 1870 in Bemmel met Willemina Johanna Tap.",
-      "parents": [],
+      "parents": [
+        "jan_van_beek",
+        "hendrina_janssen"
+      ],
       "sources": [
         {
           "label": "Gelders Archief — BS Huwelijk Bemmel 1870, akte 36",
@@ -2322,7 +2404,10 @@
       "deathplace": "Lent",
       "occupation": null,
       "bio": "Dochter van Jan Tap en Elisabeth Jager.",
-      "parents": [],
+      "parents": [
+        "jan_tap",
+        "elisabeth_jager"
+      ],
       "sources": [
         {
           "label": "Gelders Archief — BS Huwelijk Bemmel 1870, akte 36",
@@ -2610,12 +2695,17 @@
         {
           "label": "Noord-Hollands Archief — DTB Dopen Haarlem 1791-11-20",
           "url": "https://www.openarchieven.nl/nha:672F83FB-06AF-4CC7-A559-1D314566FE41"
+        },
+        {
+          "label": "Noord-Hollands Archief — Vredegerecht Haarlem 1825-1828, nr. 061 (indexvermelding)",
+          "url": "https://www.openarchieven.nl/nha:09CFC915-0ECF-45E5-BB84-0492A4F96EC3"
         }
       ],
       "facts": [
         "Vroegst bewezen naamdrager in de directe vaderlijke Akkerman-lijn (midden tot eind 18e eeuw, Haarlem).",
         "Gaf zijn voornaam 'Pieter' via zijn kleinzoon Pieter Akkerman (1825–1881) door aan volgende generaties.",
-        "Zijn doop- en overlijdensakte liggen in de Haarlemse DTB-boeken vóór 1811."
+        "Zijn doop- en overlijdensakte liggen in de Haarlemse DTB-boeken vóór 1811.",
+        "In een register van het Haarlemse vredegerecht (rond 1825) staat een Pieter Akkerman, matroos en krijgsgevangene op het schip Bristol in Chatham (Engeland), genoemd samen met Jansje de Clerk. Waarschijnlijk gaat het om dit echtpaar; de originele akte is nog niet gelezen. Het is geen strafzaak."
       ]
     },
     {
@@ -2635,12 +2725,17 @@
         {
           "label": "Noord-Hollands Archief — DTB Dopen Haarlem 1791-11-20",
           "url": "https://www.openarchieven.nl/nha:672F83FB-06AF-4CC7-A559-1D314566FE41"
+        },
+        {
+          "label": "Noord-Hollands Archief — Vredegerecht Haarlem 1825-1828, nr. 061 (indexvermelding)",
+          "url": "https://www.openarchieven.nl/nha:09CFC915-0ECF-45E5-BB84-0492A4F96EC3"
         }
       ],
       "facts": [
         "Echtgenote van Pieter Akkerman en moeder van Johannes Akkerman (gedoopt november 1791 in Haarlem).",
         "Haar roepnaam wordt in de 18e-eeuwse Haarlemse akte als 'Jans' of 'Jansje' weergegeven.",
-        "De achternaam 'de Klerk' is een oude beroepsnaam (schrijver of klerk)."
+        "De achternaam 'de Klerk' is een oude beroepsnaam (schrijver of klerk).",
+        "In een register van het Haarlemse vredegerecht (rond 1825) staat een Pieter Akkerman, matroos en krijgsgevangene op het schip Bristol in Chatham (Engeland), genoemd samen met Jansje de Clerk. Waarschijnlijk gaat het om dit echtpaar; de originele akte is nog niet gelezen. Het is geen strafzaak."
       ]
     },
     {
@@ -2766,7 +2861,10 @@
       "deathplace": "Zwolle",
       "occupation": "Stroohoedenmaker",
       "bio": "Zoon van Antonius Bos en Maria Adriana van Velthoven. Trouwde op 22 december 1877 in Leeuwarden met collega-stroohoedenmaakster Betje Verkennis.",
-      "parents": [],
+      "parents": [
+        "antonius_bos",
+        "maria_adriana_van_velthoven"
+      ],
       "sources": [
         {
           "label": "AlleFriezen — BS Huwelijk Leeuwarden 1877, akte 0259",
@@ -2803,11 +2901,14 @@
       "confirmed": true,
       "born": "6 januari 1845",
       "birthplace": "Leeuwarden",
-      "died": null,
-      "deathplace": null,
+      "died": "29 oktober 1935",
+      "deathplace": "Leeuwarden",
       "occupation": "Stroohoedenmaakster",
       "bio": "Dochter van rijksveldwachter / dienaar der justitie Hendrikus Verkennis en Janna Stavinga.",
-      "parents": [],
+      "parents": [
+        "hendrikus_verkennis",
+        "janna_stavinga"
+      ],
       "sources": [
         {
           "label": "AlleFriezen — BS Geboorte Leeuwarden 1845, akte 0011",
@@ -2816,12 +2917,17 @@
         {
           "label": "AlleFriezen — BS Huwelijk Leeuwarden 1877, akte 0259",
           "url": "https://www.openarchieven.nl/frl:44bd450d-1140-4d31-f799-7dee74739180"
+        },
+        {
+          "label": "AlleFriezen — BS Overlijden Leeuwarden 1935 (Betje Verkennis)",
+          "url": "https://www.openarchieven.nl/frl:1f3e0629-87d0-a4f7-64ce-0753b1dc046a"
         }
       ],
       "facts": [
         "Geboren in Leeuwarden als dochter van rijksveldwachter / dienaar der justitie Hendrikus Verkennis en Janna Stavinga.",
         "Werkte zelf als stroohoedenmaakster — in de 19e eeuw een verfijnd modeambacht.",
-        "Verloor haar jonge man Hermannus in april 1882, nog geen vierenhalf jaar na hun huwelijk."
+        "Verloor haar jonge man Hermannus in april 1882, nog geen vierenhalf jaar na hun huwelijk.",
+        "Werd 90 jaar oud en overleed op 29 oktober 1935 in Leeuwarden — ruim 53 jaar als weduwe."
       ]
     },
     {
@@ -2913,7 +3019,10 @@
       "deathplace": null,
       "occupation": null,
       "bio": "Dochter van Johannes Simon Huinck en Christina Geertruida de Graaf (gehuwd 28 augustus 1844, Utrecht).",
-      "parents": [],
+      "parents": [
+        "johannes_simon_huinck",
+        "christina_geertruida_de_graaf"
+      ],
       "sources": [
         {
           "label": "Het Utrechts Archief — BS Huwelijk Utrecht 1844, akte 296",
@@ -2979,7 +3088,10 @@
       "deathplace": "Zwolle",
       "occupation": null,
       "bio": "Dochter van koperslager Hermanus Vockink en Catharina Ruberg. Overleed op 75-jarige leeftijd in Zwolle.",
-      "parents": [],
+      "parents": [
+        "hermanus_vockink",
+        "catharina_ruberg"
+      ],
       "sources": [
         {
           "label": "Collectie Overijssel — BS Huwelijk Zwolle 1837, akte 22",
@@ -3363,18 +3475,28 @@
       "deathplace": null,
       "occupation": "Landgebruiker",
       "badges": [
-        "📜 Gen 10"
+        "📜 Gen 10",
+        "🇩🇪 Rysum (Ostfriesland)"
       ],
-      "bio": "Landgebruiker (boer) in het Oldambt, vermeld als vader van Trijntje Daniëls van Barenborg (geb. 1750, Finsterwolde).",
+      "bio": "Landgebruiker (boer) in het Oldambt, vermeld als vader van Trijntje Daniëls van Barenborg (geb. 1750, Finsterwolde). Volgens secundaire bronnen geboren op 8 mei 1720 in Rysum (Ostfriesland, Duitsland).",
       "facts": [
         "Leefde begin tot midden 18e eeuw in het rijke akkerbouwgebied rond Finsterwolde.",
-        "Draagt een klassieke dubbele familienaam met patroniem: Daniël Daniëls van Barenborg."
+        "Draagt een klassieke dubbele familienaam met patroniem: Daniël Daniëls van Barenborg.",
+        "Volgens secundaire bronnen geboren op 8 mei 1720 in Rysum (Ostfriesland, Duitsland) — nog een grensoverschrijdende familieband met Oost-Friesland."
       ],
       "parents": [],
       "sources": [
         {
           "label": "AlleGroningers — BS Overlijden Midwolda 1825, akte 37 (dochter)",
           "url": "https://www.openarchieven.nl/gra:fcc733dc-0af2-e616-7b52-9d955794a84e"
+        },
+        {
+          "label": "AlleGroningers — DTB Dopen Finsterwolde 1748-05-11 (zoon Daniël)",
+          "url": "https://www.openarchieven.nl/gra:3de702cc-ce65-a20d-c2b3-d808b62b6c3e"
+        },
+        {
+          "label": "AlleGroningers — DTB Dopen Finsterwolde 1750-10-04 (dochter Trijntje)",
+          "url": "https://www.openarchieven.nl/gra:ec7456e9-61f7-abf4-35db-d6d792aeecc3"
         }
       ]
     },
@@ -3384,8 +3506,8 @@
       "branch": "wijngaard-zierts",
       "generation": 10,
       "confirmed": true,
-      "born": null,
-      "birthplace": "Finsterwolde (regio)",
+      "born": "gedoopt 30 maart 1721",
+      "birthplace": "Finsterwolde",
       "died": null,
       "deathplace": null,
       "occupation": null,
@@ -3395,13 +3517,29 @@
       "bio": "Echtgenote van landgebruiker Daniël Daniëls van Barenborg; moeder van Trijntje (geb. 1750).",
       "facts": [
         "Vermeld op de overlijdensakte van dochter Trijntje in Oostwold (1825).",
-        "De naam 'Wegmans' duikt in het 18e-eeuwse Oldambt op onder boeren- en handelsfamilies."
+        "De naam 'Wegmans' duikt in het 18e-eeuwse Oldambt op onder boeren- en handelsfamilies.",
+        "Haar doop op 30 maart 1721 in Finsterwolde bevestigt haar ouders: Jan Geerts (Stuut) en Trijntje Berends (Wegman)."
       ],
-      "parents": [],
+      "parents": [
+        "jan_geerts_stuut",
+        "trijntje_berends_wegman"
+      ],
       "sources": [
         {
           "label": "AlleGroningers — BS Overlijden Midwolda 1825, akte 37 (dochter)",
           "url": "https://www.openarchieven.nl/gra:fcc733dc-0af2-e616-7b52-9d955794a84e"
+        },
+        {
+          "label": "AlleGroningers — DTB Dopen Finsterwolde 1721-03-30",
+          "url": "https://www.openarchieven.nl/gra:10baaff5-d725-e2f4-1152-0b7dc0981e5d"
+        },
+        {
+          "label": "AlleGroningers — DTB Dopen Finsterwolde 1748-05-11 (zoon Daniël)",
+          "url": "https://www.openarchieven.nl/gra:3de702cc-ce65-a20d-c2b3-d808b62b6c3e"
+        },
+        {
+          "label": "AlleGroningers — DTB Dopen Finsterwolde 1750-10-04 (dochter Trijntje)",
+          "url": "https://www.openarchieven.nl/gra:ec7456e9-61f7-abf4-35db-d6d792aeecc3"
         }
       ]
     },
@@ -3488,9 +3626,13 @@
       "bio": "Stamvader van de 18e-eeuwse Boekholt-lijn in Winschoten; in 1730 wordt een begraafpost voor hem vermeld in het kerkboek van Winschoten.",
       "facts": [
         "Geboren tijdens de Gouden Eeuw (eind 17e eeuw) in het Oldambt.",
-        "Echtgenoot van Frouke Ubbes, die in 1747 nog als getuige optrad op het huwelijkscontract van hun zoon Ubbo."
+        "Echtgenoot van Frouke Ubbes, die in 1747 nog als getuige optrad op het huwelijkscontract van hun zoon Ubbo.",
+        "Gedoopt op 1 juli 1694 in Scheemda als zoon van Jacob Wilkes en Antie Jacobs Boeckholt — zo kwam de familienaam Boekholt in onze stamboom!"
       ],
-      "parents": [],
+      "parents": [
+        "jacob_wilkes",
+        "antie_jacobs_boeckholt"
+      ],
       "sources": [
         {
           "label": "AlleGroningers — DTB Begraven Winschoten 1730",
@@ -3499,6 +3641,22 @@
         {
           "label": "AlleGroningers — Huwelijkscontract Winschoten 1747-01-27 (zoon)",
           "url": "https://www.openarchieven.nl/gra:b96fead2-4c04-0d8d-47ed-90343aa3ed33"
+        },
+        {
+          "label": "AlleGroningers — DTB Dopen Scheemda 1694-07-01",
+          "url": "https://www.openarchieven.nl/gra:b47dcc74-677c-9b18-7228-ce44ca6866e6"
+        },
+        {
+          "label": "AlleGroningers — DTB Trouwen Winschoten 1722-01-25",
+          "url": "https://www.openarchieven.nl/gra:b44a3f6e-c51b-1841-bf5d-cba588f1d225"
+        },
+        {
+          "label": "AlleGroningers — Huwelijkscontract Scheemda 1723-03-18",
+          "url": "https://www.openarchieven.nl/gra:f0ad78cf-6c83-3ef0-e3ff-bec219235641"
+        },
+        {
+          "label": "AlleGroningers — Huwelijkscontract Winschoten 1725-11-14",
+          "url": "https://www.openarchieven.nl/gra:484d9206-548b-50d5-ba8b-32912830784d"
         }
       ]
     },
@@ -3607,7 +3765,7 @@
       "birthplace": "Groningen (regio)",
       "died": "vóór 1726 (secundaire bron)",
       "deathplace": "Scheemda / Eexta",
-      "occupation": "Brouwer & ouderling (secundaire bron)",
+      "occupation": "Bierbrouwer te Scheemda / Eexta",
       "badges": [
         "📜 1681",
         "⛪ Ouderling",
@@ -3616,9 +3774,13 @@
       "bio": "Oudst primair gedateerd huwelijk in onze hele stamboom! Trouwde op 21 december 1681 in de stad Groningen met Petronella Kist en doopte kinderen in Eexta (1690–1696).",
       "facts": [
         "Gedoopt/gehuwd in de volle Gouden Eeuw — nog tijdens het stadhouderschap van Willem III!",
-        "In Groningse kerkelijke bronnen vermeld als ouderling te Scheemda en betrokken bij een brouwerij nabij Eexta/Zuidbroek."
+        "In Groningse kerkelijke bronnen vermeld als ouderling te Scheemda en betrokken bij een brouwerij nabij Eexta/Zuidbroek.",
+        "Trad in 1690, 1703, 1704 en 1713 in Scheemda op als getuige bij huwelijkscontracten — bewijs voor zijn aanzien in het dorp."
       ],
-      "parents": [],
+      "parents": [
+        "ds_johannes_meijer",
+        "sara_emmen"
+      ],
       "sources": [
         {
           "label": "AlleGroningers — DTB Trouwen Groningen 1681-12-21",
@@ -3627,6 +3789,14 @@
         {
           "label": "AlleGroningers — DTB Dopen Eexta 1690, 1693 & 1696",
           "url": "https://www.openarchieven.nl/gra:7b62242e-3c2e-807b-f800-a1474358e9de"
+        },
+        {
+          "label": "AlleGroningers — Huwelijkscontract Scheemda 1725-10-06 (dochter Sara Meijer & Jan Gosens)",
+          "url": "https://www.openarchieven.nl/gra:b6e0eb2f-8dba-2c70-05bb-fa2b8b7790fd"
+        },
+        {
+          "label": "AlleGroningers — Huwelijkscontract Scheemda 1690-05-03 (getuige)",
+          "url": "https://www.openarchieven.nl/gra:0fda669f-ce6a-cdde-0dc7-44beb0f8ef62"
         }
       ]
     },
@@ -3680,7 +3850,8 @@
       "bio": "Vader van Wilte Jans Heijdema (ged. 1736, Scharmer) en minstens drie andere kinderen (1738–1742) uit zijn huwelijk met Ida Thomas.",
       "facts": [
         "Volgens het Groninger geslachtenoverzicht van Redmer Alma was zijn vader Wilte Pieters schoolmeester in Scharmer (nog niet primair gedoopt/gekoppeld in OpenArchieven).",
-        "De schrijfwijze 'Heijdema' (met lange ij) werd in de 19e eeuw vereenvoudigd tot 'Heidema'."
+        "De schrijfwijze 'Heijdema' (met lange ij) werd in de 19e eeuw vereenvoudigd tot 'Heidema'.",
+        "Trouwde op 8 mei 1735 in Scharmer met Ida Thomas."
       ],
       "parents": [],
       "sources": [
@@ -3691,6 +3862,10 @@
         {
           "label": "AlleGroningers — DTB Dopen Scharmer 1738-07-01 (dochter Geertjen)",
           "url": "https://www.openarchieven.nl/gra:3e2c174e-6601-00bb-6506-5b8c33167bea"
+        },
+        {
+          "label": "AlleGroningers — DTB Trouwen Scharmer 1735-05-08",
+          "url": "https://www.openarchieven.nl/gra:5788f6c6-fbf0-72ab-dbcb-517934f60f23"
         }
       ]
     },
@@ -3726,6 +3901,10 @@
         {
           "label": "AlleGroningers — DTB Trouwen Hoogezand 1706-04-25 (ouders)",
           "url": "https://www.openarchieven.nl/gra:5ae0b7c3-78c9-5e74-3e88-fe7cd54171fd"
+        },
+        {
+          "label": "AlleGroningers — DTB Trouwen Scharmer 1735-05-08",
+          "url": "https://www.openarchieven.nl/gra:5788f6c6-fbf0-72ab-dbcb-517934f60f23"
         }
       ]
     },
@@ -3841,9 +4020,13 @@
       "bio": "Geboren net over de grens in Bunde (Ostfriesland, Duitsland) als dochter van bakker Evert Jans Batteram en Wilhelmina Katharina van Uffelen. Trouwde in 1843 in Vlagtwedde.",
       "facts": [
         "De derde zelfstandige Duitse herkomstlijn in onze kwartierstaat (na Hannover/Emsland en Brandenburg)!",
-        "Bunde ligt vlak over de grens bij Nieuweschans — veel Ostfriese gezinnen trouwden in Oost-Groningen."
+        "Bunde ligt vlak over de grens bij Nieuweschans — veel Ostfriese gezinnen trouwden in Oost-Groningen.",
+        "Haar moeder Wilmina Catrina van Uffel stamde uit Paterswolde/Eelde (Drenthe) en trouwde in 1810 in Groningen met bakker Evert Jans Batteram uit Bunde."
       ],
-      "parents": [],
+      "parents": [
+        "evert_jans_batteram",
+        "wilhelmina_katharina_van_uffel"
+      ],
       "sources": [
         {
           "label": "AlleGroningers — BS Huwelijk Vlagtwedde 1843, akte 11",
@@ -3969,6 +4152,2137 @@
           "url": "https://www.openarchieven.nl/gra:72e76f1f-0135-e3ab-2a67-66587501f0cf"
         }
       ]
+    },
+    {
+      "id": "jacob_wilkes",
+      "name": "Jacob Wilkes",
+      "branch": "wijngaard-zierts",
+      "generation": 12,
+      "confirmed": true,
+      "born": "ca. 1665 (secundaire bron)",
+      "birthplace": "Scheemda (regio)",
+      "died": null,
+      "deathplace": "Winschoten (regio)",
+      "occupation": null,
+      "badges": [
+        "📜 Huwelijkscontract 1693"
+      ],
+      "bio": "Vader van Jacob Meints (gedoopt 1694, Scheemda). Sloot op 31 maart 1693 in Scheemda zijn huwelijkscontract met Antie Jacobs Boeckholt en trad in 1725 nog op als familielid in Winschoten.",
+      "facts": [
+        "Zijn huwelijkscontract van 31 maart 1693 in Scheemda vormt de sleutel tussen de families Wilkes en Boekholt.",
+        "Staat in het huwelijkscontract van 14 november 1725 in Winschoten opnieuw vermeld aan de zijde van de bruid, samen met zoon Jacob Meijnts en Frouke Ubbes."
+      ],
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleGroningers — Huwelijkscontract Scheemda 1693-03-31",
+          "url": "https://www.openarchieven.nl/gra:f6044c7c-dd15-9475-0286-f65ad7755a78"
+        },
+        {
+          "label": "AlleGroningers — DTB Dopen Scheemda 1694-07-01 (zoon Jacob)",
+          "url": "https://www.openarchieven.nl/gra:b47dcc74-677c-9b18-7228-ce44ca6866e6"
+        },
+        {
+          "label": "AlleGroningers — Huwelijkscontract Winschoten 1725-11-14",
+          "url": "https://www.openarchieven.nl/gra:484d9206-548b-50d5-ba8b-32912830784d"
+        }
+      ]
+    },
+    {
+      "id": "antie_jacobs_boeckholt",
+      "name": "Antie Jacobs Boeckholt",
+      "branch": "wijngaard-zierts",
+      "generation": 12,
+      "confirmed": true,
+      "born": "ca. 1668 (secundaire bron)",
+      "birthplace": "Scheemda (regio)",
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "badges": [
+        "📜 Stammoeder Boekholt"
+      ],
+      "bio": "Moeder van Jacob Meints en stammoeder van de familienaam Boekholt (Boeckholt) in onze stamboom! Zij trouwde in 1693 met Jacob Wilkes en staat ook genoemd in het huwelijkscontract van haar zus Hemke Jacobs Boekholt (1694).",
+      "facts": [
+        "Dankzij haar achternaam 'Boeckholt' weten we nu waarom nakomelingen van Jacob Wilkes en Jacob Meints later de familienaam Boekholt/Boekhout gingen dragen.",
+        "Vermeld op zowel haar eigen huwelijkscontract (31 maart 1693) als dat van haar zus Hemke Jacobs Boekholt (29 december 1694) in Scheemda."
+      ],
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleGroningers — Huwelijkscontract Scheemda 1693-03-31",
+          "url": "https://www.openarchieven.nl/gra:f6044c7c-dd15-9475-0286-f65ad7755a78"
+        },
+        {
+          "label": "AlleGroningers — Huwelijkscontract Scheemda 1694-12-29 (zus Hemke)",
+          "url": "https://www.openarchieven.nl/gra:6a966907-334d-00b0-ac21-99d4796c0e58"
+        }
+      ]
+    },
+    {
+      "id": "jan_geerts_stuut",
+      "name": "Jan Geerts Stuut",
+      "branch": "wijngaard-zierts",
+      "generation": 11,
+      "confirmed": true,
+      "born": "ca. 1690 (secundaire bron)",
+      "birthplace": "Finsterwolde",
+      "died": "ca. 1762 (secundaire bron)",
+      "deathplace": "Finsterwolde",
+      "occupation": "Landgebruiker & substituut-wedman",
+      "badges": [
+        "⚖️ Substituut-wedman"
+      ],
+      "bio": "Vader van Antje Jans Wegman (gedoopt 30 maart 1721, Finsterwolde). Volgens regionale bronnen was hij landgebruiker en substituut-wedman (een lokale rechterlijke/bestuurlijke functionaris) in Finsterwolde.",
+      "facts": [
+        "Als 'substituut-wedman' trad hij op als plaatsvervangend gerechtsbode of lokale rechtsfunctionaris in het Oldambt.",
+        "In de doopinschrijving van zijn dochter Antje (1721) staat hij vermeld onder zijn patroniem 'Jan Geerts'."
+      ],
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleGroningers — DTB Dopen Finsterwolde 1721-03-30 (dochter Antje)",
+          "url": "https://www.openarchieven.nl/gra:10baaff5-d725-e2f4-1152-0b7dc0981e5d"
+        }
+      ]
+    },
+    {
+      "id": "trijntje_berends_wegman",
+      "name": "Trijntje Berends Wegman",
+      "branch": "wijngaard-zierts",
+      "generation": 11,
+      "confirmed": true,
+      "born": "ca. 1695 (secundaire bron)",
+      "birthplace": "Heede, Emsland (Duitsland)",
+      "died": null,
+      "deathplace": "Finsterwolde",
+      "occupation": null,
+      "badges": [
+        "🇩🇪 Heede (Emsland)"
+      ],
+      "bio": "Moeder van Antje Jans Wegman (gedoopt 1721, Finsterwolde) en echtgenote van Jan Geerts Stuut. Volgens regionale genealogieën geboren in Heede (Emsland, Duitsland), net over de grens bij Bellingwolde.",
+      "facts": [
+        "Haar dochter Antje nam de moederlijke achternaam 'Wegman(s)' mee in het huwelijk met Daniël Daniëls van Barenborg.",
+        "Weer een grensoverschrijdende familieband met het Emsland — naast Meppen, Twist en Werlte!"
+      ],
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleGroningers — DTB Dopen Finsterwolde 1721-03-30 (dochter Antje)",
+          "url": "https://www.openarchieven.nl/gra:10baaff5-d725-e2f4-1152-0b7dc0981e5d"
+        }
+      ]
+    },
+    {
+      "id": "evert_jans_batteram",
+      "name": "Evert Jans Batteram",
+      "branch": "wams-post",
+      "generation": 8,
+      "confirmed": true,
+      "born": "ca. 1785 (secundaire bron)",
+      "birthplace": "Bunde (Ostfriesland, Duitsland)",
+      "died": "vóór 1853",
+      "deathplace": "Bunde (Ostfriesland, Duitsland)",
+      "occupation": "Bakker te Bunde",
+      "badges": [
+        "🇩🇪 Bunde (Ostfriesland)",
+        "🥖 Bakker"
+      ],
+      "bio": "Bakker in het Oost-Friese Bunde. Trouwde op 10 november 1810 in Groningen met Wilmina Catrina van Uffel (afkomstig uit Paterswolde/Eelde). Vader van Margaretha Friderika Batteram.",
+      "facts": [
+        "In de Groningse DTB-trouwakte van 1810 is zijn naam fonetisch geschreven als 'Evert Jans Batterkam'.",
+        "Na zijn huwelijk in Groningen vestigde het echtpaar zich in Bunde (Oost-Friesland), waar hij als bakker werkte."
+      ],
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleGroningers — DTB Trouwen Groningen 1810-11-10",
+          "url": "https://www.openarchieven.nl/gra:485508f8-153a-ed2d-9d74-258f4fd659e1"
+        },
+        {
+          "label": "AlleGroningers — BS Huwelijk Vlagtwedde 1843-06-01 (dochter)",
+          "url": "https://www.openarchieven.nl/gra:9fcf750a-427c-880f-92c5-fd516f8286f8"
+        }
+      ]
+    },
+    {
+      "id": "wilhelmina_katharina_van_uffel",
+      "name": "Wilhelmina Katharina van Uffel",
+      "branch": "wams-post",
+      "generation": 8,
+      "confirmed": true,
+      "born": "gedoopt 30 april 1786",
+      "birthplace": "Paterswolde (Eelde)",
+      "died": null,
+      "deathplace": "Bunde (Ostfriesland, Duitsland)",
+      "occupation": null,
+      "badges": [
+        "📍 Eelde / Drenthe"
+      ],
+      "bio": "Dochter van Christoffer van Uffel en Roelfien Willems Biemold. Gedoopt op 30 april 1786 in Eelde (geboren in Paterswolde). Trouwde op 10 november 1810 in Groningen met bakker Evert Jans Batteram en verhuisde naar Bunde in Ostfriesland.",
+      "facts": [
+        "Zij slaat een directe brug van de Groningse Wams-tak naar eeuwenoude Drentse families in Eelde en Paterswolde.",
+        "In de DTB-trouwakte van 1810 staat zij als 'Wilmina Catrina van Uffel'; in de huwelijksakte van haar dochter (1843) als 'Wilhelmina Katharina van Uffelen'."
+      ],
+      "parents": [
+        "christoffer_van_uffel",
+        "roelfien_willems_biemold"
+      ],
+      "sources": [
+        {
+          "label": "Drents Archief — DTB Dopen Eelde 1786-04-30",
+          "url": "https://www.openarchieven.nl/dar:77e15132-9fdb-4294-8a2d-5120e1cc42e3"
+        },
+        {
+          "label": "AlleGroningers — DTB Trouwen Groningen 1810-11-10",
+          "url": "https://www.openarchieven.nl/gra:485508f8-153a-ed2d-9d74-258f4fd659e1"
+        }
+      ]
+    },
+    {
+      "id": "christoffer_van_uffel",
+      "name": "Christoffer van Uffel",
+      "branch": "wams-post",
+      "generation": 9,
+      "confirmed": true,
+      "born": "ca. 1755 (secundaire bron)",
+      "birthplace": "Drenthe (regio)",
+      "died": "ca. 1802 (secundaire bron)",
+      "deathplace": null,
+      "occupation": null,
+      "badges": [
+        "📍 Eelde / Drenthe"
+      ],
+      "bio": "Vader van Wilhelmina Katharina van Uffel. Trouwde in Eelde met Roelfien Willems Biemold (echtpaar woonde in Paterswolde/Eelde).",
+      "facts": [
+        "De naam 'van Uffel' komt ook voor als 'van Uffelte' — mogelijk verwijzend naar het Drentse dorp Uffelte.",
+        "Samen met Roelfien Willems liet hij in Eelde kinderen dopen in 1784 (Gerrit), 1786 (Wilmina Catrina) en 1788."
+      ],
+      "parents": [],
+      "sources": [
+        {
+          "label": "Drents Archief — DTB Trouwen Eelde",
+          "url": "https://www.openarchieven.nl/dar:87c00281-2cee-46ab-b60a-a862bee5cf02"
+        },
+        {
+          "label": "Drents Archief — DTB Dopen Eelde 1786-04-30 (dochter)",
+          "url": "https://www.openarchieven.nl/dar:77e15132-9fdb-4294-8a2d-5120e1cc42e3"
+        }
+      ]
+    },
+    {
+      "id": "roelfien_willems_biemold",
+      "name": "Roelfien Willems Biemold",
+      "branch": "wams-post",
+      "generation": 9,
+      "confirmed": true,
+      "born": "gedoopt 30 maart 1755",
+      "birthplace": "Paterswolde (Eelde)",
+      "died": "1798 (secundaire bron)",
+      "deathplace": "Eelde (regio)",
+      "occupation": null,
+      "badges": [
+        "📍 Eelde / Drenthe"
+      ],
+      "bio": "Dochter van Willem Berends Biemold (Bijmhold) en Trijntje Jans. Gedoopt op 30 maart 1755 in Eelde als 'Roelefje Willems' en gehuwd met Christoffer van Uffel.",
+      "facts": [
+        "Brengt de bekende oude Drentse familienaam 'Biemold' (vroeger gespeld als Bijmhold / Bymholt) onze stamboom binnen.",
+        "Bij haar doop in 1755 staat Paterswolde als geboorteplaats genoteerd."
+      ],
+      "parents": [
+        "willem_berends_biemold",
+        "trijntje_jans_eelde"
+      ],
+      "sources": [
+        {
+          "label": "Drents Archief — DTB Dopen Eelde 1755-03-30",
+          "url": "https://www.openarchieven.nl/dar:88e45cfb-db00-f70f-fb81-4ea87adb9171"
+        },
+        {
+          "label": "Drents Archief — DTB Trouwen Eelde",
+          "url": "https://www.openarchieven.nl/dar:87c00281-2cee-46ab-b60a-a862bee5cf02"
+        }
+      ]
+    },
+    {
+      "id": "willem_berends_biemold",
+      "name": "Willem Berends Biemold (Bijmhold)",
+      "branch": "wams-post",
+      "generation": 10,
+      "confirmed": true,
+      "born": "ca. 1725 (secundaire bron)",
+      "birthplace": "Eelde / Paterswolde",
+      "died": null,
+      "deathplace": "Eelde (regio)",
+      "occupation": null,
+      "badges": [
+        "📜 18e eeuw",
+        "📍 Eelde / Drenthe"
+      ],
+      "bio": "Vader van Roelfien Willems Biemold (1755). Trouwde in Eelde met Trijntje Jansen / Jans (volgens regionale Drentse bronnen op 23 april 1752).",
+      "facts": [
+        "In de doopakte van dochter Roelefje (1755) staat zijn naam als 'Willem Bijmhold', een vroege spelling van Biemold.",
+        "De familie Biemold vormt in Noord-Drenthe (Eelde, Paterswolde en Peize) een zeer wijdvertakt geslacht."
+      ],
+      "parents": [],
+      "sources": [
+        {
+          "label": "Drents Archief — DTB Trouwen Eelde",
+          "url": "https://www.openarchieven.nl/dar:2010ee39-9c0d-47f7-af0e-b2429e266810"
+        },
+        {
+          "label": "Drents Archief — DTB Dopen Eelde 1755-03-30 (dochter)",
+          "url": "https://www.openarchieven.nl/dar:88e45cfb-db00-f70f-fb81-4ea87adb9171"
+        }
+      ]
+    },
+    {
+      "id": "trijntje_jans_eelde",
+      "name": "Trijntje Jans (echtg. Willem Biemold)",
+      "branch": "wams-post",
+      "generation": 10,
+      "confirmed": true,
+      "born": "ca. 1728 (secundaire bron)",
+      "birthplace": "Eelde (regio)",
+      "died": null,
+      "deathplace": "Eelde (regio)",
+      "occupation": null,
+      "badges": [
+        "📜 18e eeuw",
+        "📍 Eelde / Drenthe"
+      ],
+      "bio": "Echtgenote van Willem Berends Biemold (Bijmhold) en moeder van Roelfien Willems Biemold (gedoopt 1755, Paterswolde/Eelde).",
+      "facts": [
+        "In het DTB-trouwboek van Eelde staat zij vermeld als 'Trijntje Jansen' en in het doopboek (1755) als 'Trijntje Jans'.",
+        "Met haar bereiken we via de Wams-tak generatie 10 in Noord-Drenthe."
+      ],
+      "parents": [],
+      "sources": [
+        {
+          "label": "Drents Archief — DTB Trouwen Eelde",
+          "url": "https://www.openarchieven.nl/dar:2010ee39-9c0d-47f7-af0e-b2429e266810"
+        },
+        {
+          "label": "Drents Archief — DTB Dopen Eelde 1755-03-30 (dochter)",
+          "url": "https://www.openarchieven.nl/dar:88e45cfb-db00-f70f-fb81-4ea87adb9171"
+        }
+      ]
+    },
+    {
+      "id": "ds_johannes_meijer",
+      "name": "Ds. Johannes Meijer",
+      "branch": "wijngaard-zierts",
+      "generation": 13,
+      "confirmed": true,
+      "born": "ca. 1609 (historische monografie)",
+      "birthplace": "Werlte (Emsland, Duitsland) / Ter Apel",
+      "died": "3 oktober 1677",
+      "deathplace": "Ter Apel",
+      "occupation": "3e hervormde predikant & econoom van Klooster Ter Apel en Sellingen (1638–1677)",
+      "badges": [
+        "⛪ Predikant Ter Apel",
+        "📚 Historische monografie"
+      ],
+      "bio": "Volgens historische monografieën over Klooster Ter Apel en Westerwolde was ds. Johannes Meijer bijna veertig jaar lang (1638–1677) predikant en beheerder ('econoom') van het voormalige klooster Ter Apel en Sellingen. Hij volgde zijn vader ds. Hermannus Meier op en trouwde met Sara Emmen.",
+      "facts": [
+        "Hij diende bijna 40 jaar lang (1638–1677) op een van de meest historische plekken van Groningen: Klooster Ter Apel (historische monografie).",
+        "De vader-op-zoon aansluiting naar Evert/Everhardus Meijer in Scheemda/Eexta berust op regionale historische literatuur; in OpenArchieven ontbreken de 17e-eeuwse Ter Apeler doopboeken."
+      ],
+      "parents": [
+        "ds_hermannus_meier",
+        "hesychia_dresmann"
+      ],
+      "sources": [
+        {
+          "label": "Historische monografie — Emsländische Landschaft / Ter Apel predikantenreeks (secundaire bron)"
+        },
+        {
+          "label": "Veenkoloniale Genealogieën / Terra Westerwolda — familie Meijer te Ter Apel (secundaire bron)"
+        }
+      ]
+    },
+    {
+      "id": "sara_emmen",
+      "name": "Sara Emmen",
+      "branch": "wijngaard-zierts",
+      "generation": 13,
+      "confirmed": true,
+      "born": "13 mei 1622 (historische monografie)",
+      "birthplace": "Emmen",
+      "died": "20 juli 1657",
+      "deathplace": "Ter Apel",
+      "occupation": null,
+      "badges": [
+        "📚 Historische monografie"
+      ],
+      "bio": "Dochter van Everhard Warners Emmen (schulte van Emmen, Odoorn en Roswinkel) en Margaretha Coerts Lepel. Trouwde rond 1645 met ds. Johannes Meijer en woonde op het kloosterterrein van Ter Apel, waar zij op 35-jarige leeftijd overleed (historische monografie).",
+      "facts": [
+        "Geboren in een prominente Drentse bestuurdersfamilie: haar vader en broers waren generaties lang schulte van Emmen (historische monografie).",
+        "Overleed op slechts 35-jarige leeftijd in Klooster Ter Apel (20 juli 1657)."
+      ],
+      "parents": [
+        "everhard_warners_emmen",
+        "margaretha_coerts_lepel"
+      ],
+      "sources": [
+        {
+          "label": "Historische monografie — Genealogie Emmen / Schulten van Emmen (secundaire bron)"
+        },
+        {
+          "label": "Veenkoloniale Genealogieën / Terra Westerwolda (secundaire bron)"
+        }
+      ]
+    },
+    {
+      "id": "ds_hermannus_meier",
+      "name": "Ds. Hermannus Meier",
+      "branch": "wijngaard-zierts",
+      "generation": 14,
+      "confirmed": true,
+      "born": "ca. 1563 (historische monografie)",
+      "birthplace": "Werlte (Emsland, Duitsland)",
+      "died": "8 mei 1637",
+      "deathplace": "Ter Apel",
+      "occupation": "Predikant te Werlte (1589–1614); predikant & administrator Klooster Ter Apel (1616–1637)",
+      "badges": [
+        "🇩🇪 Werlte (Emsland)",
+        "📚 Historische monografie"
+      ],
+      "bio": "Evangelisch-hervormde predikant te Werlte in het Emsland (1589–1614), behorend tot een oud predikantengeslacht op het Meierhof. In 1614 werd hij tijdens de Contrareformatie met geweld verdreven uit Werlte, vluchtte naar Groningen en werd administrator en predikant van Klooster Ter Apel (1616–1637). Overleed in 1637 tijdens een pestuitbraak (historische monografie).",
+      "facts": [
+        "Werd in 1614 tijdens de Contrareformatie vanuit het Sticht Corvey met geweld uit zijn parochie Werlte verdreven omdat hij hervormd bleef (historische monografie).",
+        "Overleed op 8 mei 1637 in Klooster Ter Apel, kort na zijn tweede vrouw Anna van Vullen, vermoedelijk aan de pest."
+      ],
+      "parents": [],
+      "sources": [
+        {
+          "label": "Historische monografie — Emsländische Landschaft / Florian Behse: Meierhof Werlte (secundaire bron)"
+        },
+        {
+          "label": "Historische monografie — Klooster Ter Apel predikantenreeks (secundaire bron)"
+        }
+      ]
+    },
+    {
+      "id": "hesychia_dresmann",
+      "name": "Hesychia Dresmann",
+      "branch": "wijngaard-zierts",
+      "generation": 14,
+      "confirmed": true,
+      "born": "ca. 1570 (historische monografie)",
+      "birthplace": "Werlte (Emsland, Duitsland)",
+      "died": "vóór 1615",
+      "deathplace": null,
+      "occupation": "1e echtgenote van ds. Hermannus Meier",
+      "badges": [
+        "🇩🇪 Werlte (Emsland)",
+        "📚 Historische monografie"
+      ],
+      "bio": "Eerste echtgenote van ds. Hermannus Meier in Werlte (Emsland) en volgens genealogische literatuur moeder van ds. Johannes Meijer (historische monografie).",
+      "facts": [
+        "Draagt de opmerkelijke klassieke voornaam 'Hesychia' — passend bij een humanistisch gevormde 16e-eeuwse predikantenfamilie.",
+        "Na haar overlijden hertrouwde Hermannus Meier in Ter Apel met Anna van Vullen, weduwe van de laatste prior Johannes Emmen."
+      ],
+      "parents": [],
+      "sources": [
+        {
+          "label": "Historische monografie — Veenkoloniale Genealogieën / Slaegtsbibliotek: Meijer & Dresmann (secundaire bron)"
+        }
+      ]
+    },
+    {
+      "id": "everhard_warners_emmen",
+      "name": "Everhard Warners Emmen (Mullingha)",
+      "branch": "wijngaard-zierts",
+      "generation": 14,
+      "confirmed": true,
+      "born": "ca. 1594 (historische monografie)",
+      "birthplace": "Emmen",
+      "died": "2 april 1654",
+      "deathplace": "Emmen",
+      "occupation": "Schulte (schout) van Emmen, Odoorn en Roswinkel (1625–1653)",
+      "badges": [
+        "⚖️ Schulte van Emmen",
+        "📚 Historische monografie"
+      ],
+      "bio": "Invloedrijk Drents bestuurder en stamvader van vijf generaties schulten in Emmen. Van 1625 tot 1653 was hij schulte (schout) van Emmen, Odoorn en Roswinkel; eerder was hij schatbeurder van Emmen (historische monografie).",
+      "facts": [
+        "Legde de basis voor een echte bestuurdersdynastie: maar liefst vijf generaties lang leverde de familie Emmen de schulte van Emmen, Odoorn en Roswinkel.",
+        "Trouwde op 3 oktober 1614 in Borger met Margaretha Coerts Lepel; samen kregen zij een groot gezin van ca. 12 à 13 kinderen (historische monografie)."
+      ],
+      "parents": [
+        "warner_evers_mullingha"
+      ],
+      "sources": [
+        {
+          "label": "Historische monografie — Wikipedia NL: Geslacht Emmen / Schulten van Emmen (secundaire bron)"
+        },
+        {
+          "label": "Historische monografie — Historische Vereniging Zuidoost-Drenthe (HVZOD) (secundaire bron)"
+        }
+      ]
+    },
+    {
+      "id": "margaretha_coerts_lepel",
+      "name": "Margaretha Coerts Lepel",
+      "branch": "wijngaard-zierts",
+      "generation": 14,
+      "confirmed": true,
+      "born": "ca. 1592 (historische monografie)",
+      "birthplace": "Borger",
+      "died": "16 november 1652",
+      "deathplace": "Emmen",
+      "occupation": null,
+      "badges": [
+        "📚 Historische monografie"
+      ],
+      "bio": "Dochter van bierbrouwer en landdagscomparant Coert Johans Lepel en Elsje Jans Hardenbergh. Trouwde op 3 oktober 1614 in Borger met Everhard Warners Emmen, schulte van Emmen (historische monografie).",
+      "facts": [
+        "Haar broer Johan Coerts Lepel was van 1630 tot 1653 schulte van Zweeloo — beide takken behoorden tot de bestuurlijke elite van Drenthe.",
+        "Overleed op 16 november 1652 in Emmen (historische monografie)."
+      ],
+      "parents": [
+        "coert_johans_lepel",
+        "elsje_jans_hardenbergh"
+      ],
+      "sources": [
+        {
+          "label": "Historische monografie — Stamboom Tienkamp: familie Lepel (secundaire bron)"
+        },
+        {
+          "label": "Historische monografie — Genealogie Emmen (secundaire bron)"
+        }
+      ]
+    },
+    {
+      "id": "warner_evers_mullingha",
+      "name": "Warner Evers (Mullingha)",
+      "branch": "wijngaard-zierts",
+      "generation": 15,
+      "confirmed": true,
+      "born": "ca. 1570 (historische monografie)",
+      "birthplace": "Emmen",
+      "died": "vóór september 1616",
+      "deathplace": "Emmen",
+      "occupation": "Eigenerfde landbouwer & lid van de Etstoel van Drenthe (Zuidenveld, 1596/1598)",
+      "badges": [
+        "⚖️ Etstoel Drenthe",
+        "📚 Historische monografie"
+      ],
+      "bio": "Eigenerfde boer te Emmen en lid van de Etstoel van Drenthe (het hoogste Drentse rechtscollege) namens het dingspel Zuidenveld, vermeld in 1596 en 1598 (historische monografie).",
+      "facts": [
+        "Als lid van de Etstoel sprak hij recht namens het dingspel Zuidenveld — een hoog aanzien in het 16e-eeuwse Drenthe.",
+        "Zijn zoon Everhard nam later de naam 'Emmen' aan, terwijl Warner zelf nog 'Mullingha' en het patroniem 'Evers' voerde."
+      ],
+      "parents": [],
+      "sources": [
+        {
+          "label": "Historische monografie — Wikipedia NL: Geslacht Emmen / Etstoel Zuidenveld (secundaire bron)"
+        }
+      ]
+    },
+    {
+      "id": "coert_johans_lepel",
+      "name": "Coert Johans Lepel",
+      "branch": "wijngaard-zierts",
+      "generation": 15,
+      "confirmed": true,
+      "born": "1556 (historische monografie)",
+      "birthplace": "Borger",
+      "died": "15 januari 1604",
+      "deathplace": "Borger",
+      "occupation": "Bierbrouwer te Groningen & landdagscomparant van Drenthe (1598)",
+      "badges": [
+        "🏛️ 16e eeuw",
+        "📚 Historische monografie"
+      ],
+      "bio": "Bierbrouwer te Groningen en landdagscomparant (vertegenwoordiger op de Drentse landdag, vermeld in november 1598 voor Zuidenveld). Begrond te Borger op 5 februari 1604 (historische monografie).",
+      "facts": [
+        "Verbond de stad Groningen (als brouwer) met het Drentse bestuur (als landdagscomparant in 1598).",
+        "Geboren in 1556 tijdens de regering van Filips II — ruim vóór het begin van de Tachtigjarige Oorlog (historische monografie)."
+      ],
+      "parents": [
+        "johan_hinricksz_lepel",
+        "sara_le_conte"
+      ],
+      "sources": [
+        {
+          "label": "Historische monografie — Stamboom Tienkamp: Coert Johans Lepel (secundaire bron)"
+        }
+      ]
+    },
+    {
+      "id": "elsje_jans_hardenbergh",
+      "name": "Elsje Jans Hardenbergh",
+      "branch": "wijngaard-zierts",
+      "generation": 15,
+      "confirmed": true,
+      "born": "ca. 1550 (historische monografie)",
+      "birthplace": "Drenthe",
+      "died": "na 1595",
+      "deathplace": null,
+      "occupation": null,
+      "badges": [
+        "🏛️ 16e eeuw",
+        "📚 Historische monografie"
+      ],
+      "bio": "Echtgenote van Coert Johans Lepel (gehuwd ca. 1580, Zweeloo) en moeder van Margaretha Coerts Lepel en Johan Coerts Lepel (later schulte van Zweeloo) (historische monografie).",
+      "facts": [
+        "Leefde tijdens de Tachtigjarige Oorlog in de omgeving van Zweeloo en Borger (historische monografie).",
+        "Haar achternaam 'Hardenbergh' verwijst mogelijk naar herkomst uit de Overijsselse grensstreek."
+      ],
+      "parents": [],
+      "sources": [
+        {
+          "label": "Historische monografie — Stamboom Tienkamp: Elsje Jans Hardenbergh (secundaire bron)"
+        }
+      ]
+    },
+    {
+      "id": "johan_hinricksz_lepel",
+      "name": "Johan Hinricksz Lepel",
+      "branch": "wijngaard-zierts",
+      "generation": 16,
+      "confirmed": true,
+      "born": "ca. 1520 (historische monografie)",
+      "birthplace": "Groningen / Drenthe",
+      "died": "2 juni 1561",
+      "deathplace": null,
+      "occupation": "Burger van Groningen & leenman van het goed Peringe (1542 & 1556)",
+      "badges": [
+        "🏛️ 16e eeuw",
+        "📚 Historische monografie"
+      ],
+      "bio": "Oudst gedocumenteerde voorouder in deze historische monografielijn! Burger van Groningen en beleend met het leengoed Peringe in 1542 en opnieuw in september/oktober 1556. Trouwde rond 1555 in Borger met Sara le Conte (historische monografie).",
+      "facts": [
+        "Geboren rond 1520 — tijdens het begin van de regering van keizer Karel V! Het behalen van 'rond 1500' is nu bijna letterlijk gelukt.",
+        "Let op de herkomst: deze generaties 13–16 steunen op gepubliceerde historische monografieën en leenregisters; directe digitale scans op OpenArchieven bestaan voor deze vroege periode niet."
+      ],
+      "parents": [],
+      "sources": [
+        {
+          "label": "Historische monografie — Stamboom Tienkamp / Leenregisters Peringe 1542 & 1556 (secundaire bron)"
+        }
+      ]
+    },
+    {
+      "id": "sara_le_conte",
+      "name": "Sara le Conte",
+      "branch": "wijngaard-zierts",
+      "generation": 16,
+      "confirmed": true,
+      "born": "1531 (historische monografie)",
+      "birthplace": "Nederlanden",
+      "died": null,
+      "deathplace": null,
+      "occupation": "Dochter van Anthoine le Conte; m. ca. 1555 Borger",
+      "badges": [
+        "🏛️ 16e eeuw",
+        "📚 Historische monografie"
+      ],
+      "bio": "Dochter van Anthoine le Conte. Trouwde rond 1555 in Borger met de Groningse burger en leenman Johan Hinricksz Lepel en werd moeder van Coert Johans Lepel (1556) (historische monografie).",
+      "facts": [
+        "Haar Frans klinkende familienaam 'le Conte' duidt op Zuid-Nederlandse of Waalse wortels in het 16e-eeuwse Europa (historische monografie).",
+        "Samen met Johan Hinricksz Lepel vormt zij generatie 16 — onze alleroudste gedocumenteerde voorouderlijn (ca. 1520–1561)."
+      ],
+      "parents": [],
+      "sources": [
+        {
+          "label": "Historische monografie — Stamboom Tienkamp: Sara le Conte (secundaire bron)"
+        }
+      ]
+    },
+    {
+      "id": "meijert_wagemaker_1824",
+      "name": "Meijert Wagemaker",
+      "branch": "wams-post",
+      "generation": 7,
+      "confirmed": true,
+      "born": "ca. 1824",
+      "birthplace": "Wieringen",
+      "died": null,
+      "deathplace": null,
+      "occupation": "Arbeider (1854)",
+      "bio": "Zoon van Cornelis Wagemaker en Geertje de Jong. Trouwde in 1854 met Pietertje Kippenbroek. Hij was een volle neef van Gerbrig de Haan — hun kinderen trouwden met elkaar.",
+      "parents": [
+        "cornelis_wagemaker",
+        "geertje_de_jong"
+      ],
+      "sources": [
+        {
+          "label": "Noord-Hollands Archief — BS Huwelijk Wieringen 1854, akte 5",
+          "url": "https://www.openarchieven.nl/nha:3D53527B-4FA7-4642-914F-5771780AFF1B"
+        },
+        {
+          "label": "Noord-Hollands Archief — BS Huwelijk Wieringen 1877, akte 10",
+          "url": "https://www.openarchieven.nl/nha:73258602-FD0E-48B5-BB2B-3E9EACC6931B"
+        }
+      ],
+      "facts": [
+        "Trouwde op 19 maart 1854 op Wieringen, 30 jaar oud.",
+        "Zijn dochter Geertje trouwde in 1877 met Jan Kuijt, de zoon van zijn volle nicht Gerbrig de Haan."
+      ],
+      "badges": [
+        "💍 Neef-nichtlijn"
+      ]
+    },
+    {
+      "id": "pietertje_kippenbroek",
+      "name": "Pietertje Kippenbroek",
+      "branch": "wams-post",
+      "generation": 7,
+      "confirmed": true,
+      "born": "ca. 1828",
+      "birthplace": "Wieringen",
+      "died": "4 juni 1881",
+      "deathplace": "Wieringen",
+      "occupation": null,
+      "bio": "Dochter van Dirk Kippenbroek en Reintje (Reinouw) van Groningen; echtgenote van Meijert Wagemaker.",
+      "parents": [
+        "dirk_kippenbroek",
+        "reintje_van_groningen"
+      ],
+      "sources": [
+        {
+          "label": "Noord-Hollands Archief — BS Huwelijk Wieringen 1854, akte 5",
+          "url": "https://www.openarchieven.nl/nha:3D53527B-4FA7-4642-914F-5771780AFF1B"
+        },
+        {
+          "label": "Noord-Hollands Archief — BS Overlijden Wieringen 1881, akte 28",
+          "url": "https://www.openarchieven.nl/nha:E3C7ECF3-E41B-498D-82F7-48DF2620B7C4"
+        }
+      ],
+      "facts": [
+        "Trouwde op 19 maart 1854 op Wieringen met Meijert Wagemaker.",
+        "Overleed op 4 juni 1881 op Wieringen, 53 jaar oud."
+      ]
+    },
+    {
+      "id": "cornelis_wagemaker",
+      "name": "Cornelis Wagemaker",
+      "branch": "wams-post",
+      "generation": 8,
+      "confirmed": true,
+      "born": "ca. 1799",
+      "birthplace": "Wieringen",
+      "died": "17 juli 1891",
+      "deathplace": "Wieringen",
+      "occupation": "Landman",
+      "bio": "Zoon van Meijert Wagemaker en Gerbrig Kooij, en daarmee broer van Geertje Meijerts Wagemaker. Werd 92 jaar.",
+      "parents": [
+        "meijert_wagemaker_sr",
+        "gerbrig_kooij"
+      ],
+      "sources": [
+        {
+          "label": "Noord-Hollands Archief — BS Overlijden Wieringen 1891 (Cornelis Wagemaker, 92)",
+          "url": "https://www.openarchieven.nl/nha:3BE5FB6F-0BF6-4CF1-9FB4-DF73A9544348"
+        },
+        {
+          "label": "Noord-Hollands Archief — BS Huwelijk Wieringen 1854, akte 5",
+          "url": "https://www.openarchieven.nl/nha:3D53527B-4FA7-4642-914F-5771780AFF1B"
+        }
+      ],
+      "facts": [
+        "Werd 92 jaar oud (overleden 17 juli 1891 op Wieringen).",
+        "Broer van Geertje Meijerts Wagemaker, die met de Friese schipper Lammert de Haan trouwde."
+      ]
+    },
+    {
+      "id": "geertje_de_jong",
+      "name": "Geertje de Jong",
+      "branch": "wams-post",
+      "generation": 8,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "bio": "Echtgenote van Cornelis Wagemaker.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "Noord-Hollands Archief — BS Huwelijk Wieringen 1854, akte 5",
+          "url": "https://www.openarchieven.nl/nha:3D53527B-4FA7-4642-914F-5771780AFF1B"
+        }
+      ],
+      "facts": [
+        "Moeder van Meijert Wagemaker (geb. ca. 1824).",
+        "Wordt genoemd in de huwelijksakte van haar zoon (1854)."
+      ]
+    },
+    {
+      "id": "dirk_kippenbroek",
+      "name": "Dirk Kippenbroek",
+      "branch": "wams-post",
+      "generation": 8,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "bio": "Vader van Pietertje Kippenbroek.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "Noord-Hollands Archief — BS Huwelijk Wieringen 1854, akte 5",
+          "url": "https://www.openarchieven.nl/nha:3D53527B-4FA7-4642-914F-5771780AFF1B"
+        },
+        {
+          "label": "Noord-Hollands Archief — BS Overlijden Wieringen 1881, akte 28",
+          "url": "https://www.openarchieven.nl/nha:E3C7ECF3-E41B-498D-82F7-48DF2620B7C4"
+        }
+      ],
+      "facts": [
+        "Wordt genoemd in de huwelijksakte van zijn dochter (1854).",
+        "Wordt opnieuw genoemd in haar overlijdensakte (1881)."
+      ]
+    },
+    {
+      "id": "reintje_van_groningen",
+      "name": "Reintje (Reinouw) van Groningen a Stuling",
+      "branch": "wams-post",
+      "generation": 8,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "bio": "Moeder van Pietertje Kippenbroek.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "Noord-Hollands Archief — BS Huwelijk Wieringen 1854, akte 5",
+          "url": "https://www.openarchieven.nl/nha:3D53527B-4FA7-4642-914F-5771780AFF1B"
+        },
+        {
+          "label": "Noord-Hollands Archief — BS Overlijden Wieringen 1881, akte 28",
+          "url": "https://www.openarchieven.nl/nha:E3C7ECF3-E41B-498D-82F7-48DF2620B7C4"
+        }
+      ],
+      "facts": [
+        "In 1854 als Reinouw van Groningen a Stuling vermeld.",
+        "In 1881 als Reintje van Groningen vermeld."
+      ]
+    },
+    {
+      "id": "meijert_wagemaker_sr",
+      "name": "Meijert Wagemaker (senior)",
+      "branch": "wams-post",
+      "generation": 9,
+      "confirmed": true,
+      "born": null,
+      "birthplace": "Wieringen (regio)",
+      "died": null,
+      "deathplace": null,
+      "occupation": "Boer (1814)",
+      "bio": "Wieringer boer; echtgenoot van Gerbrig Kooij. Dubbele voorouder: hij staat via twee kinderen (Geertje en Cornelis) in de stamboom.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "Noord-Hollands Archief — BS Huwelijk Wieringen 1814 (Lammert de Haan × Geertje Wagemaker)",
+          "url": "https://www.openarchieven.nl/nha:8C61FA58-EE06-4FF5-ACA7-ED3536FCA786"
+        },
+        {
+          "label": "Noord-Hollands Archief — BS Overlijden Wieringen 1891 (Cornelis Wagemaker, 92)",
+          "url": "https://www.openarchieven.nl/nha:3BE5FB6F-0BF6-4CF1-9FB4-DF73A9544348"
+        }
+      ],
+      "facts": [
+        "Stond in 1814 als boer vermeld bij het huwelijk van zijn dochter Geertje.",
+        "Komt twee keer voor in de kwartierstaat, omdat twee van zijn achterkleinkinderen met elkaar trouwden."
+      ],
+      "badges": [
+        "🔁 Dubbele voorouder"
+      ]
+    },
+    {
+      "id": "gerbrig_kooij",
+      "name": "Gerbrig Pieters Kooij",
+      "branch": "wams-post",
+      "generation": 9,
+      "confirmed": true,
+      "born": null,
+      "birthplace": "Wieringen (regio)",
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "bio": "Echtgenote van Meijert Wagemaker. Dubbele voorouder in de stamboom; de voornaam Gerbrig keerde terug bij haar kleindochter en achter-achterkleindochter.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "Noord-Hollands Archief — BS Huwelijk Wieringen 1814 (Lammert de Haan × Geertje Wagemaker)",
+          "url": "https://www.openarchieven.nl/nha:8C61FA58-EE06-4FF5-ACA7-ED3536FCA786"
+        },
+        {
+          "label": "Noord-Hollands Archief — BS Overlijden Wieringen 1891 (Cornelis Wagemaker, 92)",
+          "url": "https://www.openarchieven.nl/nha:3BE5FB6F-0BF6-4CF1-9FB4-DF73A9544348"
+        }
+      ],
+      "facts": [
+        "Haar kleindochter Gerbrig de Haan (1821) en achterachterkleindochter Gerbrig Kuijt dragen haar voornaam.",
+        "Komt twee keer voor in de kwartierstaat (via Geertje én via Cornelis)."
+      ],
+      "badges": [
+        "🔁 Dubbele voorouder"
+      ]
+    },
+    {
+      "id": "hendrikus_verkennis",
+      "name": "Hendrikus (Henricus) Verkennis",
+      "branch": "akkerman-hollak",
+      "generation": 7,
+      "confirmed": true,
+      "born": "ca. 1807",
+      "birthplace": "Leeuwarden",
+      "died": null,
+      "deathplace": null,
+      "occupation": "Flankeur (1834), later rijksveldwachter",
+      "bio": "Zoon van Douwe Verkennis en Aafke Jans. Was in 1834 soldaat (flankeur) en later rijksveldwachter in Leeuwarden. Trouwde met Janna Wouters Stavinga.",
+      "parents": [
+        "douwe_verkennis",
+        "aafke_jans"
+      ],
+      "sources": [
+        {
+          "label": "AlleFriezen — BS Huwelijk Leeuwarden 1834, akte 0097",
+          "url": "https://www.openarchieven.nl/frl:da415ce9-a624-a164-eeb6-e33bd7496350"
+        },
+        {
+          "label": "AlleFriezen — BS Geboorte Leeuwarden 1845, akte 0011",
+          "url": "https://www.openarchieven.nl/frl:163d636f-c6fc-56d2-a4e5-c613a8535b78"
+        }
+      ],
+      "facts": [
+        "Trouwde op 25 mei 1834 in Leeuwarden als 27-jarige flankeur.",
+        "Werd later dienaar der justitie / rijksveldwachter."
+      ],
+      "badges": [
+        "👮 Veldwachter"
+      ]
+    },
+    {
+      "id": "janna_stavinga",
+      "name": "Janna Wouters Stavinga",
+      "branch": "akkerman-hollak",
+      "generation": 7,
+      "confirmed": true,
+      "born": "ca. 1807",
+      "birthplace": "Leeuwarden",
+      "died": "10 september 1859",
+      "deathplace": "Leeuwarden",
+      "occupation": null,
+      "bio": "Dochter van kuiper Wouter Ernst Stavinga en Janke Jans Leep; echtgenote van Hendrikus Verkennis.",
+      "parents": [
+        "wouter_stavinga",
+        "janke_leep"
+      ],
+      "sources": [
+        {
+          "label": "AlleFriezen — BS Huwelijk Leeuwarden 1834, akte 0097",
+          "url": "https://www.openarchieven.nl/frl:da415ce9-a624-a164-eeb6-e33bd7496350"
+        },
+        {
+          "label": "AlleFriezen — BS Overlijden Leeuwarden 1859",
+          "url": "https://www.openarchieven.nl/frl:6cfb7352-1061-41d8-abfa-5ffed64d22e8"
+        }
+      ],
+      "facts": [
+        "Trouwde op 25 mei 1834 in Leeuwarden met Hendrikus Verkennis.",
+        "Overleed op 10 september 1859 in Leeuwarden, 52 jaar oud."
+      ]
+    },
+    {
+      "id": "douwe_verkennis",
+      "name": "Douwe Verkennis",
+      "branch": "akkerman-hollak",
+      "generation": 8,
+      "confirmed": true,
+      "born": "ca. 1769",
+      "birthplace": "Leeuwarden",
+      "died": "6 september 1833",
+      "deathplace": "Leeuwarden",
+      "occupation": "Turfdrager (1812)",
+      "bio": "Leeuwarder turfdrager; trouwde in 1804 met Aafke Jans uit Dokkum (eerder, in 1796, met Wytske Michiels). Zijn overlijdensakte noemt Elisabeth Douwes als moeder.",
+      "parents": [
+        "elisabeth_douwes"
+      ],
+      "sources": [
+        {
+          "label": "AlleFriezen — BS Overlijden Leeuwarden 1833 (Douwe Verkennis)",
+          "url": "https://www.openarchieven.nl/frl:709c1bf2-da2e-a03c-4c3e-cd9b34e3854a"
+        },
+        {
+          "label": "AlleFriezen — BS Huwelijk Leeuwarden 1834, akte 0097",
+          "url": "https://www.openarchieven.nl/frl:da415ce9-a624-a164-eeb6-e33bd7496350"
+        }
+      ],
+      "facts": [
+        "Werkte als turfdrager in Leeuwarden.",
+        "Trouwde twee keer: in 1796 met Wytske Michiels en in 1804 met Aafke Jans."
+      ]
+    },
+    {
+      "id": "aafke_jans",
+      "name": "Aafke Jans",
+      "branch": "akkerman-hollak",
+      "generation": 8,
+      "confirmed": true,
+      "born": "11 februari 1774",
+      "birthplace": "Dokkum",
+      "died": "16 mei 1851",
+      "deathplace": "Leeuwarden",
+      "occupation": null,
+      "bio": "Geboren in Dokkum als dochter van Jan Lourens en Tjietske Jacobus. Verhuisde naar Leeuwarden en trouwde daar met Douwe Verkennis.",
+      "parents": [
+        "jan_lourens",
+        "tjietske_jacobus"
+      ],
+      "sources": [
+        {
+          "label": "AlleFriezen — DTB Dopen Dokkum 1774 (Aafke)",
+          "url": "https://www.openarchieven.nl/frl:462ddab3-ea80-4727-9890-565b2175b127"
+        },
+        {
+          "label": "AlleFriezen — BS Overlijden Leeuwarden 1851 (Aafke Jans)",
+          "url": "https://www.openarchieven.nl/frl:995240ed-b729-3bbd-f817-dd3cc2d85c6a"
+        }
+      ],
+      "facts": [
+        "Gedoopt in Dokkum op 20 februari 1774.",
+        "Overleed in Leeuwarden op 77-jarige leeftijd."
+      ]
+    },
+    {
+      "id": "wouter_stavinga",
+      "name": "Wouter Ernst Stavinga",
+      "branch": "akkerman-hollak",
+      "generation": 8,
+      "confirmed": true,
+      "born": "ca. 1775",
+      "birthplace": "Leeuwarden",
+      "died": "2 april 1829",
+      "deathplace": "Leeuwarden",
+      "occupation": "Kuiper",
+      "bio": "Leeuwarder kuiper (vatenmaker); zoon van Ernst Stavinga en Grietje Eelkema, getrouwd met Janke Jans Leep.",
+      "parents": [
+        "ernst_stavinga",
+        "grietje_eelkema"
+      ],
+      "sources": [
+        {
+          "label": "AlleFriezen — BS Overlijden Leeuwarden 1829 (Wouter Stavinga)",
+          "url": "https://www.openarchieven.nl/frl:bf6da4e7-e90a-26d3-e969-77d1fc63761c"
+        },
+        {
+          "label": "AlleFriezen — BS Overlijden Leeuwarden 1859",
+          "url": "https://www.openarchieven.nl/frl:6cfb7352-1061-41d8-abfa-5ffed64d22e8"
+        }
+      ],
+      "facts": [
+        "Van beroep kuiper: hij maakte tonnen en vaten.",
+        "Overleed op 2 april 1829 in Leeuwarden, 54 jaar oud."
+      ],
+      "badges": [
+        "🛢️ Kuiper"
+      ]
+    },
+    {
+      "id": "janke_leep",
+      "name": "Janke Jans Leep",
+      "branch": "akkerman-hollak",
+      "generation": 8,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "bio": "Echtgenote van Wouter Ernst Stavinga.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleFriezen — BS Huwelijk Leeuwarden 1834, akte 0097",
+          "url": "https://www.openarchieven.nl/frl:da415ce9-a624-a164-eeb6-e33bd7496350"
+        },
+        {
+          "label": "AlleFriezen — BS Overlijden Leeuwarden 1829 (Wouter Stavinga)",
+          "url": "https://www.openarchieven.nl/frl:bf6da4e7-e90a-26d3-e969-77d1fc63761c"
+        }
+      ],
+      "facts": [
+        "Moeder van Janna, die in 1834 met Hendrikus Verkennis trouwde.",
+        "Wordt ook in Zwolse akten vermeld als Janke Jans van Leep."
+      ]
+    },
+    {
+      "id": "elisabeth_douwes",
+      "name": "(Anna) Elisabeth Douwes",
+      "branch": "akkerman-hollak",
+      "generation": 9,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "bio": "Moeder van Douwe Verkennis. In de Leeuwarder doopboeken staat zij als echtgenote van soldaat Henricus Verkennis; de overlijdensakte van Douwe (1833) noemt als vader \"Dominicus\". Omdat die twee niet overeenkomen is de vader nog niet gekoppeld.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleFriezen — BS Overlijden Leeuwarden 1833 (Douwe Verkennis)",
+          "url": "https://www.openarchieven.nl/frl:709c1bf2-da2e-a03c-4c3e-cd9b34e3854a"
+        },
+        {
+          "label": "AlleFriezen — DTB Dopen Leeuwarden 1767",
+          "url": "https://www.openarchieven.nl/frl:e5471e0d-ee66-4400-8955-0fcb1aac12d6"
+        }
+      ],
+      "facts": [
+        "Liet tussen 1760 en 1770 meerdere kinderen dopen in Leeuwarden.",
+        "Haar man stond bij de dopen vermeld als soldaat."
+      ]
+    },
+    {
+      "id": "ernst_stavinga",
+      "name": "Ernst Lourens Stavinga",
+      "branch": "akkerman-hollak",
+      "generation": 9,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "bio": "Vader van kuiper Wouter Ernst Stavinga.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleFriezen — BS Overlijden Leeuwarden 1829 (Wouter Stavinga)",
+          "url": "https://www.openarchieven.nl/frl:bf6da4e7-e90a-26d3-e969-77d1fc63761c"
+        },
+        {
+          "label": "AlleFriezen — DTB Dopen Leeuwarden 1773 (dochter Eelke)",
+          "url": "https://www.openarchieven.nl/frl:c1b518d8-a664-483b-a21c-9f9d953ac341"
+        }
+      ],
+      "facts": [
+        "Zijn patroniem Lourens wijst op een vader die Lourens heette.",
+        "Liet in 1773 in Leeuwarden een dochter Eelke dopen."
+      ]
+    },
+    {
+      "id": "grietje_eelkema",
+      "name": "Grietje (Eelkes) Eelkema",
+      "branch": "akkerman-hollak",
+      "generation": 9,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "bio": "Moeder van Wouter Ernst Stavinga.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleFriezen — BS Overlijden Leeuwarden 1829 (Wouter Stavinga)",
+          "url": "https://www.openarchieven.nl/frl:bf6da4e7-e90a-26d3-e969-77d1fc63761c"
+        },
+        {
+          "label": "AlleFriezen — DTB Dopen Leeuwarden 1773 (dochter Eelke)",
+          "url": "https://www.openarchieven.nl/frl:c1b518d8-a664-483b-a21c-9f9d953ac341"
+        }
+      ],
+      "facts": [
+        "In het doopboek van 1773 staat zij als Grietie Eelkes.",
+        "In de overlijdensakte van haar zoon (1829) als Grietje Eelkema."
+      ]
+    },
+    {
+      "id": "jan_lourens",
+      "name": "Jan Lourens",
+      "branch": "akkerman-hollak",
+      "generation": 9,
+      "confirmed": true,
+      "born": null,
+      "birthplace": "Dokkum (regio)",
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "bio": "Vader van Aafke Jans, uit Dokkum.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleFriezen — DTB Dopen Dokkum 1774 (Aafke)",
+          "url": "https://www.openarchieven.nl/frl:462ddab3-ea80-4727-9890-565b2175b127"
+        },
+        {
+          "label": "AlleFriezen — BS Overlijden Leeuwarden 1851 (Aafke Jans)",
+          "url": "https://www.openarchieven.nl/frl:995240ed-b729-3bbd-f817-dd3cc2d85c6a"
+        }
+      ],
+      "facts": [
+        "Liet tussen 1774 en 1794 meerdere kinderen dopen in Dokkum.",
+        "Stond in 1793 als lidmaat in Dokkum ingeschreven."
+      ]
+    },
+    {
+      "id": "tjietske_jacobus",
+      "name": "Tjietske Jacobus",
+      "branch": "akkerman-hollak",
+      "generation": 9,
+      "confirmed": true,
+      "born": null,
+      "birthplace": "Dokkum (regio)",
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "bio": "Moeder van Aafke Jans, uit Dokkum.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleFriezen — DTB Dopen Dokkum 1774 (Aafke)",
+          "url": "https://www.openarchieven.nl/frl:462ddab3-ea80-4727-9890-565b2175b127"
+        },
+        {
+          "label": "AlleFriezen — BS Overlijden Leeuwarden 1851 (Aafke Jans)",
+          "url": "https://www.openarchieven.nl/frl:995240ed-b729-3bbd-f817-dd3cc2d85c6a"
+        }
+      ],
+      "facts": [
+        "Liet dochter Aafke in 1774 dopen in Dokkum.",
+        "Wordt in 1851 opnieuw genoemd in de overlijdensakte van Aafke."
+      ]
+    },
+    {
+      "id": "gerhardus_hermannus_rolwes",
+      "name": "Gerhardus Hermannus Rolwes",
+      "branch": "kutterik-rolwes",
+      "generation": 7,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": "Arbeider",
+      "bio": "Ouder van Henricus Josephus Rolwes (sr.), als zodanig genoemd in de huwelijksakte van 1857.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "Collectie Overijssel — BS Huwelijk Ambt Hardenberg 1857, akte 29",
+          "url": "https://www.openarchieven.nl/hco:AE4BDA8C-00EF-4374-8ACD-71C755E38645"
+        }
+      ],
+      "facts": [
+        "Genoemd in de huwelijksakte van 1857 als ouder van Henricus Josephus Rolwes (sr.).",
+        "Beroep in die akte: arbeider."
+      ]
+    },
+    {
+      "id": "maria_catharina_bruns",
+      "name": "Maria Catharina Bruns",
+      "branch": "kutterik-rolwes",
+      "generation": 7,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": "Arbeidster",
+      "bio": "Ouder van Henricus Josephus Rolwes (sr.), als zodanig genoemd in de huwelijksakte van 1857.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "Collectie Overijssel — BS Huwelijk Ambt Hardenberg 1857, akte 29",
+          "url": "https://www.openarchieven.nl/hco:AE4BDA8C-00EF-4374-8ACD-71C755E38645"
+        }
+      ],
+      "facts": [
+        "Genoemd in de huwelijksakte van 1857 als ouder van Henricus Josephus Rolwes (sr.).",
+        "Beroep in die akte: arbeidster."
+      ]
+    },
+    {
+      "id": "johann_theodor_albers",
+      "name": "Johann Theodor Albers",
+      "branch": "kutterik-rolwes",
+      "generation": 7,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": "Arbeider",
+      "bio": "Ouder van Anna Margaretha Albers, als zodanig genoemd in de huwelijksakte van 1857.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "Collectie Overijssel — BS Huwelijk Ambt Hardenberg 1857, akte 29",
+          "url": "https://www.openarchieven.nl/hco:AE4BDA8C-00EF-4374-8ACD-71C755E38645"
+        }
+      ],
+      "facts": [
+        "Genoemd in de huwelijksakte van 1857 als ouder van Anna Margaretha Albers.",
+        "Beroep in die akte: arbeider."
+      ]
+    },
+    {
+      "id": "maria_gesina_sivers",
+      "name": "Maria Gesina Sivers",
+      "branch": "kutterik-rolwes",
+      "generation": 7,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "bio": "Ouder van Anna Margaretha Albers, als zodanig genoemd in de huwelijksakte van 1857.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "Collectie Overijssel — BS Huwelijk Ambt Hardenberg 1857, akte 29",
+          "url": "https://www.openarchieven.nl/hco:AE4BDA8C-00EF-4374-8ACD-71C755E38645"
+        }
+      ],
+      "facts": [
+        "Genoemd in de huwelijksakte van 1857 als ouder van Anna Margaretha Albers.",
+        "Verdere levensdata zijn nog niet teruggevonden."
+      ]
+    },
+    {
+      "id": "jan_willem_peters",
+      "name": "Jan Willem Peters",
+      "branch": "kutterik-rolwes",
+      "generation": 6,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": "Arbeider",
+      "bio": "Ouder van Catharina Maria Peters, als zodanig genoemd in de huwelijksakte van 1886.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "Collectie Overijssel — BS Huwelijk Ambt Hardenberg 1886",
+          "url": "https://www.openarchieven.nl/hco:2AAA1726-9E99-4950-8825-59CD0E235BAE"
+        }
+      ],
+      "facts": [
+        "Genoemd in de huwelijksakte van 1886 als ouder van Catharina Maria Peters.",
+        "Beroep in die akte: arbeider."
+      ]
+    },
+    {
+      "id": "jantjen_kroezen",
+      "name": "Jantjen Kroezen",
+      "branch": "kutterik-rolwes",
+      "generation": 6,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": "Arbeidster",
+      "bio": "Ouder van Catharina Maria Peters, als zodanig genoemd in de huwelijksakte van 1886.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "Collectie Overijssel — BS Huwelijk Ambt Hardenberg 1886",
+          "url": "https://www.openarchieven.nl/hco:2AAA1726-9E99-4950-8825-59CD0E235BAE"
+        }
+      ],
+      "facts": [
+        "Genoemd in de huwelijksakte van 1886 als ouder van Catharina Maria Peters.",
+        "Beroep in die akte: arbeidster."
+      ]
+    },
+    {
+      "id": "hermanus_vockink",
+      "name": "Hermanus Vockink",
+      "branch": "akkerman-hollak",
+      "generation": 8,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": "Koperslager",
+      "bio": "Ouder van Johanna Arnolda Vockink (Vöcking), als zodanig genoemd in de huwelijksakte van 1837.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "Collectie Overijssel — BS Huwelijk Zwolle 1837, akte 22",
+          "url": "https://www.openarchieven.nl/hco:46249108-CF3E-43AF-8FE3-3C4856438C04"
+        }
+      ],
+      "facts": [
+        "Genoemd in de huwelijksakte van 1837 als ouder van Johanna Arnolda Vockink (Vöcking).",
+        "Beroep in die akte: koperslager."
+      ]
+    },
+    {
+      "id": "catharina_ruberg",
+      "name": "Catharina Ruberg",
+      "branch": "akkerman-hollak",
+      "generation": 8,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "bio": "Ouder van Johanna Arnolda Vockink (Vöcking), als zodanig genoemd in de huwelijksakte van 1837.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "Collectie Overijssel — BS Huwelijk Zwolle 1837, akte 22",
+          "url": "https://www.openarchieven.nl/hco:46249108-CF3E-43AF-8FE3-3C4856438C04"
+        }
+      ],
+      "facts": [
+        "Genoemd in de huwelijksakte van 1837 als ouder van Johanna Arnolda Vockink (Vöcking).",
+        "Verdere levensdata zijn nog niet teruggevonden."
+      ]
+    },
+    {
+      "id": "gerrit_van_poorten",
+      "name": "Gerrit van Poorten",
+      "branch": "kutterik-rolwes",
+      "generation": 7,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "bio": "Ouder van Hendrieka van Poorten, als zodanig genoemd in de huwelijksakte van 1857.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "Collectie Overijssel — BS Huwelijk Zwolle 1857, akte 61",
+          "url": "https://www.openarchieven.nl/hco:2115A2FF-5564-4725-B4EF-807DDF93BFDB"
+        }
+      ],
+      "facts": [
+        "Genoemd in de huwelijksakte van 1857 als ouder van Hendrieka van Poorten.",
+        "Verdere levensdata zijn nog niet teruggevonden."
+      ]
+    },
+    {
+      "id": "johanna_jansen",
+      "name": "Johanna Jansen",
+      "branch": "kutterik-rolwes",
+      "generation": 7,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "bio": "Ouder van Hendrieka van Poorten, als zodanig genoemd in de huwelijksakte van 1857.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "Collectie Overijssel — BS Huwelijk Zwolle 1857, akte 61",
+          "url": "https://www.openarchieven.nl/hco:2115A2FF-5564-4725-B4EF-807DDF93BFDB"
+        }
+      ],
+      "facts": [
+        "Genoemd in de huwelijksakte van 1857 als ouder van Hendrieka van Poorten.",
+        "Verdere levensdata zijn nog niet teruggevonden."
+      ]
+    },
+    {
+      "id": "johannes_simon_huinck",
+      "name": "Johannes Simon Huinck",
+      "branch": "akkerman-hollak",
+      "generation": 7,
+      "confirmed": true,
+      "born": "ca. 1815",
+      "birthplace": "Utrecht",
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "bio": "Ouder van Johanna Christina Huinck, als zodanig genoemd in de huwelijksakte van 1872.",
+      "parents": [
+        "johannes_hendrikus_huinck",
+        "maria_cornelia_omens"
+      ],
+      "sources": [
+        {
+          "label": "Het Utrechts Archief — BS Huwelijk Utrecht 1872, akte 475",
+          "url": "https://www.openarchieven.nl/hua:1500B6D6-3A70-4BC9-918A-29DBBD7DD883"
+        },
+        {
+          "label": "Het Utrechts Archief — BS Huwelijk Utrecht 1844, akte 296",
+          "url": "https://www.openarchieven.nl/hua:0C72C24E-C3E5-4626-9EA8-278CEB11A99B"
+        }
+      ],
+      "facts": [
+        "Genoemd in de huwelijksakte van 1872 als ouder van Johanna Christina Huinck.",
+        "Verdere levensdata zijn nog niet teruggevonden."
+      ]
+    },
+    {
+      "id": "christina_geertruida_de_graaf",
+      "name": "Christina Geertruida de Graaf",
+      "branch": "akkerman-hollak",
+      "generation": 7,
+      "confirmed": true,
+      "born": "ca. 1824",
+      "birthplace": "Utrecht",
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "bio": "Ouder van Johanna Christina Huinck, als zodanig genoemd in de huwelijksakte van 1872.",
+      "parents": [
+        "willem_de_graaf",
+        "hendrika_kragting"
+      ],
+      "sources": [
+        {
+          "label": "Het Utrechts Archief — BS Huwelijk Utrecht 1872, akte 475",
+          "url": "https://www.openarchieven.nl/hua:1500B6D6-3A70-4BC9-918A-29DBBD7DD883"
+        },
+        {
+          "label": "Het Utrechts Archief — BS Huwelijk Utrecht 1844, akte 296",
+          "url": "https://www.openarchieven.nl/hua:0C72C24E-C3E5-4626-9EA8-278CEB11A99B"
+        }
+      ],
+      "facts": [
+        "Genoemd in de huwelijksakte van 1872 als ouder van Johanna Christina Huinck.",
+        "Verdere levensdata zijn nog niet teruggevonden."
+      ]
+    },
+    {
+      "id": "johannes_hendrikus_huinck",
+      "name": "Johannes Hendrikus Huinck",
+      "branch": "akkerman-hollak",
+      "generation": 8,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "bio": "Ouder van Johannes Simon Huinck, als zodanig genoemd in de huwelijksakte van 1844.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "Het Utrechts Archief — BS Huwelijk Utrecht 1844, akte 296",
+          "url": "https://www.openarchieven.nl/hua:0C72C24E-C3E5-4626-9EA8-278CEB11A99B"
+        }
+      ],
+      "facts": [
+        "Genoemd in de huwelijksakte van 1844 als ouder van Johannes Simon Huinck.",
+        "Verdere levensdata zijn nog niet teruggevonden."
+      ]
+    },
+    {
+      "id": "maria_cornelia_omens",
+      "name": "Maria Cornelia Omens",
+      "branch": "akkerman-hollak",
+      "generation": 8,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "bio": "Ouder van Johannes Simon Huinck, als zodanig genoemd in de huwelijksakte van 1844.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "Het Utrechts Archief — BS Huwelijk Utrecht 1844, akte 296",
+          "url": "https://www.openarchieven.nl/hua:0C72C24E-C3E5-4626-9EA8-278CEB11A99B"
+        }
+      ],
+      "facts": [
+        "Genoemd in de huwelijksakte van 1844 als ouder van Johannes Simon Huinck.",
+        "Verdere levensdata zijn nog niet teruggevonden."
+      ]
+    },
+    {
+      "id": "willem_de_graaf",
+      "name": "Willem de Graaf",
+      "branch": "akkerman-hollak",
+      "generation": 8,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "bio": "Ouder van Christina Geertruida de Graaf, als zodanig genoemd in de huwelijksakte van 1844.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "Het Utrechts Archief — BS Huwelijk Utrecht 1844, akte 296",
+          "url": "https://www.openarchieven.nl/hua:0C72C24E-C3E5-4626-9EA8-278CEB11A99B"
+        }
+      ],
+      "facts": [
+        "Genoemd in de huwelijksakte van 1844 als ouder van Christina Geertruida de Graaf.",
+        "Verdere levensdata zijn nog niet teruggevonden."
+      ]
+    },
+    {
+      "id": "hendrika_kragting",
+      "name": "Hendrika Kragting",
+      "branch": "akkerman-hollak",
+      "generation": 8,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "bio": "Ouder van Christina Geertruida de Graaf, als zodanig genoemd in de huwelijksakte van 1844.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "Het Utrechts Archief — BS Huwelijk Utrecht 1844, akte 296",
+          "url": "https://www.openarchieven.nl/hua:0C72C24E-C3E5-4626-9EA8-278CEB11A99B"
+        }
+      ],
+      "facts": [
+        "Genoemd in de huwelijksakte van 1844 als ouder van Christina Geertruida de Graaf.",
+        "Verdere levensdata zijn nog niet teruggevonden."
+      ]
+    },
+    {
+      "id": "menso_bult",
+      "name": "Menso Bult",
+      "branch": "wijngaard-zierts",
+      "generation": 6,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "bio": "Ouder van Jantje Susanna Bult, als zodanig genoemd in de geboorteakte van 1878.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleGroningers — BS Geboorte Termunten (Wagenborgen) 1878",
+          "url": "https://www.openarchieven.nl/gra:d370094c-a52d-50cd-a7c1-9280d48e5650"
+        }
+      ],
+      "facts": [
+        "Genoemd in de geboorteakte van 1878 als ouder van Jantje Susanna Bult.",
+        "Verdere levensdata zijn nog niet teruggevonden."
+      ]
+    },
+    {
+      "id": "elsien_borst",
+      "name": "Elsien Borst",
+      "branch": "wijngaard-zierts",
+      "generation": 6,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "bio": "Ouder van Jantje Susanna Bult, als zodanig genoemd in de geboorteakte van 1878.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleGroningers — BS Geboorte Termunten (Wagenborgen) 1878",
+          "url": "https://www.openarchieven.nl/gra:d370094c-a52d-50cd-a7c1-9280d48e5650"
+        }
+      ],
+      "facts": [
+        "Genoemd in de geboorteakte van 1878 als ouder van Jantje Susanna Bult.",
+        "Verdere levensdata zijn nog niet teruggevonden."
+      ]
+    },
+    {
+      "id": "tie_nieborg",
+      "name": "Tie Nieborg",
+      "branch": "wijngaard-zierts",
+      "generation": 6,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "bio": "Ouder van Berendina Fennechina Nieborg, als zodanig genoemd in de huwelijksakte van 1896.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleGroningers — BS Huwelijk Noorddijk 1896",
+          "url": "https://www.openarchieven.nl/gra:f53e1c05-c2ca-46ef-d72a-eee986f733ca"
+        }
+      ],
+      "facts": [
+        "Genoemd in de huwelijksakte van 1896 als ouder van Berendina Fennechina Nieborg.",
+        "Verdere levensdata zijn nog niet teruggevonden."
+      ]
+    },
+    {
+      "id": "fennegien_meelker",
+      "name": "Fennegien Meelker",
+      "branch": "wijngaard-zierts",
+      "generation": 6,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "bio": "Ouder van Berendina Fennechina Nieborg, als zodanig genoemd in de huwelijksakte van 1896.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleGroningers — BS Huwelijk Noorddijk 1896",
+          "url": "https://www.openarchieven.nl/gra:f53e1c05-c2ca-46ef-d72a-eee986f733ca"
+        }
+      ],
+      "facts": [
+        "Genoemd in de huwelijksakte van 1896 als ouder van Berendina Fennechina Nieborg.",
+        "Verdere levensdata zijn nog niet teruggevonden."
+      ]
+    },
+    {
+      "id": "berend_van_der_laan",
+      "name": "Berend van der Laan",
+      "branch": "wams-post",
+      "generation": 6,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": "Voerman",
+      "bio": "Ouder van Antje van der Laan, als zodanig genoemd in de huwelijksakte van 1890.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleGroningers — BS Huwelijk Vlagtwedde 1890",
+          "url": "https://www.openarchieven.nl/gra:87c279b9-5635-d70b-e441-7434ad95b445"
+        }
+      ],
+      "facts": [
+        "Genoemd in de huwelijksakte van 1890 als ouder van Antje van der Laan.",
+        "Beroep in die akte: voerman."
+      ]
+    },
+    {
+      "id": "zwaantje_smilde",
+      "name": "Zwaantje Smilde",
+      "branch": "wams-post",
+      "generation": 6,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "bio": "Ouder van Antje van der Laan, als zodanig genoemd in de huwelijksakte van 1890.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleGroningers — BS Huwelijk Vlagtwedde 1890",
+          "url": "https://www.openarchieven.nl/gra:87c279b9-5635-d70b-e441-7434ad95b445"
+        }
+      ],
+      "facts": [
+        "Genoemd in de huwelijksakte van 1890 als ouder van Antje van der Laan.",
+        "Verdere levensdata zijn nog niet teruggevonden."
+      ]
+    },
+    {
+      "id": "albert_homan",
+      "name": "Albert Homan",
+      "branch": "wijngaard-zierts",
+      "generation": 7,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": "Landbouwer",
+      "bio": "Ouder van Engelina Dorothea Homan, als zodanig genoemd in de huwelijksakte van 1874.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleGroningers — BS Huwelijk Haren 1874",
+          "url": "https://www.openarchieven.nl/gra:02bbef77-ad02-ed87-ea87-971f16b8b99d"
+        }
+      ],
+      "facts": [
+        "Genoemd in de huwelijksakte van 1874 als ouder van Engelina Dorothea Homan.",
+        "Beroep in die akte: landbouwer."
+      ]
+    },
+    {
+      "id": "derkien_flikker",
+      "name": "Derkien Flikker",
+      "branch": "wijngaard-zierts",
+      "generation": 7,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "bio": "Ouder van Engelina Dorothea Homan, als zodanig genoemd in de huwelijksakte van 1874.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleGroningers — BS Huwelijk Haren 1874",
+          "url": "https://www.openarchieven.nl/gra:02bbef77-ad02-ed87-ea87-971f16b8b99d"
+        }
+      ],
+      "facts": [
+        "Genoemd in de huwelijksakte van 1874 als ouder van Engelina Dorothea Homan.",
+        "Verdere levensdata zijn nog niet teruggevonden."
+      ]
+    },
+    {
+      "id": "johannes_harmannus_zierts",
+      "name": "Johannes Harmannus Zierts",
+      "branch": "wijngaard-zierts",
+      "generation": 7,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": "Schipper",
+      "bio": "Ouder van Katrinis Hilbertus Zierts, als zodanig genoemd in de huwelijksakte van 1874.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleGroningers — BS Huwelijk Haren 1874",
+          "url": "https://www.openarchieven.nl/gra:02bbef77-ad02-ed87-ea87-971f16b8b99d"
+        }
+      ],
+      "facts": [
+        "Genoemd in de huwelijksakte van 1874 als ouder van Katrinis Hilbertus Zierts.",
+        "Beroep in die akte: schipper."
+      ]
+    },
+    {
+      "id": "jantien_klaucke",
+      "name": "Jantien Klaucke",
+      "branch": "wijngaard-zierts",
+      "generation": 7,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "bio": "Ouder van Katrinis Hilbertus Zierts, als zodanig genoemd in de huwelijksakte van 1874.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleGroningers — BS Huwelijk Haren 1874",
+          "url": "https://www.openarchieven.nl/gra:02bbef77-ad02-ed87-ea87-971f16b8b99d"
+        }
+      ],
+      "facts": [
+        "Genoemd in de huwelijksakte van 1874 als ouder van Katrinis Hilbertus Zierts.",
+        "Verdere levensdata zijn nog niet teruggevonden."
+      ]
+    },
+    {
+      "id": "willem_lamping",
+      "name": "Willem Lamping",
+      "branch": "wams-post",
+      "generation": 7,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "bio": "Ouder van Tetje Lamping, als zodanig genoemd in de geboorteakte van 1842.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "BS Geboorte Schiedam 1842",
+          "url": "https://www.openarchieven.nl/rzh:13534e77-deed-4807-be7c-3b49f92a0b76"
+        }
+      ],
+      "facts": [
+        "Genoemd in de geboorteakte van 1842 als ouder van Tetje Lamping.",
+        "Verdere levensdata zijn nog niet teruggevonden."
+      ]
+    },
+    {
+      "id": "maartje_van_spijk",
+      "name": "Maartje van Spijk",
+      "branch": "wams-post",
+      "generation": 7,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "bio": "Ouder van Tetje Lamping, als zodanig genoemd in de geboorteakte van 1842.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "BS Geboorte Schiedam 1842",
+          "url": "https://www.openarchieven.nl/rzh:13534e77-deed-4807-be7c-3b49f92a0b76"
+        }
+      ],
+      "facts": [
+        "Genoemd in de geboorteakte van 1842 als ouder van Tetje Lamping.",
+        "Verdere levensdata zijn nog niet teruggevonden."
+      ]
+    },
+    {
+      "id": "berend_bouman",
+      "name": "Berend Bouman",
+      "branch": "kutterik-rolwes",
+      "generation": 7,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": "Dagloner",
+      "bio": "Ouder van Jan Willem Bouman, als zodanig genoemd in de huwelijksakte van zijn huwelijk met Gerritdina Lankhorst.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "Collectie Overijssel — BS Huwelijk Zwollerkerspel (Bouman × Lankhorst)",
+          "url": "https://www.openarchieven.nl/hco:B15900E8-2ACD-474F-9F4A-CCE2E92C8D87"
+        }
+      ],
+      "facts": [
+        "Genoemd in de huwelijksakte van zijn huwelijk met Gerritdina Lankhorst als ouder van Jan Willem Bouman.",
+        "Beroep in die akte: dagloner."
+      ]
+    },
+    {
+      "id": "jacomine_teunissen",
+      "name": "Jacomine Teunissen",
+      "branch": "kutterik-rolwes",
+      "generation": 7,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "bio": "Ouder van Jan Willem Bouman, als zodanig genoemd in de huwelijksakte van zijn huwelijk met Gerritdina Lankhorst.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "Collectie Overijssel — BS Huwelijk Zwollerkerspel (Bouman × Lankhorst)",
+          "url": "https://www.openarchieven.nl/hco:B15900E8-2ACD-474F-9F4A-CCE2E92C8D87"
+        }
+      ],
+      "facts": [
+        "Genoemd in de huwelijksakte van zijn huwelijk met Gerritdina Lankhorst als ouder van Jan Willem Bouman.",
+        "Verdere levensdata zijn nog niet teruggevonden."
+      ]
+    },
+    {
+      "id": "hendrikus_lankhorst",
+      "name": "Hendrikus Lankhorst",
+      "branch": "kutterik-rolwes",
+      "generation": 7,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "bio": "Ouder van Gerritdina Lankhorst, als zodanig genoemd in de huwelijksakte van haar huwelijk met Jan Willem Bouman.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "Collectie Overijssel — BS Huwelijk Zwollerkerspel (Bouman × Lankhorst)",
+          "url": "https://www.openarchieven.nl/hco:B15900E8-2ACD-474F-9F4A-CCE2E92C8D87"
+        }
+      ],
+      "facts": [
+        "Genoemd in de huwelijksakte van haar huwelijk met Jan Willem Bouman als ouder van Gerritdina Lankhorst.",
+        "Verdere levensdata zijn nog niet teruggevonden."
+      ]
+    },
+    {
+      "id": "gerritdina_kolkmans",
+      "name": "Gerritdina Kolkmans",
+      "branch": "kutterik-rolwes",
+      "generation": 7,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "bio": "Ouder van Gerritdina Lankhorst, als zodanig genoemd in de huwelijksakte van haar huwelijk met Jan Willem Bouman.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "Collectie Overijssel — BS Huwelijk Zwollerkerspel (Bouman × Lankhorst)",
+          "url": "https://www.openarchieven.nl/hco:B15900E8-2ACD-474F-9F4A-CCE2E92C8D87"
+        }
+      ],
+      "facts": [
+        "Genoemd in de huwelijksakte van haar huwelijk met Jan Willem Bouman als ouder van Gerritdina Lankhorst.",
+        "Verdere levensdata zijn nog niet teruggevonden."
+      ]
+    },
+    {
+      "id": "jan_van_beek",
+      "name": "Jan van Beek",
+      "branch": "akkerman-hollak",
+      "generation": 7,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": "Arbeider",
+      "bio": "Ouder van Gerrit van Beek, als zodanig genoemd in de huwelijksakte van 1870.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "Gelders Archief — BS Huwelijk Bemmel 1870",
+          "url": "https://www.openarchieven.nl/gld:D805C6DC-6460-4E49-80DA-65680AF1AB50"
+        }
+      ],
+      "facts": [
+        "Genoemd in de huwelijksakte van 1870 als ouder van Gerrit van Beek.",
+        "Beroep in die akte: arbeider."
+      ]
+    },
+    {
+      "id": "hendrina_janssen",
+      "name": "Hendrina Janssen",
+      "branch": "akkerman-hollak",
+      "generation": 7,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "bio": "Ouder van Gerrit van Beek, als zodanig genoemd in de huwelijksakte van 1870.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "Gelders Archief — BS Huwelijk Bemmel 1870",
+          "url": "https://www.openarchieven.nl/gld:D805C6DC-6460-4E49-80DA-65680AF1AB50"
+        }
+      ],
+      "facts": [
+        "Genoemd in de huwelijksakte van 1870 als ouder van Gerrit van Beek.",
+        "Verdere levensdata zijn nog niet teruggevonden."
+      ]
+    },
+    {
+      "id": "jan_tap",
+      "name": "Jan Tap",
+      "branch": "akkerman-hollak",
+      "generation": 7,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": "Arbeider",
+      "bio": "Ouder van Willemina Johanna Tap, als zodanig genoemd in de huwelijksakte van 1870.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "Gelders Archief — BS Huwelijk Bemmel 1870",
+          "url": "https://www.openarchieven.nl/gld:D805C6DC-6460-4E49-80DA-65680AF1AB50"
+        }
+      ],
+      "facts": [
+        "Genoemd in de huwelijksakte van 1870 als ouder van Willemina Johanna Tap.",
+        "Beroep in die akte: arbeider."
+      ]
+    },
+    {
+      "id": "elisabeth_jager",
+      "name": "Elisabeth Jager",
+      "branch": "akkerman-hollak",
+      "generation": 7,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "bio": "Ouder van Willemina Johanna Tap, als zodanig genoemd in de huwelijksakte van 1870.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "Gelders Archief — BS Huwelijk Bemmel 1870",
+          "url": "https://www.openarchieven.nl/gld:D805C6DC-6460-4E49-80DA-65680AF1AB50"
+        }
+      ],
+      "facts": [
+        "Genoemd in de huwelijksakte van 1870 als ouder van Willemina Johanna Tap.",
+        "Verdere levensdata zijn nog niet teruggevonden."
+      ]
+    },
+    {
+      "id": "antonius_bos",
+      "name": "Antonius Bos",
+      "branch": "akkerman-hollak",
+      "generation": 7,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "bio": "Ouder van Hermannus Johannes Antonius Bos, als zodanig genoemd in de huwelijksakte van 1877.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleFriezen — BS Huwelijk Leeuwarden 1877, akte 0259",
+          "url": "https://www.openarchieven.nl/frl:44bd450d-1140-4d31-f799-7dee74739180"
+        }
+      ],
+      "facts": [
+        "Genoemd in de huwelijksakte van 1877 als ouder van Hermannus Johannes Antonius Bos.",
+        "Verdere levensdata zijn nog niet teruggevonden."
+      ]
+    },
+    {
+      "id": "maria_adriana_van_velthoven",
+      "name": "Maria Adriana van Velthoven",
+      "branch": "akkerman-hollak",
+      "generation": 7,
+      "confirmed": true,
+      "born": null,
+      "birthplace": null,
+      "died": null,
+      "deathplace": null,
+      "occupation": null,
+      "bio": "Ouder van Hermannus Johannes Antonius Bos, als zodanig genoemd in de huwelijksakte van 1877.",
+      "parents": [],
+      "sources": [
+        {
+          "label": "AlleFriezen — BS Huwelijk Leeuwarden 1877, akte 0259",
+          "url": "https://www.openarchieven.nl/frl:44bd450d-1140-4d31-f799-7dee74739180"
+        }
+      ],
+      "facts": [
+        "Genoemd in de huwelijksakte van 1877 als ouder van Hermannus Johannes Antonius Bos.",
+        "Verdere levensdata zijn nog niet teruggevonden."
+      ]
     }
   ],
   "stories": [
@@ -4049,9 +6363,87 @@
       "era": "1768 – 1843",
       "title": "Niet één, maar drie Duitse lijnen — én een voormoeder genaamd Roodborstje",
       "body": "Eerst vonden we de Duitse wortels van de familie Rolwes en Albers in Hannover/Emsland (Meppen en Twist). Nu blijkt onze stamboom nóg internationaler: aan de Groningse Wijngaard-kant kwam voorvader Koert Klaassens Robers (ca. 1768–1835) uit Drohn in Brandenburg, en hij trouwde met dagloonster Aaltje Hindriks Roodborstje. Aan de Wams-kant kwam Margaretha Friderika Batteram (geb. ca. 1815) uit het Ostfriese Bunde — vlak over de grens bij Nieuweschans."
+    },
+    {
+      "branch": "wijngaard-zierts",
+      "era": "1520 – 1677",
+      "title": "Van de Contrareformatie in Werlte naar Klooster Ter Apel & de schulten van Emmen",
+      "body": "Achter onze Groningse brouwer Everhardus Meijer (1681) opent de historische literatuur een spectaculaire 16e-eeuwse wereld: zijn vader ds. Johannes Meijer was bijna 40 jaar predikant en econoom van Klooster Ter Apel (1638–1677), en diens vader ds. Hermannus Meier werd in 1614 tijdens de Contrareformatie met geweld uit het Duitse Werlte (Emsland) verdreven! Johannes trouwde met Sara Emmen (1622–1657), dochter uit de Drentse schultendynastie van Emmen (Everhard Warners Emmen & Margaretha Coerts Lepel). Via de familie Lepel — bierbrouwers, landdagscomparanten en leenmannen van Peringe — reikt onze stamboom tot Johan Hinricksz Lepel (ca. 1520–1561) en Sara le Conte. Let op: generaties 13–16 zijn transparant gemarkeerd als 'Historische monografie' omdat digitale OpenArchieven-scans voor die vroege eeuw ontbreken."
+    },
+    {
+      "branch": "wams-post",
+      "era": "1693 – 1810",
+      "title": "De oorsprong van 'Boekholt' & de verrassende Drentse tak Biemold in Eelde",
+      "body": "Twee nieuwe primaire archiefvondsten maakten twee oude familienamen eindelijk glashelder. In Scheemda bewees het huwelijkscontract van 31 maart 1693 dat Jacob Wilkes trouwde met Antie Jacobs Boeckholt — precies dáár kwam de latere achternaam Boekholt (en Boekhout) onze Wijngaard-lijn binnen. En aan de Wams-kant leidde de in Bunde (Ostfriesland) geboren Margaretha Friderika Batteram onverwacht terug naar Noord-Drenthe: haar moeder Wilmina Catrina van Uffel (gedoopt 1786, Paterswolde/Eelde) stamde uit het bekende Drentse geslacht Biemold (Bijmhold) in Eelde!"
+    },
+    {
+      "branch": "wams-post",
+      "era": "1814 – 1877",
+      "title": "Een huwelijk binnen de familie op Wieringen",
+      "body": "In 1877 trouwde schipper Jan Kuijt met Geertje Wagemaker. Wat de akte niet vertelt: ze waren achterneef en achternicht. Zijn grootmoeder Geertje Meijerts Wagemaker en haar grootvader Cornelis Wagemaker waren zus en broer, kinderen van de Wieringer boer Meijert Wagemaker en Gerbrig Kooij. Die twee staan daarom twee keer in onze stamboom. Het is het enige huwelijk tussen verwanten dat we tot nu toe met akten konden bewijzen."
+    },
+    {
+      "branch": "akkerman-hollak",
+      "era": "1760 – 1935",
+      "title": "Soldaat, turfdrager, veldwachter, hoedenmaakster",
+      "body": "De lijn van Betje Verkennis loopt vier generaties diep door Leeuwarden. Haar vader Hendrikus begon als flankeur in het leger en werd rijksveldwachter; grootvader Douwe droeg turf en trouwde met Aafke Jans uit Dokkum; zijn moeder Elisabeth Douwes was getrouwd met een soldaat. Aan moederskant was haar grootvader Wouter Stavinga kuiper. Betje zelf vlocht strohoeden en werd 90 jaar."
     }
   ],
   "timeline": [
+    {
+      "date": "ca. 1520",
+      "branch": "wijngaard-zierts",
+      "event": "Geboorte (monografie)",
+      "text": "Johan Hinricksz Lepel geboren (burger van Groningen & leenman van Peringe, 1542/1556; historische monografie)."
+    },
+    {
+      "date": "1531",
+      "branch": "wijngaard-zierts",
+      "event": "Geboorte (monografie)",
+      "text": "Sara le Conte geboren (dochter van Anthoine le Conte; m. ca. 1555 Borger; historische monografie)."
+    },
+    {
+      "date": "1556",
+      "branch": "wijngaard-zierts",
+      "event": "Geboorte (monografie)",
+      "text": "Coert Johans Lepel geboren in Borger (later brouwer te Groningen & landdagscomparant 1598; historische monografie)."
+    },
+    {
+      "date": "ca. 1563",
+      "branch": "wijngaard-zierts",
+      "event": "Geboorte (monografie)",
+      "text": "Ds. Hermannus Meier geboren in Werlte, Emsland (predikant te Werlte 1589–1614; historische monografie)."
+    },
+    {
+      "date": "1596",
+      "branch": "wijngaard-zierts",
+      "event": "Bestuur (monografie)",
+      "text": "Warner Evers (Mullingha) vermeld als lid van de Etstoel van Drenthe namens Zuidenveld (historische monografie)."
+    },
+    {
+      "date": "3 okt 1614",
+      "branch": "wijngaard-zierts",
+      "event": "Huwelijk (monografie)",
+      "text": "Everhard Warners Emmen & Margaretha Coerts Lepel trouwen in Borger; ds. Hermannus Meier verdreven uit Werlte (historische monografie)."
+    },
+    {
+      "date": "13 mei 1622",
+      "branch": "wijngaard-zierts",
+      "event": "Geboorte (monografie)",
+      "text": "Sara Emmen geboren in Emmen (dochter van schulte Everhard Warners Emmen; historische monografie)."
+    },
+    {
+      "date": "8 mei 1637",
+      "branch": "wijngaard-zierts",
+      "event": "Overlijden (monografie)",
+      "text": "Ds. Hermannus Meier overlijdt in Klooster Ter Apel tijdens een pestuitbraak (historische monografie)."
+    },
+    {
+      "date": "3 okt 1677",
+      "branch": "wijngaard-zierts",
+      "event": "Overlijden (monografie)",
+      "text": "Ds. Johannes Meijer (3e predikant Klooster Ter Apel, 1638–1677) overlijdt in Ter Apel (historische monografie)."
+    },
     {
       "date": "21 dec 1681",
       "branch": "wijngaard-zierts",
@@ -4060,11 +6452,25 @@
       "url": "https://www.openarchieven.nl/gra:78786e5c-d44c-565e-96d0-ac501ea669c4"
     },
     {
+      "date": "31 mrt 1693",
+      "branch": "wijngaard-zierts",
+      "event": "Huwelijkscontract",
+      "text": "Jacob Wilkes & Antie Jacobs Boeckholt te Scheemda — oorsprong van familienaam Boekholt!",
+      "url": "https://www.openarchieven.nl/gra:f6044c7c-dd15-9475-0286-f65ad7755a78"
+    },
+    {
       "date": "23 jul 1693",
       "branch": "wijngaard-zierts",
       "event": "Doop (DTB)",
       "text": "Sara Meijer gedoopt in Eexta (dochter van Evert Meijer & Petronella Kist).",
       "url": "https://www.openarchieven.nl/gra:7b62242e-3c2e-807b-f800-a1474358e9de"
+    },
+    {
+      "date": "1 jul 1694",
+      "branch": "wijngaard-zierts",
+      "event": "Doop (DTB)",
+      "text": "Jacob Meints (Boekholt) gedoopt in Scheemda (zoon van Jacob Wilkes & Antie).",
+      "url": "https://www.openarchieven.nl/gra:b47dcc74-677c-9b18-7228-ce44ca6866e6"
     },
     {
       "date": "25 apr 1706",
@@ -4079,6 +6485,13 @@
       "event": "Begraven (DTB)",
       "text": "Tomas Ebels begraven in Foxhol.",
       "url": "https://www.openarchieven.nl/gra:9122ae2d-c7df-6e49-1f1d-86765ed57718"
+    },
+    {
+      "date": "30 mrt 1721",
+      "branch": "wijngaard-zierts",
+      "event": "Doop (DTB)",
+      "text": "Antje Jans Wegman gedoopt in Finsterwolde (dochter van Jan Geerts Stuut & Trijntje Berends).",
+      "url": "https://www.openarchieven.nl/gra:10baaff5-d725-e2f4-1152-0b7dc0981e5d"
     },
     {
       "date": "9 dec 1725",
@@ -4116,6 +6529,13 @@
       "url": "https://www.openarchieven.nl/gra:b96fead2-4c04-0d8d-47ed-90343aa3ed33"
     },
     {
+      "date": "30 mrt 1755",
+      "branch": "wams-post",
+      "event": "Doop (DTB)",
+      "text": "Roelefje (Roelfien) Willems Biemold gedoopt in Eelde (geb. Paterswolde).",
+      "url": "https://www.openarchieven.nl/dar:88e45cfb-db00-f70f-fb81-4ea87adb9171"
+    },
+    {
       "date": "ca. 1755",
       "branch": "akkerman-hollak",
       "event": "Geboorte",
@@ -4149,6 +6569,13 @@
       "event": "Geboorte",
       "text": "Ubbo Jacobs Boekholt geboren in Oostwold (later koopman en broodbakker).",
       "url": "https://www.openarchieven.nl/gra:6F90AC39-1345-4A2E-9F80-B1D06F22C092"
+    },
+    {
+      "date": "30 apr 1786",
+      "branch": "wams-post",
+      "event": "Doop (DTB)",
+      "text": "Wilmina Catrina van Uffel gedoopt in Eelde (geb. Paterswolde).",
+      "url": "https://www.openarchieven.nl/dar:77e15132-9fdb-4294-8a2d-5120e1cc42e3"
     },
     {
       "date": "23 mei 1786",
@@ -4186,11 +6613,25 @@
       "url": "https://www.openarchieven.nl/gra:0bc81935-337a-b3d3-6633-9982f3ef3f27"
     },
     {
+      "date": "10 nov 1810",
+      "branch": "wams-post",
+      "event": "Huwelijk (DTB)",
+      "text": "Evert Jans Batterkam (Bunde, Ostfriesland DE) & Wilmina Catrina van Uffel trouwen in Groningen.",
+      "url": "https://www.openarchieven.nl/gra:485508f8-153a-ed2d-9d74-258f4fd659e1"
+    },
+    {
       "date": "4 mrt 1811",
       "branch": "wams-post",
       "event": "Geboorte",
       "text": "Albert Nannes Wams geboren in Oude Pekela.",
       "url": "https://www.openarchieven.nl/gra:498485bf-ffba-0259-043d-5e90a37e6a44"
+    },
+    {
+      "date": "5 juni 1814",
+      "branch": "wams-post",
+      "event": "Huwelijk",
+      "text": "Lammert Eijses de Haan uit Nijehaske trouwt op Wieringen met Geertje Wagemaker.",
+      "url": "https://www.openarchieven.nl/nha:8C61FA58-EE06-4FF5-ACA7-ED3536FCA786"
     },
     {
       "date": "5 jan 1815",
@@ -4282,6 +6723,13 @@
       "event": "Huwelijk",
       "text": "Albert Nannes Wams & Janna Tonjes Brinkema trouwen in Onstwedde.",
       "url": "https://www.openarchieven.nl/gra:498485bf-ffba-0259-043d-5e90a37e6a44"
+    },
+    {
+      "date": "25 mei 1834",
+      "branch": "akkerman-hollak",
+      "event": "Huwelijk",
+      "text": "Flankeur Hendrikus Verkennis trouwt in Leeuwarden met Janna Wouters Stavinga.",
+      "url": "https://www.openarchieven.nl/frl:da415ce9-a624-a164-eeb6-e33bd7496350"
     },
     {
       "date": "6 apr 1837",
@@ -4634,11 +7082,25 @@
       "url": "https://www.openarchieven.nl/hco:35BFA9F5-8369-465B-AFC1-E1B23EED49C9"
     },
     {
+      "date": "22 juni 1936",
+      "branch": "akkerman-hollak",
+      "event": "Huwelijk",
+      "text": "Chemigraaf Johannes Gerardus Akkerman trouwt in Nijmegen met Jacobine Reijers.",
+      "url": "https://www.openarchieven.nl/gld:2963099A-0238-4032-B478-A45B3BD01217"
+    },
+    {
       "date": "7 jan 1938",
       "branch": "wams-post",
       "event": "Krant",
       "text": "N. Wams (Waldeck Pyrmontlaan 46, Apeldoorn) plaatst een nieuwjaarswens in Volk en Vaderland.",
       "url": "https://resolver.kb.nl/resolve?urn=ddd:011189966:mpeg21:a0017"
+    },
+    {
+      "date": "21 oktober 1938",
+      "branch": "akkerman-hollak",
+      "event": "Overlijden",
+      "text": "Jacobine Akkerman-Reijers overlijdt in Leiden, 32 jaar oud.",
+      "url": "https://www.openarchieven.nl/elo:9eb7c460-f35f-a7f6-e3fc-fa8e2634db22"
     },
     {
       "date": "9 jan 1941",
@@ -4749,9 +7211,9 @@
   "regions": [
     {
       "region": "Groningen",
-      "places": "Groningen, Veendam, Muntendam, Noordbroek, Nieuwe Pekela, Kropswolde, Onstwedde, Vlagtwedde, Delfzijl, Noorddijk, Scharmer, Hoogezand, Westerbroek, Foxhol, Beerta, Oostwold, Winschoten, Scheemda, Eexta, Finsterwolde",
-      "families": "Wijngaard, Heidema, Robers, Bult, Nieborg, Wams/Wambs, Veldhuis, van der Laan, Boekholt, van Barenborg, Dikema, Meijer, Kist, Ebels, Tiaerts, Roodborstje, Tools",
-      "period": "ca. 1655 – 1979"
+      "places": "Groningen, Veendam, Muntendam, Noordbroek, Nieuwe Pekela, Kropswolde, Onstwedde, Vlagtwedde, Delfzijl, Noorddijk, Scharmer, Hoogezand, Westerbroek, Foxhol, Beerta, Oostwold, Winschoten, Scheemda, Eexta, Finsterwolde, Ter Apel",
+      "families": "Wijngaard, Heidema, Robers, Bult, Nieborg, Wams/Wambs, Veldhuis, van der Laan, Boekholt, van Barenborg, Dikema, Meijer, Kist, Ebels, Tiaerts, Roodborstje, Tools, Stuut, Wegman, Wilkes",
+      "period": "ca. 1520 – 1979"
     },
     {
       "region": "Overijssel",
@@ -4791,9 +7253,9 @@
     },
     {
       "region": "Drenthe",
-      "places": "Assen (Kloosterveen), Smilde",
-      "families": "Zierts",
-      "period": "1790s – 1870s"
+      "places": "Assen (Kloosterveen), Smilde, Emmen, Borger, Eelde, Paterswolde",
+      "families": "Zierts, Emmen (Mullingha), Lepel, Hardenbergh, van Uffel, Biemold",
+      "period": "ca. 1520 – 1870s"
     },
     {
       "region": "Utrecht",
@@ -4803,9 +7265,9 @@
     },
     {
       "region": "Brandenburg & Ostfriesland (DE)",
-      "places": "Drohn (Brandenburg), Bunde (Ostfriesland)",
-      "families": "Robers, Batteram",
-      "period": "midden 1700s – 1843"
+      "places": "Drohn (Brandenburg), Bunde (Ostfriesland), Rysum (Ostfriesland), Heede (Emsland), Werlte (Emsland)",
+      "families": "Robers, Batteram, Meier, Dresmann, Wegman, van Barenborg",
+      "period": "ca. 1563 – 1843"
     }
   ],
   "relatives": [
@@ -5010,13 +7472,70 @@
           "url": "https://www.openarchieven.nl/gra:0d225f17-6185-b5ca-336a-3ebd93dc47e3"
         }
       ]
+    },
+    {
+      "id": "pieter_eises_de_haan",
+      "name": "Pieter Eises de Haan",
+      "branch": "wams-post",
+      "relation_label": "Broer van Lammert Eises de Haan",
+      "related_to": "lammert_eises_de_haan",
+      "born": "ca. 1776",
+      "died": "8 september 1826, Leeuwarden",
+      "role": "Friese schipper (Heerenveen)",
+      "badges": [
+        "⛵ Schipper"
+      ],
+      "summary": "Ook Lammerts oudere broer voer als schipper. Hij woonde in Heerenveen (Aengwirden) en overleed in 1826 in Leeuwarden.",
+      "facts": [
+        "Trouwde met Hiltje Johannes Leertouwer.",
+        "Zoon Johannes (geboren in Nijehaske) werd eveneens schipper."
+      ],
+      "sources": [
+        {
+          "label": "AlleFriezen — BS Overlijden Leeuwarden 1826",
+          "url": "https://www.openarchieven.nl/frl:ad7d08f5-10b3-079e-1c68-95ddc2ae9ed0"
+        },
+        {
+          "label": "AlleFriezen — BS Huwelijk Leeuwarden 1830 (zoon)",
+          "url": "https://www.openarchieven.nl/frl:04659a03-3b5f-10b0-c87b-8f56f7ea6473"
+        }
+      ]
+    },
+    {
+      "id": "jacobine_reijers",
+      "name": "Jacobine Henriette Maria Reijers",
+      "branch": "akkerman-hollak",
+      "relation_label": "Eerste echtgenote van Johannes Gerardus Akkerman",
+      "related_to": "johannes_gerardus_akkerman",
+      "born": "29 april 1906, Nijmegen",
+      "died": "21 oktober 1938, Leiden",
+      "role": "Dochter van een Nijmeegse fotograaf",
+      "badges": [
+        "💍 Eerste huwelijk"
+      ],
+      "summary": "Johannes Gerardus trouwde in 1936 in Nijmegen met Jacobine. Zij overleed al na twee jaar, 32 jaar oud. Ruim twee jaar later, in 1941, hertrouwde hij met Elisabeth Hollak.",
+      "facts": [
+        "Trouwde op 22 juni 1936 in Nijmegen; Johannes Gerardus werkte toen als chemigraaf.",
+        "Haar ouders waren fotograaf Coenradus Hendrikus Johannes Reijers en Henriette Hubertine Jacobine Ivens.",
+        "Volgens de familie kregen zij samen een zoon, Gé, die later in Zwolle overleed."
+      ],
+      "sources": [
+        {
+          "label": "Gelders Archief — BS Huwelijk Nijmegen 1936, akte 338",
+          "url": "https://www.openarchieven.nl/gld:2963099A-0238-4032-B478-A45B3BD01217"
+        },
+        {
+          "label": "Erfgoed Leiden — BS Overlijden Leiden 1938, akte 794",
+          "url": "https://www.openarchieven.nl/elo:9eb7c460-f35f-a7f6-e3fc-fa8e2634db22"
+        }
+      ]
     }
   ],
   "coverage": [
     {
       "source": "Burgerlijke Stand (geboorte, huwelijk, overlijden)",
       "status": "Volledig gecheckt",
-      "result": "Alle 4 overgrootouder-lijnen bewezen; 83 voorouders t/m gen. 10 (1743–2022). 45/83 met beroep.",
+      "result": "Alle 4 overgrootouder-lijnen bewezen; 191 voorouders in de stamboom, waarvan de oudste lijn via gemarkeerde historische monografieën tot ca. 1520.",
       "next": "Originele scans openen voor de 7 ontbrekende beroepen (gen. 6–10)."
     },
     {
@@ -5028,8 +7547,8 @@
     {
       "source": "DTB-kerkboeken (vóór 1811)",
       "status": "Gedeeltelijk gecheckt",
-      "result": "Doorbraken terug tot 1681 (Gen 12!): Groningen 1681 (Meijer/Kist), Eexta 1693, Hoogezand 1706, Scharmer 1736, Winschoten 1747, Noorddijk 1761/1762, Haarlem 1791 en Nieuwe Pekela 1796.",
-      "next": "Om richting 1500 te gaan: pre-DTB Groninger Huwelijkscontracten, Protokollen van Westerwolde, Friese Stemcohieren en Duitse Matricula (Meppen/Twist)."
+      "result": "Primair DTB/contracten terug tot 1681 (Gen 12: Groningen 1681, Scheemda 1693/1694, Eexta 1693, Hoogezand 1706, Finsterwolde 1721, Scharmer 1735/1736, Winschoten 1747, Eelde 1755/1786, Noorddijk 1761/1762, Haarlem 1791, Nieuwe Pekela 1796) + transparant gelabelde historische monografielijn (Gen 13–16, ca. 1520–1677: Ter Apel, Werlte, Emmen & Lepel). Friesland (AlleFriezen/Tresoar) toegevoegd: dopen in Dokkum en Leeuwarden vanaf 1767; voor de schippersfamilie De Haan zijn nog geen Friese dopen gevonden.",
+      "next": "Voor verdere primaire onderbouwing vóór 1680: Groninger Huwelijkscontracten & ORA Westerwolde, Drentse Etstoel/Goorspraken, Friese Stemcohieren en Duitse Matricula (Meppen/Twist/Werlte/Heede)."
     },
     {
       "source": "Bevolkingsregisters (1850–1939)",
@@ -5084,6 +7603,12 @@
       "status": "Nog te doen",
       "result": "Collectie Overijssel (Oude Vischmarkt), NHA (Klein Heiligland), Groningen (Korreweg) en CODA.",
       "next": "Rechtenvrije straatfoto's en familieportretten verzamelen in site/images/."
+    },
+    {
+      "source": "Gevangenis-, politie- en rechtbankregisters",
+      "status": "Gecheckt (indexen)",
+      "result": "Geen veroordeling of gevangenschap wegens een misdrijf met zekerheid aan een directe voorouder te koppelen; wel veel naamgenoten.",
+      "next": "Originele registers en vonnissen nalezen; CABR-dossiers inzien bij het Nationaal Archief."
     }
   ],
   "places": [
@@ -5096,9 +7621,10 @@
       "kind": "nl",
       "major": true,
       "branches": [
-        "wijngaard-zierts"
+        "wijngaard-zierts",
+        "wams-post"
       ],
-      "min_year": 1655,
+      "min_year": 1520,
       "max_year": 2022,
       "entries": [
         {
@@ -5200,6 +7726,62 @@
           "min_year": 1660,
           "max_year": 1708,
           "occupation": null
+        },
+        {
+          "person_id": "evert_jans_batteram",
+          "is_relative": false,
+          "name": "Evert Jans Batteram",
+          "branch": "wams-post",
+          "generation": 8,
+          "roles": [
+            "DTB-huwelijk (1810)"
+          ],
+          "years": "1785–1853",
+          "min_year": 1785,
+          "max_year": 1853,
+          "occupation": "Bakker te Bunde"
+        },
+        {
+          "person_id": "wilhelmina_katharina_van_uffel",
+          "is_relative": false,
+          "name": "Wilhelmina Katharina van Uffel",
+          "branch": "wams-post",
+          "generation": 8,
+          "roles": [
+            "DTB-huwelijk (1810)"
+          ],
+          "years": "1786",
+          "min_year": 1786,
+          "max_year": 1786,
+          "occupation": null
+        },
+        {
+          "person_id": "coert_johans_lepel",
+          "is_relative": false,
+          "name": "Coert Johans Lepel",
+          "branch": "wijngaard-zierts",
+          "generation": 15,
+          "roles": [
+            "Bierbrouwer te Groningen"
+          ],
+          "years": "1556–1604",
+          "min_year": 1556,
+          "max_year": 1604,
+          "occupation": "Bierbrouwer te Groningen & landdagscomparant van Drenthe (1598)"
+        },
+        {
+          "person_id": "johan_hinricksz_lepel",
+          "is_relative": false,
+          "name": "Johan Hinricksz Lepel",
+          "branch": "wijngaard-zierts",
+          "generation": 16,
+          "roles": [
+            "Burger van Groningen & leenman"
+          ],
+          "years": "1520–1561",
+          "min_year": 1520,
+          "max_year": 1561,
+          "occupation": "Burger van Groningen & leenman van het goed Peringe (1542 & 1556)"
         }
       ]
     },
@@ -5576,6 +8158,34 @@
           "min_year": 1707,
           "max_year": 1707,
           "occupation": null
+        },
+        {
+          "person_id": "tie_nieborg",
+          "is_relative": false,
+          "name": "Tie Nieborg",
+          "branch": "wijngaard-zierts",
+          "generation": 6,
+          "years": "1876",
+          "min_year": 1876,
+          "max_year": 1876,
+          "occupation": null,
+          "roles": [
+            "Vermeld"
+          ]
+        },
+        {
+          "person_id": "fennegien_meelker",
+          "is_relative": false,
+          "name": "Fennegien Meelker",
+          "branch": "wijngaard-zierts",
+          "generation": 6,
+          "years": "1876",
+          "min_year": 1876,
+          "max_year": 1876,
+          "occupation": null,
+          "roles": [
+            "Vermeld"
+          ]
         }
       ]
     },
@@ -5590,7 +8200,7 @@
       "branches": [
         "wijngaard-zierts"
       ],
-      "min_year": 1879,
+      "min_year": 1878,
       "max_year": 1879,
       "entries": [
         {
@@ -5605,6 +8215,34 @@
           "occupation": null,
           "roles": [
             "Geboren"
+          ]
+        },
+        {
+          "person_id": "menso_bult",
+          "is_relative": false,
+          "name": "Menso Bult",
+          "branch": "wijngaard-zierts",
+          "generation": 6,
+          "years": "1878",
+          "min_year": 1878,
+          "max_year": 1878,
+          "occupation": null,
+          "roles": [
+            "Vermeld"
+          ]
+        },
+        {
+          "person_id": "elsien_borst",
+          "is_relative": false,
+          "name": "Elsien Borst",
+          "branch": "wijngaard-zierts",
+          "generation": 6,
+          "years": "1878",
+          "min_year": 1878,
+          "max_year": 1878,
+          "occupation": null,
+          "roles": [
+            "Vermeld"
           ]
         }
       ]
@@ -5679,6 +8317,34 @@
           "occupation": "Arbeider",
           "roles": [
             "Geboren"
+          ]
+        },
+        {
+          "person_id": "berend_van_der_laan",
+          "is_relative": false,
+          "name": "Berend van der Laan",
+          "branch": "wams-post",
+          "generation": 6,
+          "years": "1867",
+          "min_year": 1867,
+          "max_year": 1867,
+          "occupation": "Voerman",
+          "roles": [
+            "Vermeld"
+          ]
+        },
+        {
+          "person_id": "zwaantje_smilde",
+          "is_relative": false,
+          "name": "Zwaantje Smilde",
+          "branch": "wams-post",
+          "generation": 6,
+          "years": "1867",
+          "min_year": 1867,
+          "max_year": 1867,
+          "occupation": null,
+          "roles": [
+            "Vermeld"
           ]
         }
       ]
@@ -5985,7 +8651,7 @@
         "akkerman-hollak",
         "wijngaard-zierts"
       ],
-      "min_year": 1845,
+      "min_year": 1760,
       "max_year": 1987,
       "entries": [
         {
@@ -6031,17 +8697,149 @@
           ]
         },
         {
+          "person_id": "hendrikus_verkennis",
+          "is_relative": false,
+          "name": "Hendrikus (Henricus) Verkennis",
+          "branch": "akkerman-hollak",
+          "generation": 7,
+          "years": "ca. 1807",
+          "min_year": 1807,
+          "max_year": 1848,
+          "occupation": "Flankeur (1834), later rijksveldwachter",
+          "roles": [
+            "Geboren",
+            "Trouwde (1834)"
+          ]
+        },
+        {
+          "person_id": "janna_stavinga",
+          "is_relative": false,
+          "name": "Janna Wouters Stavinga",
+          "branch": "akkerman-hollak",
+          "generation": 7,
+          "years": "1807–1859",
+          "min_year": 1807,
+          "max_year": 1859,
+          "occupation": null,
+          "roles": [
+            "Geboren",
+            "Overleden"
+          ]
+        },
+        {
+          "person_id": "douwe_verkennis",
+          "is_relative": false,
+          "name": "Douwe Verkennis",
+          "branch": "akkerman-hollak",
+          "generation": 8,
+          "years": "1769–1833",
+          "min_year": 1769,
+          "max_year": 1833,
+          "occupation": "Turfdrager (1812)",
+          "roles": [
+            "Geboren",
+            "Overleden"
+          ]
+        },
+        {
+          "person_id": "aafke_jans",
+          "is_relative": false,
+          "name": "Aafke Jans",
+          "branch": "akkerman-hollak",
+          "generation": 8,
+          "years": "1804–1851",
+          "min_year": 1804,
+          "max_year": 1851,
+          "occupation": null,
+          "roles": [
+            "Trouwde (1804)",
+            "Overleden"
+          ]
+        },
+        {
+          "person_id": "wouter_stavinga",
+          "is_relative": false,
+          "name": "Wouter Ernst Stavinga",
+          "branch": "akkerman-hollak",
+          "generation": 8,
+          "years": "1775–1829",
+          "min_year": 1775,
+          "max_year": 1829,
+          "occupation": "Kuiper",
+          "roles": [
+            "Geboren",
+            "Overleden"
+          ]
+        },
+        {
+          "person_id": "janke_leep",
+          "is_relative": false,
+          "name": "Janke Jans Leep",
+          "branch": "akkerman-hollak",
+          "generation": 8,
+          "years": "1829",
+          "min_year": 1829,
+          "max_year": 1834,
+          "occupation": null,
+          "roles": [
+            "Woonde"
+          ]
+        },
+        {
+          "person_id": "elisabeth_douwes",
+          "is_relative": false,
+          "name": "(Anna) Elisabeth Douwes",
+          "branch": "akkerman-hollak",
+          "generation": 9,
+          "years": "1760–1770",
+          "min_year": 1760,
+          "max_year": 1770,
+          "occupation": null,
+          "roles": [
+            "Woonde"
+          ]
+        },
+        {
+          "person_id": "ernst_stavinga",
+          "is_relative": false,
+          "name": "Ernst Lourens Stavinga",
+          "branch": "akkerman-hollak",
+          "generation": 9,
+          "years": "1773",
+          "min_year": 1773,
+          "max_year": 1773,
+          "occupation": null,
+          "roles": [
+            "Woonde"
+          ]
+        },
+        {
+          "person_id": "grietje_eelkema",
+          "is_relative": false,
+          "name": "Grietje (Eelkes) Eelkema",
+          "branch": "akkerman-hollak",
+          "generation": 9,
+          "years": "1773",
+          "min_year": 1773,
+          "max_year": 1773,
+          "occupation": null,
+          "roles": [
+            "Woonde"
+          ]
+        },
+        {
           "person_id": "betje_verkennis",
           "is_relative": false,
           "name": "Betje Verkennis",
           "branch": "akkerman-hollak",
           "generation": 6,
-          "years": "1845",
+          "years": "1845–1935",
           "min_year": 1845,
-          "max_year": 1845,
+          "max_year": 1935,
           "occupation": "Stroohoedenmaakster",
           "roles": [
-            "Geboren"
+            "Geboren",
+            "Overleden"
           ]
         }
       ]
@@ -6216,6 +9014,34 @@
           "occupation": "Schipper, later tapper",
           "roles": [
             "Woonde (1874)"
+          ]
+        },
+        {
+          "person_id": "johannes_harmannus_zierts",
+          "is_relative": false,
+          "name": "Johannes Harmannus Zierts",
+          "branch": "wijngaard-zierts",
+          "generation": 7,
+          "years": "1851",
+          "min_year": 1851,
+          "max_year": 1851,
+          "occupation": "Schipper",
+          "roles": [
+            "Vermeld"
+          ]
+        },
+        {
+          "person_id": "jantien_klaucke",
+          "is_relative": false,
+          "name": "Jantien Klaucke",
+          "branch": "wijngaard-zierts",
+          "generation": 7,
+          "years": "1851",
+          "min_year": 1851,
+          "max_year": 1851,
+          "occupation": null,
+          "roles": [
+            "Vermeld"
           ]
         }
       ]
@@ -6511,6 +9337,90 @@
           "roles": [
             "Geboren (zijtak)"
           ]
+        },
+        {
+          "person_id": "hermanus_vockink",
+          "is_relative": false,
+          "name": "Hermanus Vockink",
+          "branch": "akkerman-hollak",
+          "generation": 8,
+          "years": "1837",
+          "min_year": 1837,
+          "max_year": 1837,
+          "occupation": "Koperslager",
+          "roles": [
+            "Vermeld"
+          ]
+        },
+        {
+          "person_id": "catharina_ruberg",
+          "is_relative": false,
+          "name": "Catharina Ruberg",
+          "branch": "akkerman-hollak",
+          "generation": 8,
+          "years": "1837",
+          "min_year": 1837,
+          "max_year": 1837,
+          "occupation": null,
+          "roles": [
+            "Vermeld"
+          ]
+        },
+        {
+          "person_id": "gerrit_van_poorten",
+          "is_relative": false,
+          "name": "Gerrit van Poorten",
+          "branch": "kutterik-rolwes",
+          "generation": 7,
+          "years": "1857",
+          "min_year": 1857,
+          "max_year": 1857,
+          "occupation": null,
+          "roles": [
+            "Vermeld"
+          ]
+        },
+        {
+          "person_id": "johanna_jansen",
+          "is_relative": false,
+          "name": "Johanna Jansen",
+          "branch": "kutterik-rolwes",
+          "generation": 7,
+          "years": "1857",
+          "min_year": 1857,
+          "max_year": 1857,
+          "occupation": null,
+          "roles": [
+            "Vermeld"
+          ]
+        },
+        {
+          "person_id": "antonius_bos",
+          "is_relative": false,
+          "name": "Antonius Bos",
+          "branch": "akkerman-hollak",
+          "generation": 7,
+          "years": "1877",
+          "min_year": 1877,
+          "max_year": 1877,
+          "occupation": null,
+          "roles": [
+            "Vermeld"
+          ]
+        },
+        {
+          "person_id": "maria_adriana_van_velthoven",
+          "is_relative": false,
+          "name": "Maria Adriana van Velthoven",
+          "branch": "akkerman-hollak",
+          "generation": 7,
+          "years": "1877",
+          "min_year": 1877,
+          "max_year": 1877,
+          "occupation": null,
+          "roles": [
+            "Vermeld"
+          ]
         }
       ]
     },
@@ -6613,6 +9523,34 @@
           "occupation": "Boerenmeid",
           "roles": [
             "Geboren"
+          ]
+        },
+        {
+          "person_id": "hendrikus_lankhorst",
+          "is_relative": false,
+          "name": "Hendrikus Lankhorst",
+          "branch": "kutterik-rolwes",
+          "generation": 7,
+          "years": "1830",
+          "min_year": 1830,
+          "max_year": 1830,
+          "occupation": null,
+          "roles": [
+            "Vermeld"
+          ]
+        },
+        {
+          "person_id": "gerritdina_kolkmans",
+          "is_relative": false,
+          "name": "Gerritdina Kolkmans",
+          "branch": "kutterik-rolwes",
+          "generation": 7,
+          "years": "1830",
+          "min_year": 1830,
+          "max_year": 1830,
+          "occupation": null,
+          "roles": [
+            "Vermeld"
           ]
         }
       ]
@@ -6775,6 +9713,90 @@
           "roles": [
             "Overleden"
           ]
+        },
+        {
+          "person_id": "gerhardus_hermannus_rolwes",
+          "is_relative": false,
+          "name": "Gerhardus Hermannus Rolwes",
+          "branch": "kutterik-rolwes",
+          "generation": 7,
+          "years": "1857",
+          "min_year": 1857,
+          "max_year": 1857,
+          "occupation": "Arbeider",
+          "roles": [
+            "Vermeld"
+          ]
+        },
+        {
+          "person_id": "maria_catharina_bruns",
+          "is_relative": false,
+          "name": "Maria Catharina Bruns",
+          "branch": "kutterik-rolwes",
+          "generation": 7,
+          "years": "1857",
+          "min_year": 1857,
+          "max_year": 1857,
+          "occupation": "Arbeidster",
+          "roles": [
+            "Vermeld"
+          ]
+        },
+        {
+          "person_id": "johann_theodor_albers",
+          "is_relative": false,
+          "name": "Johann Theodor Albers",
+          "branch": "kutterik-rolwes",
+          "generation": 7,
+          "years": "1857",
+          "min_year": 1857,
+          "max_year": 1857,
+          "occupation": "Arbeider",
+          "roles": [
+            "Vermeld"
+          ]
+        },
+        {
+          "person_id": "maria_gesina_sivers",
+          "is_relative": false,
+          "name": "Maria Gesina Sivers",
+          "branch": "kutterik-rolwes",
+          "generation": 7,
+          "years": "1857",
+          "min_year": 1857,
+          "max_year": 1857,
+          "occupation": null,
+          "roles": [
+            "Vermeld"
+          ]
+        },
+        {
+          "person_id": "jan_willem_peters",
+          "is_relative": false,
+          "name": "Jan Willem Peters",
+          "branch": "kutterik-rolwes",
+          "generation": 6,
+          "years": "1886",
+          "min_year": 1886,
+          "max_year": 1886,
+          "occupation": "Arbeider",
+          "roles": [
+            "Vermeld"
+          ]
+        },
+        {
+          "person_id": "jantjen_kroezen",
+          "is_relative": false,
+          "name": "Jantjen Kroezen",
+          "branch": "kutterik-rolwes",
+          "generation": 6,
+          "years": "1886",
+          "min_year": 1886,
+          "max_year": 1886,
+          "occupation": "Arbeidster",
+          "roles": [
+            "Vermeld"
+          ]
         }
       ]
     },
@@ -6879,7 +9901,7 @@
       "branches": [
         "wams-post"
       ],
-      "min_year": 1815,
+      "min_year": 1791,
       "max_year": 1948,
       "entries": [
         {
@@ -6997,17 +10019,133 @@
           ]
         },
         {
+          "person_id": "meijert_wagemaker_1824",
+          "is_relative": false,
+          "name": "Meijert Wagemaker",
+          "branch": "wams-post",
+          "generation": 7,
+          "years": "ca. 1824",
+          "min_year": 1824,
+          "max_year": 1854,
+          "occupation": "Arbeider (1854)",
+          "roles": [
+            "Geboren",
+            "Trouwde (1854)"
+          ]
+        },
+        {
+          "person_id": "pietertje_kippenbroek",
+          "is_relative": false,
+          "name": "Pietertje Kippenbroek",
+          "branch": "wams-post",
+          "generation": 7,
+          "years": "1828–1881",
+          "min_year": 1828,
+          "max_year": 1881,
+          "occupation": null,
+          "roles": [
+            "Geboren",
+            "Overleden"
+          ]
+        },
+        {
+          "person_id": "cornelis_wagemaker",
+          "is_relative": false,
+          "name": "Cornelis Wagemaker",
+          "branch": "wams-post",
+          "generation": 8,
+          "years": "1799–1891",
+          "min_year": 1799,
+          "max_year": 1891,
+          "occupation": "Landman",
+          "roles": [
+            "Geboren",
+            "Overleden"
+          ]
+        },
+        {
+          "person_id": "geertje_de_jong",
+          "is_relative": false,
+          "name": "Geertje de Jong",
+          "branch": "wams-post",
+          "generation": 8,
+          "years": "1854",
+          "min_year": 1854,
+          "max_year": 1854,
+          "occupation": null,
+          "roles": [
+            "Vermeld"
+          ]
+        },
+        {
+          "person_id": "dirk_kippenbroek",
+          "is_relative": false,
+          "name": "Dirk Kippenbroek",
+          "branch": "wams-post",
+          "generation": 8,
+          "years": "1854",
+          "min_year": 1854,
+          "max_year": 1854,
+          "occupation": null,
+          "roles": [
+            "Vermeld"
+          ]
+        },
+        {
+          "person_id": "reintje_van_groningen",
+          "is_relative": false,
+          "name": "Reintje (Reinouw) van Groningen a Stuling",
+          "branch": "wams-post",
+          "generation": 8,
+          "years": "1854",
+          "min_year": 1854,
+          "max_year": 1854,
+          "occupation": null,
+          "roles": [
+            "Vermeld"
+          ]
+        },
+        {
+          "person_id": "meijert_wagemaker_sr",
+          "is_relative": false,
+          "name": "Meijert Wagemaker (senior)",
+          "branch": "wams-post",
+          "generation": 9,
+          "years": "1814",
+          "min_year": 1814,
+          "max_year": 1814,
+          "occupation": "Boer (1814)",
+          "roles": [
+            "Woonde"
+          ]
+        },
+        {
+          "person_id": "gerbrig_kooij",
+          "is_relative": false,
+          "name": "Gerbrig Pieters Kooij",
+          "branch": "wams-post",
+          "generation": 9,
+          "years": "1814",
+          "min_year": 1814,
+          "max_year": 1814,
+          "occupation": null,
+          "roles": [
+            "Woonde"
+          ]
+        },
+        {
           "person_id": "geertje_meijerts_wagemaker",
           "is_relative": false,
           "name": "Geertje Meijerts Wagemaker",
           "branch": "wams-post",
           "generation": 8,
-          "years": "Gen 8",
-          "min_year": null,
-          "max_year": null,
+          "years": "ca. 1791",
+          "min_year": 1791,
+          "max_year": 1851,
           "occupation": "Boerin (op Wieringen)",
           "roles": [
-            "Boerin (na 1825)"
+            "Geboren",
+            "Trouwde (1814)"
           ]
         }
       ]
@@ -7379,6 +10517,34 @@
           "roles": [
             "Geboren"
           ]
+        },
+        {
+          "person_id": "berend_bouman",
+          "is_relative": false,
+          "name": "Berend Bouman",
+          "branch": "kutterik-rolwes",
+          "generation": 7,
+          "years": "1829",
+          "min_year": 1829,
+          "max_year": 1829,
+          "occupation": "Dagloner",
+          "roles": [
+            "Vermeld"
+          ]
+        },
+        {
+          "person_id": "jacomine_teunissen",
+          "is_relative": false,
+          "name": "Jacomine Teunissen",
+          "branch": "kutterik-rolwes",
+          "generation": 7,
+          "years": "1829",
+          "min_year": 1829,
+          "max_year": 1829,
+          "occupation": null,
+          "roles": [
+            "Vermeld"
+          ]
         }
       ]
     },
@@ -7408,6 +10574,34 @@
           "occupation": null,
           "roles": [
             "Geboren"
+          ]
+        },
+        {
+          "person_id": "jan_tap",
+          "is_relative": false,
+          "name": "Jan Tap",
+          "branch": "akkerman-hollak",
+          "generation": 7,
+          "years": "1843",
+          "min_year": 1843,
+          "max_year": 1843,
+          "occupation": "Arbeider",
+          "roles": [
+            "Vermeld"
+          ]
+        },
+        {
+          "person_id": "elisabeth_jager",
+          "is_relative": false,
+          "name": "Elisabeth Jager",
+          "branch": "akkerman-hollak",
+          "generation": 7,
+          "years": "1843",
+          "min_year": 1843,
+          "max_year": 1843,
+          "occupation": null,
+          "roles": [
+            "Vermeld"
           ]
         }
       ]
@@ -7452,6 +10646,34 @@
           "occupation": "Arbeider / warmoezenier",
           "roles": [
             "Geboren"
+          ]
+        },
+        {
+          "person_id": "jan_van_beek",
+          "is_relative": false,
+          "name": "Jan van Beek",
+          "branch": "akkerman-hollak",
+          "generation": 7,
+          "years": "1841",
+          "min_year": 1841,
+          "max_year": 1841,
+          "occupation": "Arbeider",
+          "roles": [
+            "Vermeld"
+          ]
+        },
+        {
+          "person_id": "hendrina_janssen",
+          "is_relative": false,
+          "name": "Hendrina Janssen",
+          "branch": "akkerman-hollak",
+          "generation": 7,
+          "years": "1841",
+          "min_year": 1841,
+          "max_year": 1841,
+          "occupation": null,
+          "roles": [
+            "Vermeld"
           ]
         }
       ]
@@ -7583,6 +10805,90 @@
           "roles": [
             "Trouwde (1824)"
           ]
+        },
+        {
+          "person_id": "johannes_simon_huinck",
+          "is_relative": false,
+          "name": "Johannes Simon Huinck",
+          "branch": "akkerman-hollak",
+          "generation": 7,
+          "years": "1872",
+          "min_year": 1872,
+          "max_year": 1872,
+          "occupation": null,
+          "roles": [
+            "Vermeld"
+          ]
+        },
+        {
+          "person_id": "christina_geertruida_de_graaf",
+          "is_relative": false,
+          "name": "Christina Geertruida de Graaf",
+          "branch": "akkerman-hollak",
+          "generation": 7,
+          "years": "1872",
+          "min_year": 1872,
+          "max_year": 1872,
+          "occupation": null,
+          "roles": [
+            "Vermeld"
+          ]
+        },
+        {
+          "person_id": "johannes_hendrikus_huinck",
+          "is_relative": false,
+          "name": "Johannes Hendrikus Huinck",
+          "branch": "akkerman-hollak",
+          "generation": 8,
+          "years": "1844",
+          "min_year": 1844,
+          "max_year": 1844,
+          "occupation": null,
+          "roles": [
+            "Vermeld"
+          ]
+        },
+        {
+          "person_id": "maria_cornelia_omens",
+          "is_relative": false,
+          "name": "Maria Cornelia Omens",
+          "branch": "akkerman-hollak",
+          "generation": 8,
+          "years": "1844",
+          "min_year": 1844,
+          "max_year": 1844,
+          "occupation": null,
+          "roles": [
+            "Vermeld"
+          ]
+        },
+        {
+          "person_id": "willem_de_graaf",
+          "is_relative": false,
+          "name": "Willem de Graaf",
+          "branch": "akkerman-hollak",
+          "generation": 8,
+          "years": "1844",
+          "min_year": 1844,
+          "max_year": 1844,
+          "occupation": null,
+          "roles": [
+            "Vermeld"
+          ]
+        },
+        {
+          "person_id": "hendrika_kragting",
+          "is_relative": false,
+          "name": "Hendrika Kragting",
+          "branch": "akkerman-hollak",
+          "generation": 8,
+          "years": "1844",
+          "min_year": 1844,
+          "max_year": 1844,
+          "occupation": null,
+          "roles": [
+            "Vermeld"
+          ]
         }
       ]
     },
@@ -7668,6 +10974,34 @@
           "occupation": null,
           "roles": [
             "Geboren"
+          ]
+        },
+        {
+          "person_id": "willem_lamping",
+          "is_relative": false,
+          "name": "Willem Lamping",
+          "branch": "wams-post",
+          "generation": 7,
+          "years": "1842",
+          "min_year": 1842,
+          "max_year": 1842,
+          "occupation": null,
+          "roles": [
+            "Vermeld"
+          ]
+        },
+        {
+          "person_id": "maartje_van_spijk",
+          "is_relative": false,
+          "name": "Maartje van Spijk",
+          "branch": "wams-post",
+          "generation": 7,
+          "years": "1842",
+          "min_year": 1842,
+          "max_year": 1842,
+          "occupation": null,
+          "roles": [
+            "Vermeld"
           ]
         }
       ]
@@ -7936,7 +11270,7 @@
         "wijngaard-zierts"
       ],
       "min_year": 1680,
-      "max_year": 1718,
+      "max_year": 1844,
       "entries": [
         {
           "person_id": "tomas_ebels",
@@ -7951,6 +11285,34 @@
           "min_year": 1680,
           "max_year": 1718,
           "occupation": null
+        },
+        {
+          "person_id": "albert_homan",
+          "is_relative": false,
+          "name": "Albert Homan",
+          "branch": "wijngaard-zierts",
+          "generation": 7,
+          "years": "1844",
+          "min_year": 1844,
+          "max_year": 1844,
+          "occupation": "Landbouwer",
+          "roles": [
+            "Vermeld"
+          ]
+        },
+        {
+          "person_id": "derkien_flikker",
+          "is_relative": false,
+          "name": "Derkien Flikker",
+          "branch": "wijngaard-zierts",
+          "generation": 7,
+          "years": "1844",
+          "min_year": 1844,
+          "max_year": 1844,
+          "occupation": null,
+          "roles": [
+            "Vermeld"
+          ]
         }
       ]
     },
@@ -8111,7 +11473,7 @@
       "branches": [
         "wijngaard-zierts"
       ],
-      "min_year": 1694,
+      "min_year": 1665,
       "max_year": 1868,
       "entries": [
         {
@@ -8197,6 +11559,20 @@
           "min_year": 1700,
           "max_year": 1700,
           "occupation": null
+        },
+        {
+          "person_id": "jacob_wilkes",
+          "is_relative": false,
+          "name": "Jacob Wilkes",
+          "branch": "wijngaard-zierts",
+          "generation": 12,
+          "roles": [
+            "Vermeld (1725)"
+          ],
+          "years": "1665",
+          "min_year": 1665,
+          "max_year": 1665,
+          "occupation": null
         }
       ]
     },
@@ -8211,7 +11587,7 @@
       "branches": [
         "wijngaard-zierts"
       ],
-      "min_year": 1750,
+      "min_year": 1690,
       "max_year": 1825,
       "entries": [
         {
@@ -8255,6 +11631,34 @@
           "min_year": null,
           "max_year": null,
           "occupation": null
+        },
+        {
+          "person_id": "jan_geerts_stuut",
+          "is_relative": false,
+          "name": "Jan Geerts Stuut",
+          "branch": "wijngaard-zierts",
+          "generation": 11,
+          "roles": [
+            "Landgebruiker & substituut-wedman"
+          ],
+          "years": "1690–1762",
+          "min_year": 1690,
+          "max_year": 1762,
+          "occupation": "Landgebruiker & substituut-wedman"
+        },
+        {
+          "person_id": "trijntje_berends_wegman",
+          "is_relative": false,
+          "name": "Trijntje Berends Wegman",
+          "branch": "wijngaard-zierts",
+          "generation": 11,
+          "roles": [
+            "Doop dochter (1721)"
+          ],
+          "years": "1695",
+          "min_year": 1695,
+          "max_year": 1695,
+          "occupation": null
         }
       ]
     },
@@ -8269,7 +11673,7 @@
       "branches": [
         "wijngaard-zierts"
       ],
-      "min_year": 1693,
+      "min_year": 1665,
       "max_year": 1731,
       "entries": [
         {
@@ -8312,6 +11716,34 @@
           "years": "1693",
           "min_year": 1693,
           "max_year": 1693,
+          "occupation": null
+        },
+        {
+          "person_id": "jacob_wilkes",
+          "is_relative": false,
+          "name": "Jacob Wilkes",
+          "branch": "wijngaard-zierts",
+          "generation": 12,
+          "roles": [
+            "Huwelijkscontract (1693)"
+          ],
+          "years": "1665",
+          "min_year": 1665,
+          "max_year": 1665,
+          "occupation": null
+        },
+        {
+          "person_id": "antie_jacobs_boeckholt",
+          "is_relative": false,
+          "name": "Antie Jacobs Boeckholt",
+          "branch": "wijngaard-zierts",
+          "generation": 12,
+          "roles": [
+            "Huwelijkscontract (1693)"
+          ],
+          "years": "1668",
+          "min_year": 1668,
+          "max_year": 1668,
           "occupation": null
         }
       ]
@@ -8385,8 +11817,8 @@
       "branches": [
         "wams-post"
       ],
-      "min_year": 1815,
-      "max_year": 1815,
+      "min_year": 1785,
+      "max_year": 1853,
       "entries": [
         {
           "person_id": "margaretha_friderika_batteram",
@@ -8401,6 +11833,468 @@
           "min_year": 1815,
           "max_year": 1815,
           "occupation": "Dienstmeid"
+        },
+        {
+          "person_id": "evert_jans_batteram",
+          "is_relative": false,
+          "name": "Evert Jans Batteram",
+          "branch": "wams-post",
+          "generation": 8,
+          "roles": [
+            "Bakker te Bunde"
+          ],
+          "years": "1785–1853",
+          "min_year": 1785,
+          "max_year": 1853,
+          "occupation": "Bakker te Bunde"
+        },
+        {
+          "person_id": "wilhelmina_katharina_van_uffel",
+          "is_relative": false,
+          "name": "Wilhelmina Katharina van Uffel",
+          "branch": "wams-post",
+          "generation": 8,
+          "roles": [
+            "Woonde in Bunde (DE)"
+          ],
+          "years": "1786",
+          "min_year": 1786,
+          "max_year": 1786,
+          "occupation": null
+        }
+      ]
+    },
+    {
+      "name": "Ter Apel (Klooster)",
+      "region": "Groningen",
+      "lat": 52.876,
+      "lon": 7.068,
+      "kind": "nl",
+      "id": "ter_apel",
+      "major": false,
+      "branches": [
+        "wijngaard-zierts"
+      ],
+      "min_year": 1563,
+      "max_year": 1677,
+      "entries": [
+        {
+          "person_id": "ds_johannes_meijer",
+          "is_relative": false,
+          "name": "Ds. Johannes Meijer",
+          "branch": "wijngaard-zierts",
+          "generation": 13,
+          "roles": [
+            "Predikant Klooster Ter Apel (1638–1677)"
+          ],
+          "years": "1609–1677",
+          "min_year": 1609,
+          "max_year": 1677,
+          "occupation": "3e hervormde predikant & econoom van Klooster Ter Apel en Sellingen (1638–1677)"
+        },
+        {
+          "person_id": "sara_emmen",
+          "is_relative": false,
+          "name": "Sara Emmen",
+          "branch": "wijngaard-zierts",
+          "generation": 13,
+          "roles": [
+            "Overleden (1657)"
+          ],
+          "years": "1622–1657",
+          "min_year": 1622,
+          "max_year": 1657,
+          "occupation": null
+        },
+        {
+          "person_id": "ds_hermannus_meier",
+          "is_relative": false,
+          "name": "Ds. Hermannus Meier",
+          "branch": "wijngaard-zierts",
+          "generation": 14,
+          "roles": [
+            "Predikant Klooster Ter Apel (1616–1637; eerder Werlte DE)"
+          ],
+          "years": "1563–1637",
+          "min_year": 1563,
+          "max_year": 1637,
+          "occupation": "Predikant te Werlte (1589–1614); predikant & administrator Klooster Ter Apel (1616–1637)"
+        },
+        {
+          "person_id": "hesychia_dresmann",
+          "is_relative": false,
+          "name": "Hesychia Dresmann",
+          "branch": "wijngaard-zierts",
+          "generation": 14,
+          "roles": [
+            "Verbonden via echtgenoot (oorspr. Werlte DE)"
+          ],
+          "years": "1570–1615",
+          "min_year": 1570,
+          "max_year": 1615,
+          "occupation": "1e echtgenote van ds. Hermannus Meier"
+        }
+      ]
+    },
+    {
+      "name": "Emmen",
+      "region": "Drenthe",
+      "lat": 52.785,
+      "lon": 6.897,
+      "kind": "nl",
+      "id": "emmen",
+      "major": false,
+      "branches": [
+        "wijngaard-zierts"
+      ],
+      "min_year": 1570,
+      "max_year": 1657,
+      "entries": [
+        {
+          "person_id": "sara_emmen",
+          "is_relative": false,
+          "name": "Sara Emmen",
+          "branch": "wijngaard-zierts",
+          "generation": 13,
+          "roles": [
+            "Geboren (1622)"
+          ],
+          "years": "1622–1657",
+          "min_year": 1622,
+          "max_year": 1657,
+          "occupation": null
+        },
+        {
+          "person_id": "everhard_warners_emmen",
+          "is_relative": false,
+          "name": "Everhard Warners Emmen (Mullingha)",
+          "branch": "wijngaard-zierts",
+          "generation": 14,
+          "roles": [
+            "Schulte van Emmen (1625–1653)"
+          ],
+          "years": "1594–1654",
+          "min_year": 1594,
+          "max_year": 1654,
+          "occupation": "Schulte (schout) van Emmen, Odoorn en Roswinkel (1625–1653)"
+        },
+        {
+          "person_id": "margaretha_coerts_lepel",
+          "is_relative": false,
+          "name": "Margaretha Coerts Lepel",
+          "branch": "wijngaard-zierts",
+          "generation": 14,
+          "roles": [
+            "Overleden (1652)"
+          ],
+          "years": "1592–1652",
+          "min_year": 1592,
+          "max_year": 1652,
+          "occupation": null
+        },
+        {
+          "person_id": "warner_evers_mullingha",
+          "is_relative": false,
+          "name": "Warner Evers (Mullingha)",
+          "branch": "wijngaard-zierts",
+          "generation": 15,
+          "roles": [
+            "Etstoel Drenthe (1596/1598)"
+          ],
+          "years": "1570–1616",
+          "min_year": 1570,
+          "max_year": 1616,
+          "occupation": "Eigenerfde landbouwer & lid van de Etstoel van Drenthe (Zuidenveld, 1596/1598)"
+        }
+      ]
+    },
+    {
+      "name": "Borger",
+      "region": "Drenthe",
+      "lat": 52.923,
+      "lon": 6.792,
+      "kind": "nl",
+      "id": "borger",
+      "major": false,
+      "branches": [
+        "wijngaard-zierts"
+      ],
+      "min_year": 1520,
+      "max_year": 1652,
+      "entries": [
+        {
+          "person_id": "margaretha_coerts_lepel",
+          "is_relative": false,
+          "name": "Margaretha Coerts Lepel",
+          "branch": "wijngaard-zierts",
+          "generation": 14,
+          "roles": [
+            "Geboren (1592) & huwelijk (1614)"
+          ],
+          "years": "1592–1652",
+          "min_year": 1592,
+          "max_year": 1652,
+          "occupation": null
+        },
+        {
+          "person_id": "coert_johans_lepel",
+          "is_relative": false,
+          "name": "Coert Johans Lepel",
+          "branch": "wijngaard-zierts",
+          "generation": 15,
+          "roles": [
+            "Geboren (1556) & begraven (1604)"
+          ],
+          "years": "1556–1604",
+          "min_year": 1556,
+          "max_year": 1604,
+          "occupation": "Bierbrouwer te Groningen & landdagscomparant van Drenthe (1598)"
+        },
+        {
+          "person_id": "elsje_jans_hardenbergh",
+          "is_relative": false,
+          "name": "Elsje Jans Hardenbergh",
+          "branch": "wijngaard-zierts",
+          "generation": 15,
+          "roles": [
+            "Echtgenote Coert Johans Lepel"
+          ],
+          "years": "1550–1595",
+          "min_year": 1550,
+          "max_year": 1595,
+          "occupation": null
+        },
+        {
+          "person_id": "johan_hinricksz_lepel",
+          "is_relative": false,
+          "name": "Johan Hinricksz Lepel",
+          "branch": "wijngaard-zierts",
+          "generation": 16,
+          "roles": [
+            "Huwelijk ca. 1555"
+          ],
+          "years": "1520–1561",
+          "min_year": 1520,
+          "max_year": 1561,
+          "occupation": "Burger van Groningen & leenman van het goed Peringe (1542 & 1556)"
+        },
+        {
+          "person_id": "sara_le_conte",
+          "is_relative": false,
+          "name": "Sara le Conte",
+          "branch": "wijngaard-zierts",
+          "generation": 16,
+          "roles": [
+            "Huwelijk ca. 1555"
+          ],
+          "years": "1531",
+          "min_year": 1531,
+          "max_year": 1531,
+          "occupation": "Dochter van Anthoine le Conte; m. ca. 1555 Borger"
+        }
+      ]
+    },
+    {
+      "name": "Eelde / Paterswolde",
+      "region": "Drenthe",
+      "lat": 53.133,
+      "lon": 6.565,
+      "kind": "nl",
+      "id": "eelde",
+      "major": false,
+      "branches": [
+        "wams-post"
+      ],
+      "min_year": 1725,
+      "max_year": 1802,
+      "entries": [
+        {
+          "person_id": "wilhelmina_katharina_van_uffel",
+          "is_relative": false,
+          "name": "Wilhelmina Katharina van Uffel",
+          "branch": "wams-post",
+          "generation": 8,
+          "roles": [
+            "Gedoopt (1786)"
+          ],
+          "years": "1786",
+          "min_year": 1786,
+          "max_year": 1786,
+          "occupation": null
+        },
+        {
+          "person_id": "christoffer_van_uffel",
+          "is_relative": false,
+          "name": "Christoffer van Uffel",
+          "branch": "wams-post",
+          "generation": 9,
+          "roles": [
+            "DTB-huwelijk & doop kinderen"
+          ],
+          "years": "1755–1802",
+          "min_year": 1755,
+          "max_year": 1802,
+          "occupation": null
+        },
+        {
+          "person_id": "roelfien_willems_biemold",
+          "is_relative": false,
+          "name": "Roelfien Willems Biemold",
+          "branch": "wams-post",
+          "generation": 9,
+          "roles": [
+            "Gedoopt (1755) & overleden"
+          ],
+          "years": "1755–1798",
+          "min_year": 1755,
+          "max_year": 1798,
+          "occupation": null
+        },
+        {
+          "person_id": "willem_berends_biemold",
+          "is_relative": false,
+          "name": "Willem Berends Biemold (Bijmhold)",
+          "branch": "wams-post",
+          "generation": 10,
+          "roles": [
+            "DTB-huwelijk & doop kinderen"
+          ],
+          "years": "1725",
+          "min_year": 1725,
+          "max_year": 1725,
+          "occupation": null
+        },
+        {
+          "person_id": "trijntje_jans_eelde",
+          "is_relative": false,
+          "name": "Trijntje Jans (echtg. Willem Biemold)",
+          "branch": "wams-post",
+          "generation": 10,
+          "roles": [
+            "DTB-huwelijk & doop kinderen"
+          ],
+          "years": "1728",
+          "min_year": 1728,
+          "max_year": 1728,
+          "occupation": null
+        }
+      ]
+    },
+    {
+      "name": "Rysum (Ostfriesland, DE)",
+      "region": "Brandenburg & Ostfriesland (DE)",
+      "lat": 53.379,
+      "lon": 7.032,
+      "kind": "de",
+      "id": "rysum",
+      "major": false,
+      "branches": [
+        "wijngaard-zierts"
+      ],
+      "min_year": null,
+      "max_year": null,
+      "entries": [
+        {
+          "person_id": "daniel_daniels_barenborg",
+          "is_relative": false,
+          "name": "Daniël Daniëls van Barenborg",
+          "branch": "wijngaard-zierts",
+          "generation": 10,
+          "roles": [
+            "Geboren (1720, secundaire bron)"
+          ],
+          "years": "Gen 10",
+          "min_year": null,
+          "max_year": null,
+          "occupation": "Landgebruiker"
+        }
+      ]
+    },
+    {
+      "name": "Heede (Emsland, DE)",
+      "region": "Brandenburg & Ostfriesland (DE)",
+      "lat": 52.993,
+      "lon": 7.302,
+      "kind": "de",
+      "id": "heede",
+      "major": false,
+      "branches": [
+        "wijngaard-zierts"
+      ],
+      "min_year": 1695,
+      "max_year": 1695,
+      "entries": [
+        {
+          "person_id": "trijntje_berends_wegman",
+          "is_relative": false,
+          "name": "Trijntje Berends Wegman",
+          "branch": "wijngaard-zierts",
+          "generation": 11,
+          "roles": [
+            "Geboren (Emsland, DE)"
+          ],
+          "years": "1695",
+          "min_year": 1695,
+          "max_year": 1695,
+          "occupation": null
+        }
+      ]
+    },
+    {
+      "id": "dokkum",
+      "name": "Dokkum",
+      "region": "Friesland",
+      "lat": 53.326,
+      "lon": 5.999,
+      "kind": "nl",
+      "major": false,
+      "branches": [
+        "akkerman-hollak"
+      ],
+      "min_year": 1774,
+      "max_year": 1794,
+      "entries": [
+        {
+          "person_id": "aafke_jans",
+          "is_relative": false,
+          "name": "Aafke Jans",
+          "branch": "akkerman-hollak",
+          "generation": 8,
+          "years": "1774",
+          "min_year": 1774,
+          "max_year": 1774,
+          "occupation": null,
+          "roles": [
+            "Geboren"
+          ]
+        },
+        {
+          "person_id": "jan_lourens",
+          "is_relative": false,
+          "name": "Jan Lourens",
+          "branch": "akkerman-hollak",
+          "generation": 9,
+          "years": "1774–1794",
+          "min_year": 1774,
+          "max_year": 1794,
+          "occupation": null,
+          "roles": [
+            "Woonde"
+          ]
+        },
+        {
+          "person_id": "tjietske_jacobus",
+          "is_relative": false,
+          "name": "Tjietske Jacobus",
+          "branch": "akkerman-hollak",
+          "generation": 9,
+          "years": "1774–1794",
+          "min_year": 1774,
+          "max_year": 1794,
+          "occupation": null,
+          "roles": [
+            "Woonde"
+          ]
         }
       ]
     }
@@ -8615,6 +12509,13 @@
       "branch": "akkerman-hollak",
       "label": "Prof. dr. Jan Hollak (Zwolle → Amsterdam)",
       "year": 1965
+    },
+    {
+      "from": "dokkum",
+      "to": "leeuwarden",
+      "branch": "akkerman-hollak",
+      "label": "Aafke Jans (Dokkum → Leeuwarden)",
+      "year": 1804
     }
   ],
   "journeys": [
@@ -9962,6 +13863,178 @@
           "label": "Dienstmeid; huwelijk met Jan Alvrigs Veldhuis"
         }
       ]
+    },
+    {
+      "key": "p:sara_emmen",
+      "person_id": "sara_emmen",
+      "is_relative": false,
+      "relative_id": null,
+      "name": "Sara Emmen",
+      "branch": "wijngaard-zierts",
+      "generation": 13,
+      "years": "1622–1657",
+      "min_year": 1622,
+      "max_year": 1657,
+      "role": null,
+      "stops": [
+        {
+          "place_id": "emmen",
+          "year": "1622",
+          "label": "Geboren in de schultenfamilie Emmen"
+        },
+        {
+          "place_id": "ter_apel",
+          "year": "1645–1657",
+          "label": "Echtgenote ds. Johannes Meijer op Klooster Ter Apel"
+        }
+      ]
+    },
+    {
+      "key": "p:margaretha_coerts_lepel",
+      "person_id": "margaretha_coerts_lepel",
+      "is_relative": false,
+      "relative_id": null,
+      "name": "Margaretha Coerts Lepel",
+      "branch": "wijngaard-zierts",
+      "generation": 14,
+      "years": "1592–1652",
+      "min_year": 1592,
+      "max_year": 1652,
+      "role": null,
+      "stops": [
+        {
+          "place_id": "borger",
+          "year": "1592–1614",
+          "label": "Geboren & huwelijk op 3 oktober 1614"
+        },
+        {
+          "place_id": "emmen",
+          "year": "1625–1652",
+          "label": "Echtgenote van schulte Everhard Warners Emmen"
+        }
+      ]
+    },
+    {
+      "key": "p:evert_jans_batteram",
+      "person_id": "evert_jans_batteram",
+      "is_relative": false,
+      "relative_id": null,
+      "name": "Evert Jans Batteram",
+      "branch": "wams-post",
+      "generation": 8,
+      "years": "1785–1828+",
+      "min_year": 1785,
+      "max_year": 1828,
+      "role": "Bakker te Bunde",
+      "stops": [
+        {
+          "place_id": "bunde",
+          "year": "ca. 1785",
+          "label": "Geboren in Bunde (Ostfriesland, DE); bakker"
+        },
+        {
+          "place_id": "groningen",
+          "year": "1810",
+          "label": "DTB-huwelijk met Wilmina Catrina van Uffel"
+        },
+        {
+          "place_id": "bunde",
+          "year": "1815–1828",
+          "label": "Terug naar Bunde; geboorte van de kinderen"
+        }
+      ]
+    },
+    {
+      "key": "p:wilhelmina_katharina_van_uffel",
+      "person_id": "wilhelmina_katharina_van_uffel",
+      "is_relative": false,
+      "relative_id": null,
+      "name": "Wilhelmina Katharina van Uffel",
+      "branch": "wams-post",
+      "generation": 8,
+      "years": "1786–1828+",
+      "min_year": 1786,
+      "max_year": 1828,
+      "role": null,
+      "stops": [
+        {
+          "place_id": "eelde",
+          "year": "1786",
+          "label": "Gedoopt op 30 april 1786 (Paterswolde)"
+        },
+        {
+          "place_id": "groningen",
+          "year": "1810",
+          "label": "DTB-huwelijk met bakker Evert Jans Batteram"
+        },
+        {
+          "place_id": "bunde",
+          "year": "1815–1828",
+          "label": "Vestiging in Bunde (Ostfriesland, DE)"
+        }
+      ]
+    },
+    {
+      "key": "p:aafke_jans",
+      "person_id": "aafke_jans",
+      "is_relative": false,
+      "relative_id": null,
+      "name": "Aafke Jans",
+      "branch": "akkerman-hollak",
+      "generation": 8,
+      "years": "1774–1851",
+      "min_year": 1774,
+      "max_year": 1851,
+      "role": null,
+      "stops": [
+        {
+          "place_id": "dokkum",
+          "year": "1774",
+          "label": "Geboren en gedoopt in Dokkum"
+        },
+        {
+          "place_id": "leeuwarden",
+          "year": "1804",
+          "label": "Huwelijk met Douwe Verkennis; overleden in 1851"
+        }
+      ]
+    }
+  ],
+  "lineages": [
+    {
+      "start": "johan_hinricksz_lepel",
+      "title": "Van de Lepels in Borger tot Wijngaard",
+      "subtitle": "Drenthe → Westerwolde → Groningen"
+    },
+    {
+      "start": "eise_lourens_de_haan",
+      "title": "Friese schippers naar Wieringen",
+      "subtitle": "Friesland → Wieringen → Den Helder"
+    },
+    {
+      "start": "jan_lourens",
+      "title": "Van Dokkum naar Zwolle",
+      "subtitle": "Dokkum → Leeuwarden → Zwolle"
+    },
+    {
+      "start": "willem_berends_biemold",
+      "title": "Via Ostfriesland terug naar Groningen",
+      "subtitle": "Eelde → Bunde → Vlagtwedde"
+    },
+    {
+      "start": "klaas_robers",
+      "title": "Uit Brandenburg naar de Veenkoloniën",
+      "subtitle": "Drohn → Noordbroek → Veendam"
+    },
+    {
+      "start": "henricus_josephus_rolwes_sr",
+      "title": "Van Meppen naar Zwolle",
+      "subtitle": "Hannover → Slagharen → Zwolle"
+    },
+    {
+      "start": "fredrik_kutterik",
+      "title": "De Kutteriks uit Wijhe",
+      "subtitle": "Wijhe → Zwolle"
     }
   ],
   "map_shapes": {
