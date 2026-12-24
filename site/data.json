@@ -813,6 +813,10 @@
       ],
       "signatures": [
         {
+          "image": "img/handtekening-katrinis_hilbertus_zierts-1874.jpg",
+          "caption": "Onder de huwelijksakte Haren 1874 · AlleGroningers"
+        },
+        {
           "image": "img/handtekening-katrinis_hilbertus_zierts-1896.jpg",
           "caption": "Onder de huwelijksakte Noorddijk 1896 · AlleGroningers"
         }
@@ -858,6 +862,10 @@
         "Overleed op 1 oktober 1905 in Groningen."
       ],
       "signatures": [
+        {
+          "image": "img/handtekening-engelina_dorothea_homan-1874.jpg",
+          "caption": "Onder de huwelijksakte Haren 1874 · AlleGroningers"
+        },
         {
           "image": "img/handtekening-engelina_dorothea_homan-1896.jpg",
           "caption": "Onder de huwelijksakte Noorddijk 1896 · AlleGroningers"
@@ -6201,9 +6209,14 @@
       ],
       "facts": [
         "Genoemd in de geboorteakte van 1878 als ouder van Jantje Susanna Bult.",
-        "Overleed op 26 maart 1927 in Wagenborgen gem. Termunten."
+        "Overleed op 26 maart 1927 in Wagenborgen gem. Termunten.",
+        "Was bij zijn huwelijk in 1873 timmerman en diende nog bij de Nationale Militie."
       ],
       "signatures": [
+        {
+          "image": "img/handtekening-menso_bult-1873.jpg",
+          "caption": "Onder de huwelijksakte Termunten 1873 · AlleGroningers"
+        },
         {
           "image": "img/handtekening-menso_bult-1899.jpg",
           "caption": "Onder de huwelijksakte Nieuwe Pekela 1899 · AlleGroningers"
@@ -6242,6 +6255,15 @@
       "facts": [
         "Genoemd in de geboorteakte van 1878 als ouder van Jantje Susanna Bult.",
         "Verdere levensdata zijn nog niet teruggevonden."
+      ],
+      "signatures": [
+        {
+          "image": "img/handtekening-elsien_borst-1873.jpg",
+          "caption": "Onder de huwelijksakte Termunten 1873 · AlleGroningers"
+        }
+      ],
+      "badges": [
+        "✍️ Handtekening"
       ]
     },
     {
@@ -6276,7 +6298,17 @@
       ],
       "facts": [
         "Genoemd in de huwelijksakte van 1896 als ouder van Berendina Fennechina Nieborg.",
-        "Overleed op 1 maart 1881 in Groningen."
+        "Overleed op 1 maart 1881 in Groningen.",
+        "Was bij zijn huwelijk in 1870 boerenknecht in Kalkwijk."
+      ],
+      "signatures": [
+        {
+          "image": "img/handtekening-tie_nieborg-1870.jpg",
+          "caption": "Onder de huwelijksakte Hoogezand 1870 · AlleGroningers"
+        }
+      ],
+      "badges": [
+        "✍️ Handtekening"
       ]
     },
     {
@@ -6312,6 +6344,15 @@
       "facts": [
         "Genoemd in de huwelijksakte van 1896 als ouder van Berendina Fennechina Nieborg.",
         "Overleed op 12 november 1918 in Anloo."
+      ],
+      "signatures": [
+        {
+          "image": "img/handtekening-fennegien_meelker-1870.jpg",
+          "caption": "Onder de huwelijksakte Hoogezand 1870 · AlleGroningers"
+        }
+      ],
+      "badges": [
+        "✍️ Handtekening"
       ]
     },
     {
@@ -6343,7 +6384,9 @@
       "facts": [
         "Genoemd in de huwelijksakte van 1890 als ouder van Antje van der Laan.",
         "Beroep in die akte: voerman.",
-        "Verklaarde bij het huwelijk van 1890 niet te kunnen tekenen, omdat dat nooit geleerd was."
+        "Verklaarde bij het huwelijk van 1890 niet te kunnen tekenen, omdat dat nooit geleerd was.",
+        "Verklaarde bij een huwelijk in 1859 niet te hebben leren schrijven.",
+        "Was bij zijn huwelijk in 1859 binnenschipper."
       ]
     },
     {
@@ -6378,9 +6421,14 @@
       ],
       "facts": [
         "Genoemd in de huwelijksakte van 1890 als ouder van Antje van der Laan.",
-        "Overleed op 31 maart 1924 in Oude Pekela."
+        "Overleed op 31 maart 1924 in Oude Pekela.",
+        "Werkte vóór haar huwelijk in 1859 als dienstmeid."
       ],
       "signatures": [
+        {
+          "image": "img/handtekening-zwaantje_smilde-1859.jpg",
+          "caption": "Onder de huwelijksakte Oude Pekela 1859 · AlleGroningers"
+        },
         {
           "image": "img/handtekening-zwaantje_smilde-1890.jpg",
           "caption": "Onder de huwelijksakte Vlagtwedde 1890 · AlleGroningers"
@@ -6460,6 +6508,15 @@
       "facts": [
         "Genoemd in de huwelijksakte van 1874 als ouder van Katrinis Hilbertus Zierts.",
         "Beroep in die akte: schipper."
+      ],
+      "signatures": [
+        {
+          "image": "img/handtekening-johannes_harmannus_zierts-1874.jpg",
+          "caption": "Onder de huwelijksakte Haren 1874 · AlleGroningers"
+        }
+      ],
+      "badges": [
+        "✍️ Handtekening"
       ]
     },
     {
@@ -6484,6 +6541,15 @@
       "facts": [
         "Genoemd in de huwelijksakte van 1874 als ouder van Katrinis Hilbertus Zierts.",
         "Verdere levensdata zijn nog niet teruggevonden."
+      ],
+      "signatures": [
+        {
+          "image": "img/handtekening-jantien_klaucke-1874.jpg",
+          "caption": "Onder de huwelijksakte Haren 1874 · AlleGroningers"
+        }
+      ],
+      "badges": [
+        "✍️ Handtekening"
       ]
     },
     {
@@ -7324,6 +7390,15 @@
       "facts": [
         "Genoemd in de huwelijksakte van 1873 als ouder van Menso Bult.",
         "Beroep in die akte: landbouwer."
+      ],
+      "signatures": [
+        {
+          "image": "img/handtekening-hindrik_jans_bult-1873.jpg",
+          "caption": "Onder de huwelijksakte Termunten 1873 · AlleGroningers"
+        }
+      ],
+      "badges": [
+        "✍️ Handtekening"
       ]
     },
     {
@@ -7379,6 +7454,15 @@
       "facts": [
         "Genoemd in de huwelijksakte van 1873 als ouder van Elsien Borst.",
         "Beroep in die akte: molenaar."
+      ],
+      "signatures": [
+        {
+          "image": "img/handtekening-johannes_cornelius_borst-1873.jpg",
+          "caption": "Onder de huwelijksakte Termunten 1873 · AlleGroningers"
+        }
+      ],
+      "badges": [
+        "✍️ Handtekening"
       ]
     },
     {
@@ -7427,6 +7511,15 @@
       "facts": [
         "Genoemd in de huwelijksakte van 1870 als ouder van Tie Nieborg.",
         "Beroep in die akte: landbouwer."
+      ],
+      "signatures": [
+        {
+          "image": "img/handtekening-jan_eppes_nieborg-1870.jpg",
+          "caption": "Onder de huwelijksakte Hoogezand 1870 · AlleGroningers"
+        }
+      ],
+      "badges": [
+        "✍️ Handtekening"
       ]
     },
     {
@@ -7518,6 +7611,15 @@
       "facts": [
         "Genoemd in de huwelijksakte van 1870 als ouder van Fennegien Meelker.",
         "Beroep in die akte: landbouwersche."
+      ],
+      "signatures": [
+        {
+          "image": "img/handtekening-geesje_meringa-1870.jpg",
+          "caption": "Onder de huwelijksakte Hoogezand 1870 · AlleGroningers"
+        }
+      ],
+      "badges": [
+        "✍️ Handtekening"
       ]
     },
     {
@@ -7572,7 +7674,8 @@
       ],
       "facts": [
         "Genoemd in de huwelijksakte van 1859 als ouder van Berend van der Laan.",
-        "Verdere levensdata zijn nog niet teruggevonden."
+        "Verdere levensdata zijn nog niet teruggevonden.",
+        "Verklaarde bij een huwelijk in 1859 niet te hebben leren schrijven."
       ]
     },
     {
@@ -7603,7 +7706,8 @@
       ],
       "facts": [
         "Genoemd in de huwelijksakte van 1859 als ouder van Zwaantje Smilde.",
-        "Beroep in die akte: arbeider."
+        "Beroep in die akte: arbeider.",
+        "Verklaarde bij een huwelijk in 1859 niet te hebben leren schrijven."
       ]
     },
     {
@@ -7635,6 +7739,15 @@
       "facts": [
         "Genoemd in de huwelijksakte van 1859 als ouder van Zwaantje Smilde.",
         "Verdere levensdata zijn nog niet teruggevonden."
+      ],
+      "signatures": [
+        {
+          "image": "img/handtekening-anna_jans_groenewold-1859.jpg",
+          "caption": "Onder de huwelijksakte Oude Pekela 1859 · AlleGroningers"
+        }
+      ],
+      "badges": [
+        "✍️ Handtekening"
       ]
     },
     {
@@ -8233,9 +8346,9 @@
     },
     {
       "branch": "wijngaard-zierts",
-      "era": "1890–1926",
+      "era": "1859–1926",
       "title": "In hun eigen handschrift",
-      "body": "Onder de huwelijksakten staan de handtekeningen van vijftien voorouders, van Wijngaard, Zierts, Nieborg, Bult en Homan tot Wams, Van der Laan en Smilde. Open hun persoonskaart om ze te zien. Niet iedereen kon tekenen: in 1890 verklaarden Mina Veldhuis en Berend van der Laan in Vlagtwedde dat ze dat nooit hadden geleerd."
+      "body": "Onder de huwelijksakten staan de handtekeningen van 25 voorouders, onder wie leden van de families Wijngaard, Zierts, Nieborg, Meelker, Bult, Borst, Homan, Wams, Van der Laan en Smilde. Open hun persoonskaart om ze te zien. Niet iedereen kon schrijven: in 1859 verklaarden de bruidegom Berend van der Laan, zijn moeder en de vader van de bruid dat ze het nooit hadden geleerd. Ruim dertig jaar later, in 1890, zei Berend hetzelfde bij het huwelijk van zijn dochter."
     }
   ],
   "timeline": [
