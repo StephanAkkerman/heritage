@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <title>Stamboom Familie Akkerman &amp; Wijngaard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <p class="eyebrow">Familiearchief &middot; family.akkerman.ai</p>
+        <h1 id="site-title">Stamboom Familie Akkerman &amp; Wijngaard</h1>
+        <p id="site-subtitle" class="subtitle"></p>
+      </div>
+      <div class="header-meta">
+        <span class="badge badge-privacy">AVG-veilig &middot; Alleen overleden voorouders</span>
+        <span id="site-updated" class="updated"></span>
+      </div>
+    </div>
+  </header>
+
+  <nav class="site-nav" aria-label="Hoofdnavigatie">
+    <div class="container nav-inner">
+      <button class="nav-btn active" data-tab="stamboom" type="button">Stamboom</button>
+      <button class="nav-btn" data-tab="tijdlijn" type="button">Tijdlijn</button>
+      <button class="nav-btn" data-tab="verhalen" type="button">Verhalen</button>
+      <button class="nav-btn" data-tab="herkomst" type="button">Herkomst &amp; Bronnen</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="privacy-banner" role="note">
+      <strong>Privacy:</strong> <span id="privacy-notice"></span>
+    </div>
+
+    <!-- STAMBOOM -->
+    <section id="tab-stamboom" class="tab-panel active">
+      <div class="controls-bar">
+        <input id="search-input" type="search" placeholder="Zoek op naam, plaats of beroep…" aria-label="Zoek voorouder">
+        <div id="branch-filters" class="chip-row" aria-label="Filter op tak"></div>
+      </div>
+
+      <div class="legend-grid" id="branch-summary"></div>
+
+      <div id="tree-section">
+        <h2 class="section-heading">Kwartierstaat (overzicht)</h2>
+        <p class="section-note">Klik op een voorouder om geboorte-, overlijdensgegevens en officiële archiefbronnen te bekijken.</p>
+        <div class="tree-scroll">
+          <div id="pedigree-tree" class="pedigree-tree"></div>
+        </div>
+      </div>
+
+      <div id="people-section">
+        <h2 class="section-heading">Alle gedocumenteerde voorouders</h2>
+        <p id="people-count" class="section-note"></p>
+        <div id="people-grid" class="people-grid"></div>
+      </div>
+    </section>
+
+    <!-- TIJDLIJN -->
+    <section id="tab-tijdlijn" class="tab-panel">
+      <h2 class="section-heading">Tijdlijn van gebeurtenissen</h2>
+      <p class="section-note">Chronologisch overzicht van alle brongeverifieerde aktes uit de Nederlandse archieven (1763–2022).</p>
+      <div id="timeline-filters" class="chip-row"></div>
+      <ol id="timeline-list" class="timeline-list"></ol>
+    </section>
+
+    <!-- VERHALEN -->
+    <section id="tab-verhalen" class="tab-panel">
+      <h2 class="section-heading">Bijzondere familieverhalen</h2>
+      <p class="section-note">Korte verhalen die rechtstreeks uit geboorte-, huwelijks- en overlijdensaktes naar voren kwamen.</p>
+      <div id="stories-grid" class="stories-grid"></div>
+    </section>
+
+    <!-- HERKOMST & BRONNEN -->
+    <section id="tab-herkomst" class="tab-panel">
+      <h2 class="section-heading">Geografische herkomst</h2>
+      <p class="section-note">Onze voorouders woonden verspreid over acht Nederlandse provincies en net over de Duitse grens in Hannover (Emsland).</p>
+      <div class="table-wrap">
+        <table id="regions-table" class="regions-table">
+          <thead>
+            <tr>
+              <th>Regio / Provincie</th>
+              <th>Plaatsen</th>
+              <th>Familienamen</th>
+              <th>Periode</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+
+      <div class="info-card">
+        <h3>Over het onderzoek &amp; bronnen</h3>
+        <p>Vrijwel alle gegevens op deze site zijn rechtstreeks gecontroleerd aan de hand van originele akten van de <strong>Burgerlijke Stand</strong> en <strong>DTB-kerkboeken</strong> via <a href="https://www.openarchieven.nl/" target="_blank" rel="noopener">OpenArchieven.nl</a> (met gegevens van onder andere AlleGroningers, AlleFriezen, Collectie Overijssel, Gelders Archief, Noord-Hollands Archief, Regionaal Archief Alkmaar, Het Utrechts Archief, Drents Archief, Gemeentearchief Schiedam en Stadsarchief Rotterdam).</p>
+        <p>Waar een datum nog uit een secundaire bron (zoals WikiTree of een kwartierstaat) komt, staat dat expliciet vermeld als <em>secundaire bron</em>. Takken die nog in afwachting zijn van definitieve bevestiging door de familie krijgen het label <em>Nog in afwachting van bevestiging</em>.</p>
+        <p id="search-note" class="muted"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Privé-familiearchief op <strong>family.akkerman.ai</strong> &middot; Alleen overleden voorouders &middot; Fouten of aanvullingen? Neem rechtstreeks contact op met de familie.</p>
+    </div>
+  </footer>
+
+  <!-- Detail Modal -->
+  <div id="person-modal" class="modal-backdrop" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-name">
+      <button id="modal-close" class="modal-close" type="button" aria-label="Sluiten">&times;</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

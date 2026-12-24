@@ -1,0 +1,16 @@
+# Strict allowlist: ignore EVERYTHING in this repo except the public /site output
+# and the GitHub Pages workflow required to publish it.
+/*
+
+!/.gitignore
+!/README.md
+!/.github/
+!/.github/**
+!/site/
+!/site/**
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
