@@ -22,11 +22,17 @@
     </div>
   </header>
 
+  <section class="kpi-bar" aria-label="Overzicht in cijfers">
+    <div class="container kpi-grid" id="kpi-grid"></div>
+  </section>
+
   <nav class="site-nav" aria-label="Hoofdnavigatie">
     <div class="container nav-inner">
       <button class="nav-btn active" data-tab="stamboom" type="button">Stamboom</button>
-      <button class="nav-btn" data-tab="tijdlijn" type="button">Tijdlijn</button>
+      <button class="nav-btn" data-tab="kaart" type="button">Kaart</button>
+      <button class="nav-btn" data-tab="zijtakken" type="button">Zijtakken</button>
       <button class="nav-btn" data-tab="verhalen" type="button">Verhalen</button>
+      <button class="nav-btn" data-tab="tijdlijn" type="button">Tijdlijn</button>
       <button class="nav-btn" data-tab="herkomst" type="button">Herkomst &amp; Bronnen</button>
     </div>
   </nav>
@@ -38,41 +44,108 @@
 
     <!-- STAMBOOM -->
     <section id="tab-stamboom" class="tab-panel active">
-      <div class="controls-bar">
-        <input id="search-input" type="search" placeholder="Zoek op naam, plaats of beroep…" aria-label="Zoek voorouder">
-        <div id="branch-filters" class="chip-row" aria-label="Filter op tak"></div>
-      </div>
-
       <div class="legend-grid" id="branch-summary"></div>
 
-      <div id="tree-section">
-        <h2 class="section-heading">Kwartierstaat (overzicht)</h2>
-        <p class="section-note">Klik op een voorouder om geboorte-, overlijdensgegevens en officiële archiefbronnen te bekijken.</p>
-        <div class="tree-scroll">
-          <div id="pedigree-tree" class="pedigree-tree"></div>
+      <div class="infographic-shell">
+        <div class="infographic-toolbar">
+          <div class="view-switcher" role="tablist" aria-label="Kies weergave">
+            <button class="view-btn active" data-view="fan" type="button" role="tab" aria-selected="true">Kwartierstaat-waaier</button>
+            <button class="view-btn" data-view="tree" type="button" role="tab" aria-selected="false">Boomdiagram</button>
+          </div>
+          <div id="focus-filters" class="chip-row" aria-label="Focus op tak"></div>
+        </div>
+
+        <!-- Fan Chart View -->
+        <div id="view-fan" class="viz-panel active">
+          <p class="viz-hint">Beweeg over een vak voor details en om de lijn terug naar het midden te volgen. Klik voor de volledige kaart met officiële archiefbronnen.</p>
+          <div class="fan-stage">
+            <svg id="fan-svg" class="fan-svg" viewBox="0 0 1120 680" role="img" aria-label="Interactieve kwartierstaat-waaier"></svg>
+          </div>
+        </div>
+
+        <!-- Curved SVG Tree View -->
+        <div id="view-tree" class="viz-panel">
+          <div class="tree-controls">
+            <div class="zoom-group" aria-label="Zoom bediening">
+              <button id="zoom-out" class="tool-btn" type="button" title="Uitzoomen">&minus;</button>
+              <span id="zoom-label" class="zoom-label">100%</span>
+              <button id="zoom-in" class="tool-btn" type="button" title="Inzoomen">+</button>
+              <button id="zoom-fit" class="tool-btn" type="button">Passend</button>
+            </div>
+            <button id="tree-expand-all" class="tool-btn tool-btn-accent" type="button">Alle generaties uitklappen</button>
+          </div>
+          <div class="tree-viewport" id="tree-viewport">
+            <div class="tree-canvas" id="tree-canvas">
+              <div id="gen-headers" class="gen-headers"></div>
+              <svg id="tree-svg" class="tree-svg" role="img" aria-label="Interactieve stamboom met verbindingslijnen"></svg>
+            </div>
+          </div>
         </div>
       </div>
 
       <div id="people-section">
-        <h2 class="section-heading">Alle gedocumenteerde voorouders</h2>
-        <p id="people-count" class="section-note"></p>
+        <div class="people-head">
+          <div>
+            <h2 class="section-heading">Alle gedocumenteerde voorouders</h2>
+            <p id="people-count" class="section-note"></p>
+          </div>
+          <input id="search-input" type="search" placeholder="Zoek op naam, plaats, beroep of jaartal…" aria-label="Zoek voorouder">
+        </div>
+        <div id="branch-filters" class="chip-row" style="margin-bottom:16px" aria-label="Filter lijst op tak"></div>
         <div id="people-grid" class="people-grid"></div>
       </div>
     </section>
 
-    <!-- TIJDLIJN -->
-    <section id="tab-tijdlijn" class="tab-panel">
-      <h2 class="section-heading">Tijdlijn van gebeurtenissen</h2>
-      <p class="section-note">Chronologisch overzicht van alle brongeverifieerde aktes uit de Nederlandse archieven (1763–2022).</p>
-      <div id="timeline-filters" class="chip-row"></div>
-      <ol id="timeline-list" class="timeline-list"></ol>
+    <!-- KAART -->
+    <section id="tab-kaart" class="tab-panel">
+      <h2 class="section-heading">Kaart van Nederland &amp; Emsland</h2>
+      <p id="map-note" class="section-note">Bekijk alle 42 woon-, geboorte- en overlijdensplaatsen — én volg via <strong>Levensreizen</strong> precies hoe individuele voorouders tijdens hun leven verhuisden (1 &rarr; 2 &rarr; 3).</p>
+
+      <div class="map-controls-bar">
+        <div id="map-branch-filters" class="chip-row" aria-label="Filter kaart op tak"></div>
+        <div class="map-controls-right">
+          <div id="map-era-filters" class="chip-row" aria-label="Filter kaart op eeuw"></div>
+          <button id="map-toggle-routes" class="tool-btn tool-btn-accent" type="button">Verhuisroutes: Aan</button>
+        </div>
+      </div>
+
+      <div class="map-zoom-row">
+        <span class="map-zoom-label">Regio-zoom:</span>
+        <button class="tool-btn map-zoom-btn active" data-region="all" type="button">Heel NL</button>
+        <button class="tool-btn map-zoom-btn" data-region="noord" type="button">Noord (GR / FR / DR)</button>
+        <button class="tool-btn map-zoom-btn" data-region="oost" type="button">Oost + Emsland (DE)</button>
+        <button class="tool-btn map-zoom-btn" data-region="west" type="button">West (NH / ZH / UT)</button>
+      </div>
+
+      <div class="map-layout">
+        <div class="map-stage">
+          <svg id="map-svg" class="map-svg" viewBox="0 0 820 880" role="img" aria-label="Interactieve kaart van woonplaatsen en levensreizen"></svg>
+        </div>
+        <aside class="map-sidebar" id="map-sidebar" aria-live="polite"></aside>
+      </div>
+    </section>
+
+    <!-- ZIJTAKKEN (broers, zussen, ooms & tantes) -->
+    <section id="tab-zijtakken" class="tab-panel">
+      <h2 class="section-heading">Zijtakken &amp; bijzondere familieleden</h2>
+      <p class="section-note">Bewezen overleden broers, zussen, ooms, tantes en kinderen van directe voorouders met opmerkelijke verhalen, prestaties of sleutelakten. De waaier en boomdiagram tonen de directe lijn; hier staan de zijtakken.</p>
+      <div id="relatives-filters" class="chip-row" style="margin-bottom:16px"></div>
+      <div id="relatives-grid" class="relatives-grid"></div>
     </section>
 
     <!-- VERHALEN -->
     <section id="tab-verhalen" class="tab-panel">
       <h2 class="section-heading">Bijzondere familieverhalen</h2>
-      <p class="section-note">Korte verhalen die rechtstreeks uit geboorte-, huwelijks- en overlijdensaktes naar voren kwamen.</p>
+      <p id="stories-note" class="section-note"></p>
       <div id="stories-grid" class="stories-grid"></div>
+    </section>
+
+    <!-- TIJDLIJN -->
+    <section id="tab-tijdlijn" class="tab-panel">
+      <h2 class="section-heading">Tijdlijn van gebeurtenissen</h2>
+      <p class="section-note">Chronologisch overzicht van alle brongeverifieerde aktes uit de Nederlandse archieven (1743–2022).</p>
+      <div id="timeline-filters" class="chip-row"></div>
+      <ol id="timeline-list" class="timeline-list"></ol>
     </section>
 
     <!-- HERKOMST & BRONNEN -->
@@ -93,10 +166,27 @@
         </table>
       </div>
 
+      <h2 class="section-heading" style="margin-top:34px">Onderzoeksstatus per brontype</h2>
+      <p class="section-note">Overzicht van welke archieven en krantenportalen al zijn doorzocht — en waar nog kansen liggen voor vervolgonderzoek.</p>
+      <div class="table-wrap">
+        <table id="coverage-table" class="regions-table">
+          <thead>
+            <tr>
+              <th>Bron / Archief</th>
+              <th>Status</th>
+              <th>Resultaat</th>
+              <th>Volgende stap</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+
       <div class="info-card">
         <h3>Over het onderzoek &amp; bronnen</h3>
-        <p>Vrijwel alle gegevens op deze site zijn rechtstreeks gecontroleerd aan de hand van originele akten van de <strong>Burgerlijke Stand</strong> en <strong>DTB-kerkboeken</strong> via <a href="https://www.openarchieven.nl/" target="_blank" rel="noopener">OpenArchieven.nl</a> (met gegevens van onder andere AlleGroningers, AlleFriezen, Collectie Overijssel, Gelders Archief, Noord-Hollands Archief, Regionaal Archief Alkmaar, Het Utrechts Archief, Drents Archief, Gemeentearchief Schiedam en Stadsarchief Rotterdam).</p>
-        <p>Waar een datum nog uit een secundaire bron (zoals WikiTree of een kwartierstaat) komt, staat dat expliciet vermeld als <em>secundaire bron</em>. Takken die nog in afwachting zijn van definitieve bevestiging door de familie krijgen het label <em>Nog in afwachting van bevestiging</em>.</p>
+        <p>Vrijwel alle gegevens op deze site zijn rechtstreeks gecontroleerd aan de hand van originele akten van de <strong>Burgerlijke Stand</strong>, <strong>DTB-kerkboeken</strong> en <strong>Militieregisters</strong> via <a href="https://www.openarchieven.nl/" target="_blank" rel="noopener">OpenArchieven.nl</a> (met gegevens van onder andere AlleGroningers, AlleFriezen, Collectie Overijssel, Gelders Archief, Noord-Hollands Archief, Regionaal Archief Alkmaar, Het Utrechts Archief, Drents Archief, Gemeentearchief Schiedam, Stadsarchief Rotterdam en het Nationaal Archief).</p>
+        <p>Historische krantenberichten, advertenties en familieberichten zijn opgezocht via <a href="https://www.delpher.nl/" target="_blank" rel="noopener">Delpher</a> (Koninklijke Bibliotheek). Waar een datum nog uit een secundaire bron (zoals WikiTree, kwartierstaat of grafsteentranscriptie) komt, staat dat expliciet vermeld.</p>
+        <p><strong>Foto's toevoegen:</strong> Oude familieportretten zijn online zelden op naam vindbaar; ze liggen meestal in familiealbums. Portretten van overleden voorouders kunnen later eenvoudig in <code>site/images/</code> worden geplaatst en via het veld <code>photo</code> gekoppeld worden.</p>
         <p id="search-note" class="muted"></p>
       </div>
     </section>
@@ -107,6 +197,9 @@
       <p>Privé-familiearchief op <strong>family.akkerman.ai</strong> &middot; Alleen overleden voorouders &middot; Fouten of aanvullingen? Neem rechtstreeks contact op met de familie.</p>
     </div>
   </footer>
+
+  <!-- Hover Tooltip -->
+  <div id="fan-tooltip" class="viz-tooltip" hidden></div>
 
   <!-- Detail Modal -->
   <div id="person-modal" class="modal-backdrop" hidden>
